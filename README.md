@@ -1,9 +1,9 @@
 # Grove / Tullaghanbrogue (Co. Kilkenny, Irlande) — dossier de recherche
 
 **Point de départ** : capture Google Maps envoyée le 2026-09-28 : `52°36'03.4"N 7°19'42.2"W` = **52.600940, −7.328378** (Google l'étiquette « JM2C+9JH Grange Lower, County Kilkenny »). Onglet ouvert à côté : la page IrishHistory.com « [Moated site, Grove, Co. Kilkenny](https://irishhistory.com/places/moated-site-grove-co-kilkenny/) » (réf. KK05598). Cette page est une reformulation de la fiche officielle du National Monuments Service, sans information supplémentaire.
-**Rédaction** : 2026-09-28 · **Méthode** : celle du dossier d'Armous-et-Cau (histoire, sources, toponymie, inventaire), cf. [`docs/PLAN.md`](../../PLAN.md) §8 phase 2 · **Clé de lecture** : [FAIT] / [À VÉRIFIER] / [HYPOTHÈSE] ([`PLAN.md` §0](../../PLAN.md)).
+**Rédaction** : 2026-09-28 · **Méthode** : celle du dossier d'Armous-et-Cau du projet treasure-detector (histoire, sources, toponymie, inventaire) · **Clé de lecture** : **[FAIT]** sourcé et vérifié · **[À VÉRIFIER]** plausible, non confirmé · **[HYPOTHÈSE]** déduction sans source.
 
-> Ce dossier ne modifie pas la zone active de l'app (`config/zone.json` = Meylargues). Les couches de l'app sont des flux IGN, qui ne couvrent que la France.
+> **Carte en ligne** : <https://carte-grove-production.up.railway.app>. Projet autonome depuis le 29 septembre 2026 ; il est né dans le dépôt `treasure-detector-meylargues`, dont l'historique est repris ici.
 
 ---
 
@@ -53,7 +53,7 @@ Google affiche « Grange Lower » : c'est un libellé de Google, pas le townland
 
 | Fichier | Contenu |
 |---|---|
-| [`carte.html`](carte.html) | Carte satellite interactive (Leaflet) : les 134 monuments à 5 km par catégorie, les 75 zones de protection, les 50 noms de lieux, les 20 bâtiments NIAH, avec une fiche par point. Fond Esri (satellite) ou OpenStreetMap chargé en direct. Pas d'export GPX. |
+| [`carte.html`](carte.html) | Carte satellite interactive (Leaflet) : les 134 monuments à 5 km par catégorie, les 75 zones de protection, les 50 noms de lieux, les 20 bâtiments NIAH, avec une fiche par point. Fond Esri (satellite) ou OpenStreetMap chargé en direct. Pas d'export GPX. En ligne : <https://carte-grove-production.up.railway.app> (mise à jour : `./deploy.sh`). |
 | [`SYNTHESE.md`](SYNTHESE.md) + [PDF](Grove-Tullaghanbrogue-St-Leger.pdf) | Synthèse lisible en 6 pages : plan du site ([`plan-grove.svg`](plan-grove.svg)), famille St Leger, Lyslonine (Desart), histoire, loi, sources. C'est la version à partager. |
 | [`CADRE_LEGAL.md`](CADRE_LEGAL.md) | Droit irlandais (lois de 1930, 1987, 1994 et 2023) appliqué au site, avec citations exactes, peines, un cas réel et ce qui reste légal. Comparaison France/Irlande. |
 | [`HISTOIRE.md`](HISTOIRE.md) | Chronologie sourcée du manoir de Tullaghanbrogue et de ses environs. |
@@ -91,4 +91,4 @@ Google affiche « Grange Lower » : c'est un libellé de Google, pas le townland
 
 - **Méthode** : cinq recherches en parallèle, une par fichier, puis une relecture. L'orchestrateur a revérifié lui-même les points structurants dans les sources primaires. Côté droit, les textes de loi (1987 s.2, 1994 s.4, 12, 16, 17, 19) et la page « 023-3 » du RMP de 1996. Côté histoire, les citations de Carrigan et d'Orpen, et les inquisitions de 1607 et 1635. S'y ajoutent la fiche logainm de Grove, les 9 index LiDAR, les dates NIAH de Desart Court et la condamnation de Dundalk. Il a aussi corrigé plusieurs erreurs : la date de la charte de Grange, une surinterprétation du statut RMP, et la position du cimetière dans le GeoJSON. Le reste s'appuie sur les lectures des sous-agents, avec son marqueur dans chaque fichier.
 - **Non consulté** (bloqué depuis le conteneur, ou payant) : Down Survey, cartes historiques GeoHive, Griffith's Valuation et OS Letters (askaboutireland.ie), recensements 1901/1911, *Calendar of Ormond Deeds*, *Irish Fiants*, O'Kelly 1969, Barry 1977. Tout est listé avec son lien dans `SOURCES.md`, marqué [MACHINE LOCALE].
-- **Hors périmètre, volontairement** : pas de cibles, pas de scoring, pas de réglages de détecteur (voir l'encadré légal). Pas d'intégration dans l'app non plus : `config/zone.json` reste Meylargues, et les fonds IGN ne couvrent pas l'Irlande.
+- **Hors périmètre, volontairement** : pas de cibles, pas de scoring, pas de réglages de détecteur (voir l'encadré légal). Pas d'intégration dans l'app de détection treasure-detector non plus : c'est un projet séparé, et les fonds IGN de l'app ne couvrent pas l'Irlande.
