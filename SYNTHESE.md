@@ -1,6 +1,6 @@
 # Grove / Tullaghanbrogue (Co. Kilkenny) — le manoir des St Leger
 
-<p class="byline">Synthèse de recherche · 28 septembre 2026</p>
+<p class="byline">Synthèse de recherche · 28 septembre 2026, mise à jour le 29 septembre 2026</p>
 
 **Le point envoyé est le site à douves KK023-031004, au cœur du village médiéval déserté de Tullaghanbrogue, townland de Grove, comté de Kilkenny (Irlande).** C'était le manoir anglo-normand des St Leger, du début du XIIIe siècle à 1653, rebaptisé « Cuffe's grove » en 1666. Le complexe est inscrit au registre légal des monuments : y avoir un détecteur, même éteint, est une infraction.
 
@@ -48,8 +48,9 @@ Les St Leger ont tenu le manoir plus de quatre siècles, d'environ 1202 à 1653.
 | 5 sept. 1597 | Mort d'Oliver St Leger, « seigneur de Tullihanbrog ». Sa tombe, avec Ellen Comerford, est dans l'église. | Carrigan, p. 385 |
 | 5 sept. 1607 | Inquisition de Thomastown : Edmund Sentleger tient « le manoir et la ville de Tullaghanbroge », avec 1 château et 20 maisons. | [Repertorium, vol. 1 (1826)](https://archive.org/details/india.history.resource.77918) ; Carrigan, p. 387 |
 | 1626-1627 | Nouvelle inquisition : Edmund est mort en 1625, son fils George, 22 ans, hérite. | Carrigan, p. 388 |
-| 1653 | Confiscation cromwellienne des terres St Leger. | [SMR KK023-031001](https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4b61b268-layer-9%2CSMRS%2CKK023-031001-) |
-| 1655-1656 | Le Down Survey dessine un bâtiment, sans doute un château en ruine, à l'est de l'église de « Tullohaune ». | [SMR KK023-093](https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4b61b268-layer-9%2CSMRS%2CKK023-093----) |
+| 1653 | Confiscation cromwellienne. Le registre des confiscations (BSD) note « George St Leger, Irish papist » pour Tullaghane (703 + 173 acres) et Lislonen (476 + 44 acres), et attribue les deux à Joseph Cuffe. | [SMR KK023-031001](https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4b61b268-layer-9%2CSMRS%2CKK023-031001-) ; [BSD, image 407](https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page407.jpg) |
+| 1657 | Le Down Survey lève la baronnie (cartouche : « By L<sup>t</sup> Draper Admeasured 1657 »). À « Tullohane », la carte dessine une église et, juste à l'est, un petit bâtiment : un château en ruine pour le SMR, ce que le dessin seul ne permet pas d'affirmer. | [Down Survey, carte de Sheelogher (BnF)](https://www.downsurvey.ie/down-survey-maps/) ; [SMR KK023-093](https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4b61b268-layer-9%2CSMRS%2CKK023-093----) |
+| 1659 | Recensement : 86 habitants à « Tulleghane », tous irlandais, sans aucun notable nommé. Joseph Cuffe réside déjà à Castleinch. | [Census c. 1659, p. 427](https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf) |
 | 26 oct. 1666 | Concession à Joseph Cuffe : « Tullaghane (to be called and known for ever by the name of Cuffe's grove) ». D'où le nom Grove. | Carrigan, p. 389 |
 | 1733 | Construction de Desart Court, résidence des Cuffe, futurs comtes de Desart, à 2 km au sud-ouest. | [NIAH 12402210](https://www.buildingsofireland.ie/buildings-search/building/12402210/desart-court-desart-demesne-kilkenny) |
 | 1839 | L'Ordnance Survey décrit l'église en ruine et le cimetière « Roilig a Tulacháin ». | [SMR KK023-030001](https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4b61b268-layer-9%2CSMRS%2CKK023-030001-) |
@@ -70,8 +71,9 @@ Les St Leger ont tenu Tullaghanbrogue pendant plus de quatre siècles. Carrigan 
 | 1574 | Edmund Sentleger, fils de Patrick | Reçoit un pardon royal. |
 | 1584-1597 | Oliver St. Leger, fils ou frère d'Edmund | Seigneur de Tullaghanbroge, pardon en 1584, mort en 1597. Tombe dans l'église avec Ellen Comerford. |
 | 1607-1625 | Edmund St. Leger, fils d'Oliver, époux d'Elizabeth | Tient le manoir, 2 châteaux (Tullaghanbroge et Lyslonyn) et une maison de pierre à Callan. Meurt à Tullaghanbroge le 10 octobre 1625. |
-| 1625-1654 | George St. Leger, fils d'Edmund, 22 ans en 1625 | En 1641, tient « all the castles, towns and lands of Lissnonyne and Kilfechine ». Perd Tullaghane (876 acres) et Lislonen (520 acres) en 1653. Condamné en 1654 à la transplantation au Connaught. |
-| 1653-1654 | Patrick St. Leger « of Derrin » | Perd Derrenetewke en 1653. Même ordre de transplantation en 1654. |
+| 1625-1654 | George St. Leger, fils d'Edmund, 22 ans en 1625 | En 1641, tient « all the castles, towns and lands of Lissnonyne and Kilfechine ». Perd Tullaghane (876 acres) et Lislonen (520 acres) en 1653 : chiffres retrouvés à l'acre près dans le registre des confiscations (703 + 173 ; 476 + 44), qui le dit « Irish papist ». Condamné en 1654 à la transplantation au Connaught. |
+| 1653-1654 | Patrick St. Leger « of Derrin » | Perd Derrenetewke en 1653 ; le registre lui donne « Petennytewke » (415 + 29 acres, paroisse de Killalow), passé à Joseph Cuffe. Même ordre de transplantation en 1654. |
+| 1659 | « George S<sup>t</sup> Leger gent » | Cité à Killfane (baronnie de Gowran) dans le recensement de 1659, p. 415. Rien ne dit que c'est le même George. |
 | 20 avril 1691 | Geoffry St. Leger « of Dizart (Desart) » et Patrick St. Leger « of Tullaghene » | Proscrits comme jacobites, partisans de Jacques II. |
 
 En 1905, Carrigan note : « The St. Legers are now almost extinct in this locality ». Le nom se prononçait « Sallinger », en irlandais comme en anglais local. Source : [Carrigan, vol. 3, p. 385-389](https://archive.org/details/historyandantiq01carrgoog).
@@ -142,7 +144,8 @@ Les sites inscrits au RMP de 1996 sont protégés comme Grove. Ailleurs, cherche
 - Où étaient exactement le puits sacré et l'« ancien monastère » du champ « the glebe » (Carrigan 1905) ? Jamais cartographiés, rien de visible au sol.
 - Le château des St Leger était-il sur la motte (SMR), ou à 200 yards au sud-est du cimetière, comme le dit un récit scolaire de 1937 ?
 - Où se trouvait le château St Leger de Lyslonyn (1607) ? Aucune source consultée ne le situe.
-- Que montrent la carte du Down Survey (1655-1656) et la carte OS au 1/10 560 de 1839 ? À regarder dans un navigateur.
+- Le petit bâtiment dessiné à l'est de l'église sur la carte du Down Survey (1657) est-il le château des St Leger ? Le dessin seul ne le dit pas. Reste à voir la carte OS au 1/10 560 de 1839.
+- « George St Leger gent », cité à Killfane en 1659, est-il le George de Tullaghanbrogue ?
 - Que veulent dire les seconds éléments de Tullaghanbrogue (*bróg* ou *broc*) et de Desart (*Loinín* ou *Cluainín*) ?
 - Qui était « George Comerford de Tullaghanbroge », cité vers 1635 ?
 - Relief : aucun LiDAR ouvert ne couvre Grove dans les 9 index du Geological Survey Ireland.
@@ -157,6 +160,8 @@ Les sites inscrits au RMP de 1996 sont protégés comme Grove. Ailleurs, cherche
 
 **Cartes, relief et bâti.** [NIAH, open data](https://services-eu1.arcgis.com/HyjXgkV6KGMSF3jt/ArcGIS/rest/services/NIAHBuildingsOpenData/FeatureServer) · [index LiDAR du Geological Survey Ireland](https://gsi.geodata.gov.ie/server/rest/services/Lidar) · [Open Topographic Lidar Data](https://data.gov.ie/dataset/open-topographic-lidar-data) · [EPA](https://gis.epa.ie/geoserver/) · [Taylor et Skinner (1778)](https://archive.org/details/TaylorSkinnerMapsOfTheRoadsOfIrelandSurveyed1777) · [Cambridge Air Photos](https://www.cambridgeairphotos.com).
 
-**À ouvrir dans un navigateur (non consultées).** [Down Survey](https://downsurvey.tcd.ie/) · [cartes historiques GeoHive](https://webapps.geohive.ie/mapviewer/index.html) · [OS Ireland 6-inch, NLS](https://maps.nls.uk/os/6inch-ireland/) · [Griffith's Valuation](https://www.askaboutireland.ie/griffith-valuation/) · [recensements 1901 et 1911](https://www.census.nationalarchives.ie/) · OS Letters de Kilkenny (1839) · *Calendar of Ormond Deeds* · *Irish Fiants* · O'Kelly, *The place-names of County Kilkenny* (1969) · [Barry, *The Medieval Moated Sites of South-Eastern Ireland* (1977)](https://www.fulcrum.org/concern/monographs/gt54kp717).
+**Down Survey et recensement de 1659 (lus le 29 septembre 2026).** [Down Survey of Ireland](https://www.downsurvey.ie/) : [carte de la baronnie de Sheelogher, 1657](https://www.downsurvey.ie/down-survey-maps/) (BnF) et [Books of Survey and Distribution, image 407](https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page407.jpg) (National Archives of Ireland, QRO 1/1/3/12) · [Pender, *A Census of Ireland circa 1659* (IMC, 1939)](https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf), p. 415 et 427.
+
+**À ouvrir dans un navigateur (non consultées).** [cartes historiques GeoHive](https://webapps.geohive.ie/mapviewer/index.html) · [OS Ireland 6-inch, NLS](https://maps.nls.uk/os/6inch-ireland/) · [Griffith's Valuation](https://www.askaboutireland.ie/griffith-valuation/) · [recensements 1901 et 1911](https://www.census.nationalarchives.ie/) · OS Letters de Kilkenny (1839) · *Calendar of Ormond Deeds* · *Irish Fiants* · O'Kelly, *The place-names of County Kilkenny* (1969) · [Barry, *The Medieval Moated Sites of South-Eastern Ireland* (1977)](https://www.fulcrum.org/concern/monographs/gt54kp717).
 
 **Carte interactive** des monuments et des noms de lieux : [carte-grove-production.up.railway.app](https://carte-grove-production.up.railway.app). **Dossier complet** (documents et fichiers de données) : dépôt GitHub [Engue75/grove-tullaghanbrogue](https://github.com/Engue75/grove-tullaghanbrogue), privé, accès sur demande.

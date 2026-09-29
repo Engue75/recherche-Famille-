@@ -35,7 +35,7 @@ Cadre légal détaillé → `CADRE_LEGAL.md` (écrit par un autre agent, non rep
 | heritagemaps.ie | Portail cartographique Heritage Council (projets par comté) | Webapp | [FAIT] | HTTP 200 | Heritage Council |
 | Kilkenny County Development Plan (volet archéologie) | Politique RMP, renvoi à archaeology.ie | HTML/PDF | [FAIT ancienne version / À VÉRIFIER version en vigueur] | `kilkennycoco.ie/cdp/.../vol1sec9.htm` HTTP 200 ; plan 2021-2027 sur `consult.kilkenny.ie` → connexion refusée [MACHINE LOCALE] | Kilkenny County Council |
 | **Cartes anciennes** |
-| Down Survey 1655-6 | Carte de baronnie Shillelogher, « Tullohaune »=Grove, terriers 1641/1670 | Site interactif (prévu) | [À VÉRIFIER — migration de domaine] | `downsurvey.tcd.ie` bloqué SSL [MACHINE LOCALE] ; `downsurvey.tchpc.tcd.ie` → 301 → `www.downsurvey.ie` HTTP 200 mais contenu réduit (page « Home » seule), anciens chemins en 404 | Public / TCD |
+| Down Survey (carte 1657) + Books of Survey and Distribution | Carte de baronnie de Shillelogher (« Tullohane »), propriétaires 1641 et bénéficiaires du règlement | Site interactif + API JSON + images | [FAIT] (lu le 2026-09-29, §2.1) | `www.downsurvey.ie` HTTP 200 depuis un Mac ; `downsurvey.tcd.ie` toujours en erreur TLS | Carte : BnF ; BSD : National Archives of Ireland ; site : TCD |
 | OS 6-inch (1839) / 25-inch (~1900) — GeoHive/Tailte | Cadastre + bâti pré-remembrement | Visionneuse web historique | [À VÉRIFIER] | `webapps.geohive.ie` [MACHINE LOCALE, CONNECT échoué] ; `www.geohive.ie` HTTP 200 (portail) ; `osi.maps.arcgis.com` webapp HTTP 200 | Tailte Éireann, licence exacte non relue |
 | National Library of Scotland — maps.nls.uk | OS Ireland 6-inch géoréférencé, 1829-1969 | Viewer + tuiles | [À VÉRIFIER — protection anti-bot] | `/os/6inch-ireland/` HTTP 405 ; `/copyright.html` → CAPTCHA AWS WAF | CC BY 3.0 pour l'usage du viewer (restrictions commerciales sur certaines couches) — via recherche, page d'origine non lue |
 | Grand Jury maps du comté de Kilkenny | Cartographie de comté XVIIIe s. | Archives papier | [HYPOTHÈSE] | Non localisé en ligne cette session | — |
@@ -174,15 +174,16 @@ Le texte lu recommande de vérifier systématiquement les mises à jour sur `arc
 
 ### 2. Cartes anciennes
 
-#### 2.1 Down Survey — migration de domaine constatée
+#### 2.1 Down Survey : accès rétabli (2026-09-29, depuis un Mac, `curl -4`)
 
-- `downsurvey.tcd.ie` échoue en TLS depuis ce conteneur (certificat ne correspondant pas au nom d'hôte demandé) → **[MACHINE LOCALE]**.
-- `downsurvey.tchpc.tcd.ie` redirige (HTTP 301) vers un troisième domaine, `www.downsurvey.ie` (HTTP 200).
-- Ce dernier ne présente qu'une page WordPress minimale (« Home », aucun autre lien détecté) ; les anciens chemins connus (`down-survey-maps.php`) renvoient 404.
+- `https://downsurvey.tcd.ie/` échoue aussi depuis un Mac (`curl: (60) SSL: no alternative certificate subject name matches target host name`). `http://downsurvey.tcd.ie/` et `https://downsurvey.tchpc.tcd.ie/` redirigent vers **`https://www.downsurvey.ie/`** (HTTP 200) : c'est le site actuel, un WordPress dont le contenu est injecté par JavaScript (le HTML brut paraît vide, d'où le constat « contenu réduit » de la session cloud). **[FAIT]**
+- Menus : About · Down Survey Maps (`/down-survey-maps/`) · Historical GIS (`/historical-gis/`) · Books of Survey and Distribution (`/books-of-survey-and-distribution-bsd/`). **[FAIT]**
+- **API JSON publique**, appelée par le site lui-même, préfixe `https://www.downsurvey.ie/wp-json/petty/v1/` : `landowners` (7 293 noms), `landowner-details-for-search/{id}` (townlands d'un propriétaire en 1641 et 1670), `townland-details/{id}` (nom du Down Survey, propriétaires, surfaces), `bsd-data` (index des images BSD par comté, baronnie et paroisse), `map-data` (cartes disponibles), `religion-data/{comté}`. Exemple : <https://www.downsurvey.ie/wp-json/petty/v1/townland-details/90879> (Grove). **[FAIT]**
+- **Images BSD** : `https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page407.jpg` (Tullaghanbrogue et Killalow) ; le numéro de page vient de `bsd-data`. **[FAIT]**
+- **Carte de baronnie** (tuiles Zoomify, 9484 × 7274 px) : `https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/maps/02-Barony/Kilkenny/Sheelogher/ImageProperties.xml`, puis `TileGroup{n}/{z}-{x}-{y}.jpg`. **[FAIT]**
+- **Limites** : pas de carte de paroisse, de terrier ni de texte de baronnie pour Shillelogher (404) ; l'appel `townland-ids-for-tile` met plus de 60 s (ne pas l'utiliser) ; le champ « 1670 » de la base est faux pour Grove et Dairyhill (HISTOIRE.md §5.1) ; les surfaces de la base sont en hectares, pas en acres. **[FAIT]**
 
-**Conclusion honnête** : le projet Down Survey existe et est largement documenté par des tiers (TCD, Wikipedia), mais son visualisateur interactif — carte de la baronnie de Shillelogher, où figure « Tullohaune »=Grove, terriers de propriétaires 1641/1670 — n'a **pas** pu être confirmé fonctionnel depuis ce conteneur ce jour. Le site est peut-être en cours de migration ; à retester en navigateur.
-
-**Statut** : [À VÉRIFIER]
+**Statut** : [FAIT] (accès et lecture). Résultats : HISTOIRE.md §4.6 et §5.1.
 
 #### 2.2 OS 6-inch / 25-inch — GeoHive, Tailte, ArcGIS Online
 
@@ -330,6 +331,7 @@ Procédure décrite sur `historyireland.com/valuation-office-cancelled-books/` (
 
 - **Census 1901/1911** : `census.nationalarchives.ie` reste bloqué (conforme au brief). Aucune alternative gratuite équivalente identifiée cette session → **[MACHINE LOCALE]**.
 - **Registry of Deeds** : non testé cette session → [HYPOTHÈSE] pour la procédure exacte.
+- **Census of Ireland circa 1659** (Pender, Irish Manuscripts Commission, 1939) : [PDF libre à l'IMC](https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf) (environ 128 Mo, couche texte OCR). Comté de Kilkenny = pages imprimées 411 à 432 ; baronnie de « Skillellogher » = p. 427-428 ; Gowran = p. 414-417. **[FAIT]** (lu le 2026-09-29). La transcription de rootsweb (`irlkik`) répond 403 : non utilisée.
 
 #### 6.4 Trois textes de référence confirmés sur archive.org
 
@@ -423,7 +425,7 @@ L'app `treasure-detector` actuelle est construite entièrement sur des flux WMTS
 
 | Couche France (IGN) | Équivalent Irlande | Disponibilité en flux | Licence |
 |---|---|---|---|
-| Cassini (1756-1815) | Down Survey (1655-6) | [À VÉRIFIER] — visualisateur non confirmé fonctionnel ce jour (§2.1) | Publique / TCD |
+| Cassini (1756-1815) | Down Survey (carte de Shillelogher, 1657) | [FAIT] — images Zoomify lisibles, pas de flux géoréférencé réutilisable identifié (§2.1) | Carte BnF / site TCD |
 | État-major (1820-66) | OS 6-inch, 1ère éd. (1829-34/1839) | [À VÉRIFIER] — GeoHive/Tailte bloqué ici, NLS protégé par CAPTCHA (§2.2-2.3) | Tailte Éireann / CC BY 3.0 (NLS) |
 | Ortho courante/IRC | Orthophotos Tailte Éireann | [À VÉRIFIER] — portail confirmé, endpoint de tuile non testé (§3) | Tailte Éireann |
 | LiDAR HD (0,5 m) | GSI/OPW Open Topographic LiDAR | [FAIT service, couverture lacunaire à Grove] (§4) | CC BY 4.0 |

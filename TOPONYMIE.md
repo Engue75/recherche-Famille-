@@ -82,7 +82,7 @@ Point capital, lu directement dans Carrigan (1905, p.385) : **« The parish chur
 
 | Townland (EN) | Irlandais (logainm) | Formes historiques attestées | Étymologie / sens | Rang | Statut |
 |---|---|---|---|---|---|
-| **Tullaghanbrogue** (paroisse/manoir) | *Tulchán Bróg* | Thulachbroc, Tulachbroc, Tolachanbroc, Tulagbroc (reg. abbaye St Thomas, Dublin, XIII<sup>e</sup> s.) ; Tilhanbrog, Tylabrog, Tyllahtnebrog, Tillaghbrok, Tulohanbrog (Red Book of Ossory) ; Tullaghanbroge (inq. 1607, 1626-7) ; Tullihanbrog (épitaphe 1597) ; Tullohaune (Down Survey, 1655-6) ; Tullaghane (renommé « Cuffe's grove », 1666) | *tulchán* = petit tertre (diminutif de *tulach*) ; second élément *bróg* non résolu [À VÉRIFIER] | **1** | Forme *Tulchán Bróg* [FAIT] : c'est le nom de la paroisse civile sur la fiche logainm de Grove ([26411](https://www.logainm.ie/en/26411), relue par l'orchestrateur le 2026-09-28). ID propre de la paroisse : [À VÉRIFIER] |
+| **Tullaghanbrogue** (paroisse/manoir) | *Tulchán Bróg* | Thulachbroc, Tulachbroc, Tolachanbroc, Tulagbroc (reg. abbaye St Thomas, Dublin, XIII<sup>e</sup> s.) ; Tilhanbrog, Tylabrog, Tyllahtnebrog, Tillaghbrok, Tulohanbrog (Red Book of Ossory) ; Tullaghanbroge (inq. 1607, 1626-7) ; Tullihanbrog (épitaphe 1597) ; Tullohane et Tullohaue (carte du Down Survey, 1657 ; « Tullohaune » selon le SMR) ; Tullaghane (Books of Survey and Distribution ; renommé « Cuffe's grove », 1666) ; Tulleghane (Census 1659) ; Tullehan (texte de la baronnie de Cranagh, Down Survey) | *tulchán* = petit tertre (diminutif de *tulach*) ; second élément *bróg* non résolu [À VÉRIFIER] | **1** | Forme *Tulchán Bróg* [FAIT] : c'est le nom de la paroisse civile sur la fiche logainm de Grove ([26411](https://www.logainm.ie/en/26411), relue par l'orchestrateur le 2026-09-28). ID propre de la paroisse : [À VÉRIFIER] |
 | **Grove** | *An Garrán* ([26411](https://www.logainm.ie/en/26411)) | = Tullaghanbrogue ci-dessus (même lieu, renommé 1666) | *garrán* = bosquet (purement descriptif — voir §5) | **1**\* | [FAIT] |
 | **Kyleandangan** | *Coill an Daingin* ([26413](https://www.logainm.ie/en/26413)) | — | *coill* (bois) + *daingean* (forteresse) : « le bois de la forteresse » | **1** | [FAIT] |
 | **Aghenderry** | *Achadh an Doire* ([26403](https://www.logainm.ie/en/26403)) | — | *achadh* (champ) + *doire* (bois de chênes) — purement descriptif | **3** | [FAIT] |
@@ -179,6 +179,17 @@ Le rang mesure la **force de l'indice historique porté par le nom**, pas un pot
 **6. La segmentation d'un nom peut rester disputée entre sources sérieuses.** Pour Desart Court, logainm.ie donne *Lios Loinín* (« le ringfort de Loinín », nom propre) tandis que Carrigan (1905, p.389) transcrit la prononciation locale *Lischlooineen* et la lit *Lios Cluainín* (« le ringfort du petit pré »). Les deux lectures conservent *lios* (rang 1 dans les deux cas) mais divergent sur le second élément — **non tranché dans ce dossier**, signalé [À VÉRIFIER] dans le geojson.
 
 **7. Les doublons de noms entre baronies piègent le classement, pas l'interprétation.** Le Co. Kilkenny compte plusieurs townlands homonymes distingués uniquement par leur barony (« Grove (Shillelogher By.) », « Raheenduff (Shillelogher By.) »...). Une recherche qui ignore ce suffixe risque de fusionner deux lieux distincts — vérifié cette session en confondant un instant un « Church Hill » du Roscommon avec celui de Grange, Co. Kilkenny (corrigé après vérification croisée townlands.ie/logainm.ie).
+
+**8. Un même lieu change de graphie d'un document à l'autre, dans la même décennie** (relevé du 2026-09-29, formes lues sur pièce dans le Down Survey, les Books of Survey and Distribution, la patente de 1666 citée par Carrigan et le Census de 1659 ; voir HISTOIRE.md §5.1). **[FAIT]**
+
+| Lieu actuel | Carte de baronnie (1657) | BSD | Patente 1666 (Carrigan) | Census 1659 | Autres formes |
+|---|---|---|---|---|---|
+| Grove / Tullaghanbrogue | Tullohane, Tullohaue | Tullaghane | Tullaghane | Tulleghane | Tullehan (texte de la baronnie de Cranagh) |
+| Desart | Lislonenn | Lislonen | Lislonen | (non cité) | Lyslonyn (1607), Lissnonyne (1641) |
+| Derrin | Detenetuke | Petennytewke | Tetenetucke [i.e. Derrenetucke] alias Derrin | Dirrin | Derrenetewke (Carrigan, 1653), Derrintoick alias Dirrinbeg (1641), Dirrim (texte de Cranagh) |
+| Castleinch | Inchewhoolahann | Inshewlaghan | Inchevolahane | Inchiologhan | Castleinch or Inchyolaghan |
+
+Attention : « Dysart » (baronnie de Fassadinin) et « Dysartmoon » (baronnie d'Ida) sont d'autres lieux ; « Cuffe's Desert » désigne Lislonen, paroisse de Tullaghanbrogue. **[À VÉRIFIER]** L'identité de Petennytewke et de Derrenetucke / Derrin (surfaces identiques, aucun texte explicite).
 
 ---
 
