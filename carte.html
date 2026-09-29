@@ -36,6 +36,9 @@
   .lg .n{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums}
   .law{margin-top:12px;border-left:3px solid var(--zone);background:rgba(255,107,90,.10);padding:8px 10px;font-size:11.5px;line-height:1.45;border-radius:0 6px 6px 0}
   .law b{color:#ffb4aa}
+  .ext{display:block;font-size:12px;line-height:1.35;color:var(--txt);text-decoration:none;padding:5px 0}
+  .ext:hover,.ext:focus-visible{color:var(--accent);outline:none}
+  .ext span{display:block;font-size:10.5px;color:var(--mute)}
   .hint{font-size:10.5px;line-height:1.5;color:var(--mute);margin-top:10px}
   .hint a{color:var(--mute)}
   .leaflet-popup-content-wrapper{border-radius:10px}
@@ -94,11 +97,17 @@
     <label class="lg"><input type="checkbox" data-layer="topo" checked><i style="background:var(--topo);border-color:#333"></i>Noms de lieux<span class="n" data-count="topo"></span></label>
     <label class="lg"><input type="checkbox" data-layer="niah" checked><i class="sq" style="background:var(--niah)"></i>Bâtiments historiques (NIAH)<span class="n" data-count="niah"></span></label>
   </div>
+  <div class="sec">
+    <h2>Cartes anciennes (s'ouvrent à part)</h2>
+    <a class="ext" href="https://maps.nls.uk/geo/explore/#zoom=16.0&amp;lat=52.60094&amp;lon=-7.32838&amp;layers=257" target="_blank" rel="noopener">Carte de l'Ordnance Survey, levée en 1839 ↗<span>National Library of Scotland, centrée sur Grove</span></a>
+    <a class="ext" href="https://www.downsurvey.ie/down-survey-maps/" target="_blank" rel="noopener">Carte du Down Survey, 1657 ↗<span>Baronnie de Sheelogher : l'église et le petit bâtiment de « Tullohane »</span></a>
+    <a class="ext" href="https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&amp;center=-7.328378,52.60094&amp;level=16" target="_blank" rel="noopener">Carte officielle des monuments ↗<span>Historic Environment Viewer (National Monuments Service), centrée sur Grove</span></a>
+  </div>
 
   <div class="law"><b>Monuments protégés.</b> En Irlande, avoir un détecteur de métaux sur un monument inscrit est un délit, même éteint, et chercher des objets anciens au détecteur est interdit partout sans autorisation du ministère.</div>
 
   <div class="hint">
-    Positions officielles : Sites and Monuments Record du National Monuments Service (open data du 1er décembre 2025, CC BY 4.0) et NIAH. Noms de lieux : logainm.ie, Carrigan (1905). Les zones de protection ne délimitent pas l'étendue exacte des monuments. Recherche du 28 septembre 2026.
+    Positions officielles : Sites and Monuments Record du National Monuments Service (open data du 1er décembre 2025, CC BY 4.0) et NIAH. Noms de lieux : logainm.ie, Carrigan (1905). Les zones de protection ne délimitent pas l'étendue exacte des monuments. Recherche des 28 et 29 septembre 2026.
   </div>
 </div>
 
