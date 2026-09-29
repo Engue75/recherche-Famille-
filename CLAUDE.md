@@ -17,7 +17,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | Fichier | Rôle |
 |---|---|
 | `README.md` | Index du dossier, ce qu'il y a au point exact |
-| `SYNTHESE.md` + PDF | Version à partager. Le PDF est une impression Chrome d'un rendu HTML de `SYNTHESE.md` ; le gabarit CSS n'est pas versionné : à régénérer quand la synthèse change |
+| `SYNTHESE.md` + PDF | Version à partager. Après toute modification de `SYNTHESE.md` ou de `plan-grove.svg` : `./pdf.sh` (Markdown → HTML → Chrome), puis vérifier le nombre de pages et le rendu |
 | `HISTOIRE.md` | Chronologie sourcée ; §4.6 = les deux châteaux St Leger et la dépossession 1607-1691 |
 | `SOURCES.md` | Sources : URL, accès testé, licence. `[MACHINE LOCALE]` = bloqué depuis une session cloud |
 | `TOPONYMIE.md` + `data/toponymes.geojson` | Noms de lieux (logainm.ie), 50 lieux |
@@ -25,6 +25,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `CADRE_LEGAL.md` | Droit irlandais appliqué au site |
 | `carte.html` | Carte Leaflet autonome. **Données copiées en dur** (`const DATA`, ligne ~107) : modifier les geojson ne met pas la carte à jour |
 | `deploy.sh` | Mise en ligne de la carte |
+| `pdf.sh` | Régénère le PDF de la synthèse (gabarit CSS inclus dans le script) |
 
 ## Carte en ligne
 

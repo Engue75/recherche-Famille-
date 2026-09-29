@@ -12,7 +12,7 @@
 - [CADRE_LEGAL.md](CADRE_LEGAL.md): Droit irlandais cité mot pour mot
 - [SITES.md](SITES.md): Monuments SMR à 5 km ; données dans [data/monuments.geojson](data/monuments.geojson)
 - [TOPONYMIE.md](TOPONYMIE.md): Noms de lieux ; données dans [data/toponymes.geojson](data/toponymes.geojson)
-- [carte.html](carte.html): Carte Leaflet autonome ; [deploy.sh](deploy.sh) la met en ligne
+- [carte.html](carte.html): Carte Leaflet autonome ; [deploy.sh](deploy.sh) la met en ligne ; [pdf.sh](pdf.sh) régénère le PDF de la synthèse
 
 ## Points non évidents (gotchas)
 - Aucune cible ni conseil de prospection : la détection d'objets archéologiques est interdite en Irlande sans consentement ministériel
