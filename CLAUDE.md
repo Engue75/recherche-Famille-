@@ -1,0 +1,43 @@
+# CLAUDE.md — grove-tullaghanbrogue
+
+Dossier de recherche historique et généalogique sur **Grove / Tullaghanbrogue (Co. Kilkenny, Irlande)** : le manoir anglo-normand des St Leger (v. 1202-1653), leur dépossession (1653-1691) et les monuments protégés alentour.
+Point de départ : 52.600940, -7.328378 = site à douves SMR KK023-031004 (townland de Grove, paroisse de Tullaghanbrogue, baronnie de Shillelogher), envoyé par le père d'Engue.
+
+Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-detector-meylargues` (branche `claude/texture-research-new-location-7y49il`, historique repris ici). Sans lien avec l'app de détection (Armous, Meylargues) : ne rien y mélanger, ni dépôt ni projet Railway.
+
+## Règles qui priment
+
+- **Statuts** sur chaque affirmation : [FAIT] vu dans la source (URL + citation) · [À VÉRIFIER] plausible, non confirmé · [HYPOTHÈSE] déduction sans source. Ne jamais faire passer une hypothèse pour un fait. Jamais « fait / en ligne » sans preuve produite dans le même tour.
+- **Loi irlandaise** ([CADRE_LEGAL.md](CADRE_LEGAL.md)) : chercher des objets archéologiques au détecteur est interdit sans consentement ministériel, et avoir un détecteur sur un monument inscrit est un délit. **Aucune cible, aucun scoring, aucun conseil de prospection**, ni dans le dépôt ni sur la carte. Travail historique et généalogique uniquement.
+- **Famille** : la famille d'Engue est St Leger (de Saint Léger). Aucune source consultée n'établit de lien avec les St Leger de Tullaghanbrogue ou de Lyslonine : ne jamais l'affirmer ni le suggérer sans preuve.
+- Droit cité mot pour mot (irishstatutebook.ie). Sources en URL cliquables.
+
+## Fichiers
+
+| Fichier | Rôle |
+|---|---|
+| `README.md` | Index du dossier, ce qu'il y a au point exact |
+| `SYNTHESE.md` + PDF | Version à partager. Le PDF est une impression Chrome d'un rendu HTML de `SYNTHESE.md` ; le gabarit CSS n'est pas versionné : à régénérer quand la synthèse change |
+| `HISTOIRE.md` | Chronologie sourcée ; §4.6 = les deux châteaux St Leger et la dépossession 1607-1691 |
+| `SOURCES.md` | Sources : URL, accès testé, licence. `[MACHINE LOCALE]` = bloqué depuis une session cloud |
+| `TOPONYMIE.md` + `data/toponymes.geojson` | Noms de lieux (logainm.ie), 50 lieux |
+| `SITES.md` + `data/monuments.geojson` | 134 monuments SMR à 5 km, NIAH, folklore |
+| `CADRE_LEGAL.md` | Droit irlandais appliqué au site |
+| `carte.html` | Carte Leaflet autonome. **Données copiées en dur** (`const DATA`, ligne ~107) : modifier les geojson ne met pas la carte à jour |
+| `deploy.sh` | Mise en ligne de la carte |
+
+## Carte en ligne
+
+<https://carte-grove-production.up.railway.app> : projet Railway `grove-tullaghanbrogue`, service `carte-grove` (compte engue75).
+Publier : commiter, puis `./deploy.sh` (envoie `carte.html` du dernier commit, rien d'autre). Preuve ensuite : `railway deployment list` → `SUCCESS` et page chargée sans erreur console.
+
+## Git
+
+- Remote `Engue75/grove-tullaghanbrogue` (**privé**). Commits en français, une intention par commit, auto-push sur `main`.
+- Sous-agents : aucune commande git dans leurs prompts ; `model` toujours explicite (`sonnet` recherche, `haiku` lookup).
+
+## Gotchas réseau
+
+- Mac : `curl -4` (l'IPv6 échoue) et User-Agent de navigateur, sinon 403 sur certains sites.
+- Plusieurs sources sont des applis JavaScript : chercher les appels de données dans le code des pages.
+- Ne jamais contourner un CAPTCHA : le noter et passer par le navigateur avec Engue.

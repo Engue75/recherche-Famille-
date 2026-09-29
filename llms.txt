@@ -1,0 +1,21 @@
+# grove-tullaghanbrogue
+> Dossier historique et généalogique sur Grove / Tullaghanbrogue (Co. Kilkenny, Irlande) : le manoir des St Leger (v. 1202-1653), sa dépossession, les monuments protégés alentour, et une carte en ligne.
+
+## Vue d'ensemble
+- [CLAUDE.md](CLAUDE.md): Règles (statuts, loi irlandaise, famille), rôle des fichiers, mise en ligne
+- [README.md](README.md): Index du dossier et ce qu'il y a au point exact
+
+## Fichiers critiques
+- [SYNTHESE.md](SYNTHESE.md): Version à partager (le PDF en est l'impression)
+- [HISTOIRE.md](HISTOIRE.md): Chronologie sourcée ; §4.6 châteaux St Leger et dépossession 1607-1691
+- [SOURCES.md](SOURCES.md): Sources, accès testé, licences
+- [CADRE_LEGAL.md](CADRE_LEGAL.md): Droit irlandais cité mot pour mot
+- [SITES.md](SITES.md): Monuments SMR à 5 km ; données dans [data/monuments.geojson](data/monuments.geojson)
+- [TOPONYMIE.md](TOPONYMIE.md): Noms de lieux ; données dans [data/toponymes.geojson](data/toponymes.geojson)
+- [carte.html](carte.html): Carte Leaflet autonome ; [deploy.sh](deploy.sh) la met en ligne
+
+## Points non évidents (gotchas)
+- Aucune cible ni conseil de prospection : la détection d'objets archéologiques est interdite en Irlande sans consentement ministériel
+- Aucun lien établi entre la famille St Leger d'Engue et les St Leger de Tullaghanbrogue
+- Les données de carte.html sont copiées en dur : modifier les geojson ne met pas la carte à jour
+- Google étiquette le point « Grange Lower » ; le townland officiel est Grove
