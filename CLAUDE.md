@@ -41,4 +41,7 @@ Publier : commiter, puis `./deploy.sh` (envoie `carte.html` du dernier commit, r
 - Mac : `curl -4` (l'IPv6 échoue) et User-Agent de navigateur, sinon 403 sur certains sites.
 - Plusieurs sources sont des applis JavaScript : chercher les appels de données dans le code des pages.
 - Ne jamais contourner un CAPTCHA : le noter et passer par le navigateur avec Engue.
+- Recensement 1901/1911 : le site de la NAI appelle une API JSON publique (`api-census.nationalarchives.ie/census/query`, `facets`, `query_c19`), plus fiable que le HTML.
+- Tithe Applotment Books : la paroisse est indexée « Grove ». Site NAI hors ligne ; les copies de la Wayback Machine se lisent une requête à la fois, lentement. Au premier HTTP 429, arrêt : archive.org a bloqué cette machine le 2026-09-29. Irish Roots : pages isolées seulement (conditions d'usage).
+- Carte OS de 1839 : tuiles NLS utilisables techniquement, mais la NLS exige un accord écrit avant tout usage public (SOURCES.md §2.3). Ne pas les activer sur la carte en ligne sans cet accord.
 - Down Survey : `downsurvey.tcd.ie` est mort (TLS). Passer par l'API `https://www.downsurvey.ie/wp-json/petty/v1/` et les images BSD ; ne pas appeler `townland-ids-for-tile` (plus de 60 s). Le champ « 1670 » de la base est faux pour Grove : toujours ouvrir l'image BSD (HISTOIRE.md §5.1).
