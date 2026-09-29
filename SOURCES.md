@@ -36,8 +36,8 @@ Cadre légal détaillé → `CADRE_LEGAL.md` (écrit par un autre agent, non rep
 | Kilkenny County Development Plan (volet archéologie) | Politique RMP, renvoi à archaeology.ie | HTML/PDF | [FAIT ancienne version / À VÉRIFIER version en vigueur] | `kilkennycoco.ie/cdp/.../vol1sec9.htm` HTTP 200 ; plan 2021-2027 sur `consult.kilkenny.ie` → connexion refusée [MACHINE LOCALE] | Kilkenny County Council |
 | **Cartes anciennes** |
 | Down Survey (carte 1657) + Books of Survey and Distribution | Carte de baronnie de Shillelogher (« Tullohane »), propriétaires 1641 et bénéficiaires du règlement | Site interactif + API JSON + images | [FAIT] (lu le 2026-09-29, §2.1) | `www.downsurvey.ie` HTTP 200 depuis un Mac ; `downsurvey.tcd.ie` toujours en erreur TLS | Carte : BnF ; BSD : National Archives of Ireland ; site : TCD |
-| OS 6-inch (1839) / 25-inch (~1900) — GeoHive/Tailte | Cadastre + bâti pré-remembrement | Visionneuse web historique | [À VÉRIFIER] | `webapps.geohive.ie` [MACHINE LOCALE, CONNECT échoué] ; `www.geohive.ie` HTTP 200 (portail) ; `osi.maps.arcgis.com` webapp HTTP 200 | Tailte Éireann, licence exacte non relue |
-| National Library of Scotland — maps.nls.uk | OS Ireland 6-inch géoréférencé, 1829-1969 | Viewer + tuiles | [À VÉRIFIER — protection anti-bot] | `/os/6inch-ireland/` HTTP 405 ; `/copyright.html` → CAPTCHA AWS WAF | CC BY 3.0 pour l'usage du viewer (restrictions commerciales sur certaines couches) — via recherche, page d'origine non lue |
+| OS 6-inch (1839) / 25-inch (~1900) — GeoHive/Tailte (MapGenie) | Cadastre + bâti pré-remembrement | Services ArcGIS en ITM (EPSG:2157) | [FAIT] inutilisable hors des visionneuses officielles (§2.2) | `webapps.geohive.ie` n'existe plus (NXDOMAIN) ; services MapGenie : 403 / 499 « Token Required » | Tailte Éireann : réservé à ses applications ; reproduction = permis payant |
+| National Library of Scotland — tuiles OS 6-inch, Kilkenny | OS 6-inch 1re éd. géoréférencée (levé 1839), superposable | XYZ Web Mercator, z1-17, sans clé, CORS ouvert | [FAIT] technique et calage (§2.3) · [À VÉRIFIER] autorisation d'usage public | `mapseries-tilesets.s3.amazonaws.com/os/kilkenny/{z}/{x}/{y}.png` HTTP 200 ; `maps.nls.uk` derrière un CAPTCHA | NLS : autorisation écrite demandée avant tout usage sur un site public |
 | Grand Jury maps du comté de Kilkenny | Cartographie de comté XVIIIe s. | Archives papier | [HYPOTHÈSE] | Non localisé en ligne cette session | — |
 | Taylor & Skinner, *Maps of the Roads of Ireland* (1778) | Routes et gentry seats en 1777-78 | Atlas numérisé | [FAIT existence] | `archive.org/details/TaylorSkinnerMapsOfTheRoadsOfIrelandSurveyed1777` | Domaine public |
 | **Imagerie** |
@@ -55,9 +55,11 @@ Cadre légal détaillé → `CADRE_LEGAL.md` (écrit par un autre agent, non rep
 | OS Name Books de Kilkenny | Formes de noms de lieux relevées ~1830 | Numérisation partielle | [HYPOTHÈSE] | Non localisé précisément cette session | — |
 | **Archives et imprimés** |
 | O'Flanagan 1930 — OS Letters, Kilkenny 1839 | Description de « Tullaghanbrogue » par les topographes de l'OS | Typescript numérisé | [FAIT existence / MACHINE LOCALE lecture] | `askaboutireland.ie` HTTP 403 dans ce conteneur ; original salle de lecture RIA | Public |
-| Griffith's Valuation (1847-1864) | Occupants du townland de Grove au milieu XIXe s. | Livres numérisés + cartes | [FAIT existence / MACHINE LOCALE accès] | `askaboutireland.ie` HTTP 403 ; `irishgenealogy.ie` HTTP 403 (les deux bloqués ici) | Public / Valuation Office |
+| Griffith's Valuation (1847-1864) | Occupants de Grove et porteurs du nom St Leger/Ledger dans le comté (vers 1849-50) | Index par paroisse (Failte Romhat) ; askaboutireland (copies archivées) | [FAIT] index par nom lu (138 paroisses) · [À VÉRIFIER] bailleur immédiat, surface, valeur | `failteromhat.com/kilkenny.php` HTTP 200 ; `askaboutireland.ie` HTTP 403, défi anti-robot (Cloudflare), non contourné | Public / Valuation Office ; Failte Romhat = extraits d'index |
 | Valuation Office — Cancelled Books | Suivi des occupants 1850s-1980s | PDF couleur par comté, non indexés | [FAIT existence] | `historyireland.com/valuation-office-cancelled-books/` HTTP 200 ; conservation Tailte Éireann | Public |
-| Census 1901 / 1911 | Recensement nominatif du townland de Grove | Base de recherche NAI | [À VÉRIFIER — MACHINE LOCALE] | `census.nationalarchives.ie` bloqué | Public / National Archives of Ireland |
+| Census 1901 / 1911 | Recensement nominatif (Grove, porteurs du nom) | Site NAI, nouvelle adresse + API JSON publique | [FAIT] (lu le 2026-09-29) | `nationalarchives.ie/collections/search-the-census/` HTTP 200 ; API `api-census.nationalarchives.ie/census/query` sans authentification ; ancienne adresse `census.nationalarchives.ie` hors service | Public / National Archives of Ireland |
+| Tithe Applotment Books (1823-1837) | Exploitants de la paroisse (indexée « Grove ») et porteurs du nom | Site NAI hors ligne ; copies archivées (Wayback Machine) | [FAIT] paroisse « Grove » (copies de 2014) · [À VÉRIFIER] reste du comté | `titheapplotmentbooks.nationalarchives.ie` hors service ; Wayback : HTTP 429 après lecture en masse, à ne pas refaire | Public / NAI |
+| Irish Roots (`app.irishroots.ie`) | Comptes par nom et par townland (TAB, Griffith's, recensements) | HTML | [À VÉRIFIER] source secondaire, à recouper | HTTP 200 ; conditions d'usage : pas de collecte automatisée, pages isolées seulement | Données NAI + OpenStreetMap |
 | Registry of Deeds | Transactions foncières enregistrées depuis 1708 | Index + mémoriaux, salle de lecture Dublin | [HYPOTHÈSE procédure] | Non testé cette session | Public / Tailte Éireann |
 | Calendar of Ormond Deeds | Actes de la seigneurie d'Ormond (dont Kilkenny) | Volume numérisé, éd. Curtis/IMC | [FAIT] | `archive.org/details/calendaroformond03ormo` (vol. 3) | Domaine public |
 | Irish Fiants (Tudor) | Concessions royales XVIe s. | Reports of the Deputy Keeper (repro.) | [À VÉRIFIER] | Non localisé sur archive.org avec les requêtes testées cette session | — |
@@ -185,29 +187,25 @@ Le texte lu recommande de vérifier systématiquement les mises à jour sur `arc
 
 **Statut** : [FAIT] (accès et lecture). Résultats : HISTOIRE.md §4.6 et §5.1.
 
-#### 2.2 OS 6-inch / 25-inch — GeoHive, Tailte, ArcGIS Online
+#### 2.2 OS 6-inch / 25-inch — Tailte Éireann (GeoHive, MapGenie) : verrouillé (testé le 2026-09-29 depuis un Mac)
 
-- `webapps.geohive.ie/mapviewer/` (le viewer historique cité par la documentation Tailte) échoue avec `CONNECT tunnel failed, 502` → [MACHINE LOCALE], conforme au brief.
-- `www.geohive.ie` (« GeoHive Hub ») répond HTTP 200 mais son contenu n'a pas été exploré en profondeur.
-- `osi.maps.arcgis.com/apps/webappviewer/index.html?id=bc56a1cf08844a2aa2609aa92e89497e` répond HTTP 200 et n'est pas concerné par le blocage de `webapps.geohive.ie` — piste à privilégier en navigateur.
+- `webapps.geohive.ie` n'existe plus (NXDOMAIN sur trois résolveurs). **[FAIT]**
+- Le « Historic 6 inch » officiel est le service **MapGenie 6 Inch First Edition** (couleur et noir et blanc), en **ITM (EPSG:2157)** : il faudrait un système de coordonnées personnalisé dans Leaflet. Sans jeton, le service répond `{"error":{"code":499,"message":"Token Required."}}` et ses relais `utility.arcgis.com` renvoient 403, y compris depuis la carte en ligne. **[FAIT]**
+- Licence (fiche ArcGIS Online du service, champ `licenseInfo`, et conditions de GeoHive) : réservé au compte ArcGIS Online de Tailte et à ses applications, interdit dans une autre application sans permission écrite (contact digidata@osi.ie) ; toute reproduction exige un permis payant (Copyright Permit CP1, <https://tailte.ie/map-shop/map-licences-and-copyright/>). Le Historic Environment Viewer précise que son autorisation de reproduire les données NMS ne couvre pas la cartographie Tailte. **[FAIT]** (relevé du sous-agent)
+- Seule voie : les visionneuses officielles, en lien. La carte du dossier pointe vers le [Historic Environment Viewer centré sur Grove](https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&center=-7.328378,52.60094&level=16) ; ses couches 6-inch y sont désactivées par défaut, et le visiteur doit accepter les conditions.
 
-Aucun endpoint XYZ/WMS ouvert n'a été identifié et testé directement cette session pour les fonds historiques Tailte.
+**Statut** : [FAIT] inutilisable en superposition.
 
-**Statut** : [À VÉRIFIER]
+#### 2.3 National Library of Scotland : tuiles OS 6-inch de Kilkenny (testées le 2026-09-29)
 
-#### 2.3 National Library of Scotland
+- **Tuiles** : `https://mapseries-tilesets.s3.amazonaws.com/os/kilkenny/{z}/{x}/{y}.png`, XYZ Web Mercator, zooms 1 à 17 (18 → 404), emprise du comté (`metadata.json`), sans clé ni contrôle de Referer, `Access-Control-Allow-Origin: *`. Tuile au point (z17, 62867/42937) : HTTP 200, PNG 256 × 256. **[FAIT]** (revérifié par l'orchestrateur)
+- **Édition** : `os/kilkenny` = 1re édition sans courbes de niveau (Kilkenny levé en 1839, publié en 1842 selon les Archives nationales britanniques, MPHH 1/667) ; `os/kilkenny1` (avril 2026) porte des courbes ajoutées, donc un état plus tardif ; `os/kilkenny_2nd` = 2e édition. Les anciennes URL `geo.nls.uk/mapdata2/…` renvoient 404. **[FAIT]** (relevé du sous-agent)
+- **Calage** : bon, écart de 2 à 5 m au plus, invisible jusqu'au zoom 16 ; l'église SMR KK023-030001 tombe sur le symbole « Church (in ruins) » de 1839. Mesures contre Esri, les routes OpenStreetMap et les points SMR. **[FAIT]** (relevé du sous-agent ; rendu revu par l'orchestrateur)
+- **Droits** : l'en-tête du script de la visionneuse NLS (copie archivée du 3 décembre 2025) demande, pour tout usage dans une application web publique, d'écrire d'abord à geo@nls.uk ou maps@nls.uk (« PLEASE REQUEST PERMISSION FIRST ») ; la NLS dit accepter souvent pour de petits sites, sous conditions CC-BY-NC avec mention de la bibliothèque. La page `maps.nls.uk/copyright.html` est derrière un CAPTCHA, non lue. **[FAIT]** pour le texte lu par le sous-agent (copie archivée ; archive.org bloque désormais la relecture) · **[À VÉRIFIER]** la réponse de la NLS.
+- **Décision** : pas de superposition sur la carte publique tant que la NLS n'a pas donné son accord par écrit. En attendant, la carte pointe vers la [visionneuse NLS centrée sur Grove](https://maps.nls.uk/geo/explore/#zoom=16.0&lat=52.60094&lon=-7.32838&layers=257) (numéro de couche repris des liens de la NLS ; page derrière un CAPTCHA, affichage à confirmer par un humain).
+- **Code prêt à activer** après accord (Leaflet 1.9.4, testé sur le domaine de la carte le 2026-09-29) : `L.tileLayer('https://mapseries-tilesets.s3.amazonaws.com/os/kilkenny/{z}/{x}/{y}.png', {minZoom: 8, maxNativeZoom: 17, maxZoom: 20, bounds: [[52.2135, -7.7855], [52.9123, -6.9049]], opacity: 0.6, zIndex: 5, attribution: 'Carte OS 6 pouces, 1<sup>re</sup> éd. (levé 1839), courtesy of the National Library of Scotland'})`, avec une case à cocher et un curseur d'opacité dans le panneau. Ne pas y ajouter `crossOrigin` (piège de cache du navigateur).
 
-La collection existe bien pour l'Irlande : « *Ordnance Survey Maps Six-Inch Ireland, 1829-1969* » (`maps.nls.uk/os/6inch-ireland/`).
-
-Accès direct entravé depuis ce conteneur :
-- `/os/6inch-ireland/` → HTTP 405
-- `/copyright.html` → CAPTCHA AWS WAF (« *Human Verification* », JavaScript requis)
-
-→ à traiter comme **[MACHINE LOCALE]**.
-
-Licence (via recherche documentaire, page d'origine non lue) : Creative Commons Attribution 3.0 Unported pour l'usage du viewer, avec restrictions commerciales possibles sur les feuilles encore sous droits (au-delà de 1955 environ) — à confirmer en navigateur.
-
-**Statut** : [À VÉRIFIER]
+**Statut** : [FAIT] technique · [À VÉRIFIER] autorisation.
 
 #### 2.4 Taylor & Skinner 1778
 
@@ -319,6 +317,8 @@ Les blocages `askaboutireland.ie` (HTTP 403, confirmé à nouveau cette session)
 
 Toutes restent **[MACHINE LOCALE]** pour un accès direct. L'original des OS Letters se consulte aussi en salle de lecture de la Royal Irish Academy.
 
+*Mise à jour du 2026-09-29 (Mac)* : le blocage d'`askaboutireland.ie` est un défi anti-robot Cloudflare (en-tête `cf-mitigated: challenge`) : il faut un navigateur ordinaire, et personne ne doit tenter de le contourner. L'index par nom de Griffith's se lit sans lui (Failte Romhat, HISTOIRE.md §6.3) ; bailleurs, surfaces et valeurs restent à lire. **[FAIT]**
+
 #### 6.2 Valuation Office — Cancelled Books
 
 Conservés désormais par Tailte Éireann (transfert 2023 depuis Abbey Street vers le Distillery Building), numérisés par comté en PDF non indexés — consultables sur demande.
@@ -329,7 +329,7 @@ Procédure décrite sur `historyireland.com/valuation-office-cancelled-books/` (
 
 #### 6.3 Recensements et Registry of Deeds
 
-- **Census 1901/1911** : `census.nationalarchives.ie` reste bloqué (conforme au brief). Aucune alternative gratuite équivalente identifiée cette session → **[MACHINE LOCALE]**.
+- **Census 1901/1911** : **[FAIT]** nouvelle adresse `nationalarchives.ie/collections/search-the-census/` (l'ancienne, `census.nationalarchives.ie`, ne répond plus). Les pages appellent une API JSON publique, sans authentification : `https://api-census.nationalarchives.ie/census/query?surname=…&county=Kilkenny&census_year=1901`, `facets` pour les listes de townlands et de circonscriptions, `query_c19` pour les fragments de 1821-1851. Fiche : `…/census-record/#id=<id>&c20_year=<année>` ; navigation par townland : `…/browse/#census_year=1901&county=Kilkenny&ded=Tullaghanbrogue&townland=Grove`. Noms = index de la NAI, non relus sur les formulaires. Résultats : HISTOIRE.md §6.3 ter.
 - **Registry of Deeds** : non testé cette session → [HYPOTHÈSE] pour la procédure exacte.
 - **Census of Ireland circa 1659** (Pender, Irish Manuscripts Commission, 1939) : [PDF libre à l'IMC](https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf) (environ 128 Mo, couche texte OCR). Comté de Kilkenny = pages imprimées 411 à 432 ; baronnie de « Skillellogher » = p. 427-428 ; Gowran = p. 414-417. **[FAIT]** (lu le 2026-09-29). La transcription de rootsweb (`irlkik`) répond 403 : non utilisée.
 
@@ -426,7 +426,7 @@ L'app `treasure-detector` actuelle est construite entièrement sur des flux WMTS
 | Couche France (IGN) | Équivalent Irlande | Disponibilité en flux | Licence |
 |---|---|---|---|
 | Cassini (1756-1815) | Down Survey (carte de Shillelogher, 1657) | [FAIT] — images Zoomify lisibles, pas de flux géoréférencé réutilisable identifié (§2.1) | Carte BnF / site TCD |
-| État-major (1820-66) | OS 6-inch, 1ère éd. (1829-34/1839) | [À VÉRIFIER] — GeoHive/Tailte bloqué ici, NLS protégé par CAPTCHA (§2.2-2.3) | Tailte Éireann / CC BY 3.0 (NLS) |
+| État-major (1820-66) | OS 6-inch, 1re éd. (levé 1839) | [FAIT] tuiles NLS en Web Mercator (§2.3) ; Tailte verrouillé (§2.2) | NLS : autorisation écrite avant usage public ; Tailte : permis payant |
 | Ortho courante/IRC | Orthophotos Tailte Éireann | [À VÉRIFIER] — portail confirmé, endpoint de tuile non testé (§3) | Tailte Éireann |
 | LiDAR HD (0,5 m) | GSI/OPW Open Topographic LiDAR | [FAIT service, couverture lacunaire à Grove] (§4) | CC BY 4.0 |
 | Cadastre Express | Land Registry / Tailte Éireann (`landdirect.ie`) | [FAIT accessible, HTTP 200] — structure des données non explorée | Tailte Éireann |

@@ -78,6 +78,8 @@ Les St Leger ont tenu Tullaghanbrogue pendant plus de quatre siècles. Carrigan 
 
 En 1905, Carrigan note : « The St. Legers are now almost extinct in this locality ». Le nom se prononçait « Sallinger », en irlandais comme en anglais local. Source : [Carrigan, vol. 3, p. 385-389](https://archive.org/details/historyandantiq01carrgoog).
 
+Les listes nominatives confirment cette disparition locale : ni les registres de la dîme (années 1820-1830), ni Griffith's (vers 1850), ni les recensements de 1901 et 1911 ne citent de St Leger ou de Sallinger à Grove ou dans la paroisse. Le nom se rencontre à une vingtaine de kilomètres au sud-est, autour d'Inistioge : « Salinger » en 1829, « St. Ledger » vers 1850, « St Ledger » et « St Leger » en 1901-1911 (39 fiches sur les deux recensements). Rien n'établit de lien entre ces familles et celle de Grove. Sources : [recensements, National Archives of Ireland](https://nationalarchives.ie/collections/search-the-census/) ; [index de Griffith's](https://www.failteromhat.com/griffiths/kilkenny/inistioge.php).
+
 Ce dossier ne permet pas d'établir un lien avec une famille actuelle. Piste à creuser pour la généalogie : après 1691, beaucoup de jacobites irlandais ont rejoint la France. Rien ne dit ici que Geoffry ou Patrick en fassent partie.
 
 ## Lyslonine (Desart), le second château des St Leger
@@ -144,7 +146,7 @@ Les sites inscrits au RMP de 1996 sont protégés comme Grove. Ailleurs, cherche
 - Où étaient exactement le puits sacré et l'« ancien monastère » du champ « the glebe » (Carrigan 1905) ? Jamais cartographiés, rien de visible au sol.
 - Le château des St Leger était-il sur la motte (SMR), ou à 200 yards au sud-est du cimetière, comme le dit un récit scolaire de 1937 ?
 - Où se trouvait le château St Leger de Lyslonyn (1607) ? Aucune source consultée ne le situe.
-- Le petit bâtiment dessiné à l'est de l'église sur la carte du Down Survey (1657) est-il le château des St Leger ? Le dessin seul ne le dit pas. Reste à voir la carte OS au 1/10 560 de 1839.
+- Le petit bâtiment dessiné à l'est de l'église sur la carte du Down Survey (1657) est-il le château des St Leger ? Le dessin seul ne le dit pas. Sur la carte OS de 1839, on lit « Church (in ruins) », mais aucun château ni « moat » n'a été repéré au point de départ ; à confirmer sur la planche imprimée.
 - « George St Leger gent », cité à Killfane en 1659, est-il le George de Tullaghanbrogue ?
 - Que veulent dire les seconds éléments de Tullaghanbrogue (*bróg* ou *broc*) et de Desart (*Loinín* ou *Cluainín*) ?
 - Qui était « George Comerford de Tullaghanbroge », cité vers 1635 ?
@@ -162,6 +164,8 @@ Les sites inscrits au RMP de 1996 sont protégés comme Grove. Ailleurs, cherche
 
 **Down Survey et recensement de 1659 (lus le 29 septembre 2026).** [Down Survey of Ireland](https://www.downsurvey.ie/) : [carte de la baronnie de Sheelogher, 1657](https://www.downsurvey.ie/down-survey-maps/) (BnF) et [Books of Survey and Distribution, image 407](https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page407.jpg) (National Archives of Ireland, QRO 1/1/3/12) · [Pender, *A Census of Ireland circa 1659* (IMC, 1939)](https://www.irishmanuscripts.ie/digital/censusofireland1659/Census%20Of%20Ireland%201659.pdf), p. 415 et 427.
 
-**À ouvrir dans un navigateur (non consultées).** [cartes historiques GeoHive](https://webapps.geohive.ie/mapviewer/index.html) · [OS Ireland 6-inch, NLS](https://maps.nls.uk/os/6inch-ireland/) · [Griffith's Valuation](https://www.askaboutireland.ie/griffith-valuation/) · [recensements 1901 et 1911](https://www.census.nationalarchives.ie/) · OS Letters de Kilkenny (1839) · *Calendar of Ormond Deeds* · *Irish Fiants* · O'Kelly, *The place-names of County Kilkenny* (1969) · [Barry, *The Medieval Moated Sites of South-Eastern Ireland* (1977)](https://www.fulcrum.org/concern/monographs/gt54kp717).
+**Registres du XIX<sup>e</sup> et du XX<sup>e</sup> siècle (lus le 29 septembre 2026).** [Recensements de 1901 et 1911, National Archives of Ireland](https://nationalarchives.ie/collections/search-the-census/) · [index de Griffith's Valuation, comté de Kilkenny (Failte Romhat)](https://www.failteromhat.com/kilkenny.php) · Tithe Applotment Books de la paroisse, indexée « Grove » (copies archivées du site de la NAI) · [carte OS de 1839, National Library of Scotland](https://maps.nls.uk/geo/explore/#zoom=16.0&lat=52.60094&lon=-7.32838&layers=257).
+
+**À ouvrir dans un navigateur (non consultées).** Bailleurs, surfaces et valeurs de [Griffith's Valuation](https://www.askaboutireland.ie/griffith-valuation/) · OS Letters de Kilkenny (1839) · *Calendar of Ormond Deeds* · *Irish Fiants* · O'Kelly, *The place-names of County Kilkenny* (1969) · [Barry, *The Medieval Moated Sites of South-Eastern Ireland* (1977)](https://www.fulcrum.org/concern/monographs/gt54kp717).
 
 **Carte interactive** des monuments et des noms de lieux : [carte-grove-production.up.railway.app](https://carte-grove-production.up.railway.app). **Dossier complet** (documents et fichiers de données) : dépôt GitHub [Engue75/grove-tullaghanbrogue](https://github.com/Engue75/grove-tullaghanbrogue), privé, accès sur demande.
