@@ -41,3 +41,4 @@ Publier : commiter, puis `./deploy.sh` (envoie `carte.html` du dernier commit, r
 - Mac : `curl -4` (l'IPv6 échoue) et User-Agent de navigateur, sinon 403 sur certains sites.
 - Plusieurs sources sont des applis JavaScript : chercher les appels de données dans le code des pages.
 - Ne jamais contourner un CAPTCHA : le noter et passer par le navigateur avec Engue.
+- Down Survey : `downsurvey.tcd.ie` est mort (TLS). Passer par l'API `https://www.downsurvey.ie/wp-json/petty/v1/` et les images BSD ; ne pas appeler `townland-ids-for-tile` (plus de 60 s). Le champ « 1670 » de la base est faux pour Grove : toujours ouvrir l'image BSD (HISTOIRE.md §5.1).
