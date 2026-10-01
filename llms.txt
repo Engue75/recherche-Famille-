@@ -13,6 +13,7 @@
 - [SITES.md](SITES.md): Monuments SMR à 5 km ; données dans [data/monuments.geojson](data/monuments.geojson)
 - [TOPONYMIE.md](TOPONYMIE.md): Noms de lieux ; données dans [data/toponymes.geojson](data/toponymes.geojson)
 - [carte.html](carte.html): Carte Leaflet autonome ; [deploy.sh](deploy.sh) la met en ligne ; [pdf.sh](pdf.sh) régénère le PDF de la synthèse
+- [data/domaine-1607.geojson](data/domaine-1607.geojson): domaine St Leger de 1607 sur les townlands actuels (hypothèse, HISTOIRE.md §4.7) ; texte source dans [sources/bornage-1607-traduction.md](sources/bornage-1607-traduction.md)
 
 ## Points non évidents (gotchas)
 - Aucune cible ni conseil de prospection : la détection d'objets archéologiques est interdite en Irlande sans consentement ministériel
