@@ -26,6 +26,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `CADRE_LEGAL.md` | Droit irlandais appliqué au site |
 | `carte.html` | Carte Leaflet autonome. **Données copiées en dur** (`const DATA`, ligne ~107) : modifier les geojson ne met pas la carte à jour |
 | `deploy.sh` | Mise en ligne de la carte |
+| `blason.jpg` / `blason.svg` | Armes de la famille d'Engue (gravure rehaussée), couverture du PDF et en-tête du README. Ne vaut pas preuve d'un lien avec les St Leger de Tullaghanbrogue |
 | `pdf.sh` | Régénère le PDF de la synthèse (gabarit CSS inclus dans le script) |
 
 ## Carte en ligne

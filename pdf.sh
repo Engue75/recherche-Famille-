@@ -25,6 +25,7 @@ cat > "$TMP/synthese.html" <<EOF
 <html lang="fr"><head><meta charset="utf-8">
 <base href="file://$REPO/">
 <title>Grove / Tullaghanbrogue — le manoir des St Leger</title>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=block" rel="stylesheet">
 <style>
   @page { size: A4; margin: 14mm 14mm; }
   body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 9.5pt; line-height: 1.45; color: #1d1d1f; margin: 0; }
@@ -43,12 +44,20 @@ cat > "$TMP/synthese.html" <<EOF
   figure { margin: 8pt 0 10pt; }
   figure img { width: 100%; }
   figcaption { font-size: 8pt; color: #6b7280; margin-top: 3pt; }
+  @page cover { margin: 0; }
+  .cover { page: cover; height: 297mm; background: #f0e2c2; display: flex; flex-direction: column; align-items: center; justify-content: center; break-after: page; font-family: "IM Fell English", serif; color: #2b1d12; }
+  .cover img { width: 118mm; box-shadow: 0 1mm 4mm rgba(60,40,10,.25); }
+  .cover .t { font-family: "IM Fell English SC", serif; font-size: 25pt; letter-spacing: 2pt; margin: 14mm 0 2mm; }
+  .cover .s { font-style: italic; font-size: 14pt; }
+  .cover .d { font-family: "IM Fell English SC", serif; font-size: 10pt; letter-spacing: 3pt; margin-top: 10mm; }
   .alert { border-left: 3px solid #c0392b; background: #fdf0ee; padding: 6pt 9pt; margin: 8pt 0 10pt; }
 </style></head><body>
+<section class="cover"><img src="blason.jpg" alt="Armes de la famille de Saint Léger : d'azur fretté d'argent, au chef d'or">
+<div class="t">Grove / Tullaghanbrogue</div><div class="s">Le manoir des St Leger et le domaine de 1607</div><div class="d">RECHERCHE ST LEGER · OCTOBRE 2026</div></section>
 EOF
 cat "$TMP/corps.html" >> "$TMP/synthese.html"
 echo '</body></html>' >> "$TMP/synthese.html"
 
-"$CHROME" --headless=new --disable-gpu --no-pdf-header-footer --allow-file-access-from-files \
+"$CHROME" --headless=new --disable-gpu --no-pdf-header-footer --allow-file-access-from-files --virtual-time-budget=8000 \
   --print-to-pdf="$REPO/Grove-Tullaghanbrogue-St-Leger.pdf" "file://$TMP/synthese.html" 2>/dev/null
 echo "PDF régénéré : $REPO/Grove-Tullaghanbrogue-St-Leger.pdf"
