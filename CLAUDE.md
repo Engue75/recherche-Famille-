@@ -9,7 +9,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 
 - **Statuts** sur chaque affirmation : [FAIT] vu dans la source (URL + citation) · [À VÉRIFIER] plausible, non confirmé · [HYPOTHÈSE] déduction sans source. Ne jamais faire passer une hypothèse pour un fait. Jamais « fait / en ligne » sans preuve produite dans le même tour.
 - **Loi irlandaise** ([CADRE_LEGAL.md](CADRE_LEGAL.md)) : chercher des objets archéologiques au détecteur est interdit sans consentement ministériel, et avoir un détecteur sur un monument inscrit est un délit. **Aucune cible, aucun scoring, aucun conseil de prospection**, ni dans le dépôt ni sur la carte. Travail historique et généalogique uniquement.
-- **Famille** : la famille d'Engue est St Leger (de Saint Léger). Aucune source consultée n'établit de lien avec les St Leger de Tullaghanbrogue ou de Lyslonine : ne jamais l'affirmer ni le suggérer sans preuve.
+- **Famille** : la famille d'Engue (de Saint Léger) descend des St Leger de Tullaghanbrogue **selon sa tradition et ses papiers** (livre des oncles : branche de John, fils Antoine et Mathieu en France vers 1695). Le présenter ainsi, attribué à la famille. Aucune archive publique consultée ne le prouve encore (piste : SHD Vincennes) : ne pas l'écrire comme [FAIT].
 - Droit cité mot pour mot (irishstatutebook.ie). Sources en URL cliquables.
 
 ## Fichiers
@@ -26,7 +26,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `CADRE_LEGAL.md` | Droit irlandais appliqué au site |
 | `carte.html` | Carte Leaflet autonome. **Données copiées en dur** (`const DATA`, ligne ~107) : modifier les geojson ne met pas la carte à jour |
 | `deploy.sh` | Mise en ligne de la carte |
-| `blason.jpg` / `blason.svg` | Armes de la famille d'Engue (gravure rehaussée), couverture du PDF et en-tête du README. Ne vaut pas preuve d'un lien avec les St Leger de Tullaghanbrogue |
+| `blason.jpg` / `blason.svg` | Armes de la famille d'Engue (gravure rehaussée), couverture du PDF et en-tête du README. Lien avec Tullaghanbrogue = tradition familiale, voir « Famille » |
 | `pdf.sh` | Régénère le PDF de la synthèse (gabarit CSS inclus dans le script) |
 
 ## Carte en ligne

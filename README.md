@@ -2,7 +2,7 @@
 
 <p align="center"><img src="blason.jpg" width="280" alt="Armes de la famille de Saint Léger : d'azur fretté d'argent, au chef d'or"></p>
 
-<p align="center"><i>Armes de la famille de Saint Léger (blason familial, devise « Haut et bon », « Fidelis et firma »). Leur port par les St Leger de Tullaghanbrogue n'est pas vérifié.</i></p>
+<p align="center"><i>Armes de la famille de Saint Léger (blason familial, devise « Haut et bon », « Fidelis et firma »). Selon la tradition et les papiers de famille, la famille descend des St Leger de Tullaghanbrogue (branche de John, dont les fils Antoine et Mathieu passent en France vers 1695) ; la preuve d'archives publiques reste à établir.</i></p>
 
 **Point de départ** : capture Google Maps envoyée le 2026-09-28 : `52°36'03.4"N 7°19'42.2"W` = **52.600940, −7.328378** (Google l'étiquette « JM2C+9JH Grange Lower, County Kilkenny »). Onglet ouvert à côté : la page IrishHistory.com « [Moated site, Grove, Co. Kilkenny](https://irishhistory.com/places/moated-site-grove-co-kilkenny/) » (réf. KK05598). Cette page est une reformulation de la fiche officielle du National Monuments Service, sans information supplémentaire.
 **Rédaction** : 2026-09-28 · **Méthode** : celle du dossier d'Armous-et-Cau du projet treasure-detector (histoire, sources, toponymie, inventaire) · **Clé de lecture** : **[FAIT]** sourcé et vérifié · **[À VÉRIFIER]** plausible, non confirmé · **[HYPOTHÈSE]** déduction sans source.
