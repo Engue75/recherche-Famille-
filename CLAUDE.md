@@ -22,6 +22,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `SOURCES.md` | Sources : URL, accès testé, licence. `[MACHINE LOCALE]` = bloqué depuis une session cloud |
 | `TOPONYMIE.md` + `data/toponymes.geojson` | Noms de lieux (logainm.ie), 50 lieux |
 | `SITES.md` + `data/monuments.geojson` | 134 monuments SMR à 5 km, NIAH, folklore |
+| `data/domaine-1607.geojson` + `sources/bornage-1607-traduction.md` | Domaine St Leger de 1607 reconstitué sur les townlands actuels (HYPOTHÈSE, HISTOIRE.md §4.7). Copié en dur dans `carte.html` (`const DOMAINE`) |
 | `CADRE_LEGAL.md` | Droit irlandais appliqué au site |
 | `carte.html` | Carte Leaflet autonome. **Données copiées en dur** (`const DATA`, ligne ~107) : modifier les geojson ne met pas la carte à jour |
 | `deploy.sh` | Mise en ligne de la carte |

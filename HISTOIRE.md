@@ -170,6 +170,23 @@ Les deux châteaux appartenaient alors à des branches Comerford voisines (Castl
 
 **[FAIT] Le nom après 1691 dans les listes nominatives (ajout du 2026-09-29).** À Grove et dans toute la paroisse de Tullaghanbrogue, on ne trouve aucun St Leger, St Ledger, Sallinger ni Salinger dans les Tithe Applotment Books (années 1820-1830), chez Griffith's (vers 1849-1850) ni aux recensements de 1901 et 1911 (§6.2 bis, §6.3, §6.3 ter) : cela va dans le sens de Carrigan (1905, « almost extinct in this locality »). Dans le comté, le nom se rencontre dans le sud-est, autour d'Inistioge (baronnie de Gowran, à une vingtaine de kilomètres de Grove) : « Salinger » et « Sallinger » en 1829, « St. Ledger » et « St. Leger » vers 1850, « St Ledger » et « St Leger » en 1901 et 1911, dans les mêmes townlands à l'orthographe près. **[HYPOTHÈSE]** La graphie « Salinger » de 1829, dans des townlands qui donnent « St. Ledger » vingt ans plus tard, illustre la prononciation « Sallinger » notée par Carrigan. **[À VÉRIFIER]** Le « George S<sup>t</sup> Leger gent » de Killfane en 1659 est dans la même baronnie de Gowran ; rien n'établit de lien entre lui, les St Leger de Tullaghanbrogue et les porteurs du nom au XIX<sup>e</sup> siècle.
 
+### 4.7 Le domaine de 1607 reporté sur la carte (ajout du 2026-10-01)
+
+*Source : la traduction française du bornage de l'inquisition de Thomastown, envoyée par le père d'Engue le 2026-10-01 (transcription dans `sources/bornage-1607-traduction.md`). Couche : `data/domaine-1607.geojson`, visible sur la carte (bouton « Domaine 1607 »).*
+
+**[HYPOTHÈSE] La méthode.** Le bornage de 1607 décrit le tour du domaine par ses voisins : à chaque jonction, il nomme les terres qui se touchent. J'ai pris les limites officielles actuelles des townlands (Tailte Éireann, CC BY 4.0). J'ai gardé ceux de la paroisse de Tullaghanbrogue qui ne relèvent ni du bloc Ballykeefe (comte d'Ormond en 1607), ni de Ballybur (Comerford). Ensuite, j'ai comparé les voisins de ce bloc avec ceux du texte. Les limites des townlands ne sont pas celles de 1607 : elles ont été fixées par l'Ordnance Survey vers 1839, même si elles reprennent souvent des limites plus anciennes.
+
+**[FAIT] Ce qui concorde.**
+- **Surface.** Le bloc de 17 townlands fait **1 199 ha**. Le Down Survey donne aux St Leger 1 840 acres de plantation (Tullaghane 876, Lislonen 520, Petennytewke 444), soit **1 206 ha**. Un acre de plantation vaut 0,6555 ha.
+- **Voisins.** Ils correspondent à ceux du texte : Grange (« Grange Tullaghan ») à l'est, la paroisse de Ballycallan au nord (« terres du Comte d'Ormond à Ballicallan »), Kilballykeefe au nord-ouest (« Killballikiffe »), Ballykeefecastle et Muck à l'ouest (« Ballikife », « bois nommé Muckballikife »), Booly, Tullamaine et Coontraght au sud (« Boly », « Tullaghmain », « fossé appelé Ponteraght »), et la paroisse de Burnchurch au sud-est.
+- **Point de départ.** Black Stick Bridge (OSM, 52.60032, -7.31746), que le tapuscrit identifie au gué « Maddeduffe », tombe à 8 m de la limite est du bloc.
+
+**[À VÉRIFIER] Ce qui ne colle pas encore.**
+- Le **sud-ouest**. Le texte passe par Killaloe, « l'extrémité ouest de Kilbehe » à Callan et « Ballinemony », alors que le bloc s'arrête avant, contre Graigueooly, Foxcover, Greatoak et Knockreagh. Les « deux Ballinemonys » (3 acres grande mesure) ne sont pas localisés.
+- Le townland de **Muck** est-il dans le domaine ou en limite ? Avec lui, le bloc fait 1 271 ha.
+- Les correspondances de forme **Coolapoge / Cowleloppoge** et **Coontraght / Pontraght** reposent sur la ressemblance des noms ; aucun texte ne les écrit.
+- Le partage interne entre Tullaghanbroge, Lyslonyn et Derrin, townland par townland, est déduit, pas sourcé.
+
 ---
 
 ## 5. La confiscation cromwellienne et la fondation du domaine Cuffe/Desart
