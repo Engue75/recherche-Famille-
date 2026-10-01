@@ -99,6 +99,25 @@ Ce dossier ne permet pas d'établir un lien avec une famille actuelle. Piste à 
 
 Le lios (KK022-020) et l'église Cill Féichín avec son enclos (KK022-021) sont inscrits au [RMP de 1996](https://www.archaeology.ie/app/uploads/2025/03/Archaeology-RMP-Kilkenny-Manual-1996-0022.pdf). Les mêmes règles qu'à Grove s'y appliquent : pas de détecteur.
 
+## Le domaine en 1607
+
+**Le domaine d'Edmund St Leger couvrait environ 1 375 ha : la partie des paroisses de Tullaghanbrogue et de Killaloe située dans la baronnie de Shillelogher.** C'est une reconstitution (hypothèse) : on a reporté sur les limites actuelles des townlands le bornage de l'inquisition de Thomastown (5 septembre 1607), transmis par Jean-Christophe St Leger dans la traduction du tapuscrit familial et relu dans Carrigan (vol. 3, p. 387-388).
+
+![Le domaine de 1607 (contour doré) sur la carte en ligne : Grove à l'est, Desart au centre, Derrin et Ballinemony au sud-ouest](domaine-1607.jpg)
+
+| Ce que dit le bornage de 1607 | Ce qu'on retrouve aujourd'hui | Verdict |
+| --- | --- | --- |
+| Départ au gué « le Maddeduffe », à l'est, contre Grange Tulleghan | Black Stick Bridge (« Blackstick Br. » sur la carte de 1839), à 8 m de la limite actuelle entre Grove et Grange | Confirmé |
+| Voisins : Ormond à Ballicalan au nord, Kilballikife et Ballikife à l'ouest, Boly et Tullaghmain au sud, Burnchurch au sud-est | Paroisse de Ballycallan, Kilballykeefe, Ballykeefecastle, Booly, Tullamaine, paroisse de Burnchurch | Confirmé |
+| « Kilbehe », où se touchent les communaux de Callan, Derrin et Ballinemony | Point où se touchent Kylevehagh Commons, Foxcover et Greatoak | Probable |
+| « Monynenemanleman », où se touchent Lislone, Derrin et Ballikiffe | Point Greatwood / Derreen / Muck, sur la limite de baronnie Shillelogher / Crannagh | Probable |
+| « Le Pallagh », où se touchent Dyrn, Gragowlin et Tullaghmain | Point Riesk / Knockreagh / Tullamaine | Probable |
+| Le bois « Muckballikifa », longé par le bornage | Townland de Muck, baronnie de Crannagh (terres d'Ormond) : hors du domaine | Confirmé |
+| Derrin, terre St Leger dans la paroisse de « Killalow » (Down Survey, 1657) | Derreen, Dairyhill, Foxcover et Greatoak, paroisse civile de Killaloe : 300 ha contre 291 ha au Down Survey | Confirmé |
+| 1 840 acres de plantation au Down Survey (1 206 ha) | 1 375 ha sur la carte : l'écart vient de la partie Killaloe, peut-être des bois et du parc de Desart | Non résolu |
+
+Les lieux-dits du bornage (la source Tobernedoihy, le Pallagh, Barneboy, le « buisson des trois seigneurs ») ne figurent pas sur la carte de l'Ordnance Survey de 1839 : leur emplacement exact est perdu. Carte en ligne : <https://carte-grove-production.up.railway.app>, bouton « Domaine 1607 ».
+
 ## Ce que disent les noms de lieux
 
 L'ancien nom désignait le lieu, le nom moderne l'efface. Tullaghanbrogue contient *tulchán*, « le petit tertre » ; Grove, « le bosquet », date de 1666.
@@ -146,6 +165,7 @@ Les sites inscrits au RMP de 1996 sont protégés comme Grove. Ailleurs, cherche
 - Où étaient exactement le puits sacré et l'« ancien monastère » du champ « the glebe » (Carrigan 1905) ? Jamais cartographiés, rien de visible au sol.
 - Le château des St Leger était-il sur la motte (SMR), ou à 200 yards au sud-est du cimetière, comme le dit un récit scolaire de 1937 ?
 - Où se trouvait le château St Leger de Lyslonyn (1607) ? Aucune source consultée ne le situe.
+- D'où vient l'écart de surface entre le domaine reconstitué (1 375 ha) et le Down Survey (1 206 ha) ? Greatwood et Deerpark étaient-ils aux St Leger en 1641 ?
 - Le petit bâtiment dessiné à l'est de l'église sur la carte du Down Survey (1657) est-il le château des St Leger ? Le dessin seul ne le dit pas. Sur la carte OS de 1839, on lit « Church (in ruins) », mais aucun château ni « moat » n'a été repéré au point de départ ; à confirmer sur la planche imprimée.
 - « George St Leger gent », cité à Killfane en 1659, est-il le George de Tullaghanbrogue ?
 - Que veulent dire les seconds éléments de Tullaghanbrogue (*bróg* ou *broc*) et de Desart (*Loinín* ou *Cluainín*) ?
