@@ -172,20 +172,27 @@ Les deux châteaux appartenaient alors à des branches Comerford voisines (Castl
 
 ### 4.7 Le domaine de 1607 reporté sur la carte (ajout du 2026-10-01)
 
-*Source : la traduction française du bornage de l'inquisition de Thomastown, envoyée par le père d'Engue le 2026-10-01 (transcription dans `sources/bornage-1607-traduction.md`). Couche : `data/domaine-1607.geojson`, visible sur la carte (bouton « Domaine 1607 »).*
+*Sources : la traduction française du bornage de l'inquisition de Thomastown, envoyée par le père d'Engue le 2026-10-01 (`sources/bornage-1607-traduction.md`), et le texte anglais de Carrigan (1905, vol. 3, p. 387-388, [OCR archive.org](https://archive.org/download/historyantiquiti0003revw/historyantiquiti0003revw_djvu.txt)). Couche : `data/domaine-1607.geojson`, visible sur la carte (bouton « Domaine 1607 »).*
 
-**[HYPOTHÈSE] La méthode.** Le bornage de 1607 décrit le tour du domaine par ses voisins : à chaque jonction, il nomme les terres qui se touchent. J'ai pris les limites officielles actuelles des townlands (Tailte Éireann, CC BY 4.0). J'ai gardé ceux de la paroisse de Tullaghanbrogue qui ne relèvent ni du bloc Ballykeefe (comte d'Ormond en 1607), ni de Ballybur (Comerford). Ensuite, j'ai comparé les voisins de ce bloc avec ceux du texte. Les limites des townlands ne sont pas celles de 1607 : elles ont été fixées par l'Ordnance Survey vers 1839, même si elles reprennent souvent des limites plus anciennes.
+**[HYPOTHÈSE] La méthode.** Le bornage de 1607 fait le tour du domaine par ses voisins : à chaque jonction, il nomme les terres qui se touchent. J'ai pris les limites officielles actuelles des townlands (Tailte Éireann, CC BY 4.0), puis j'ai cherché l'ensemble dont les voisins et les points triples sont ceux du texte. Les limites des townlands ont été fixées par l'Ordnance Survey vers 1839 : elles reprennent souvent des limites plus anciennes, mais pas toujours.
 
-**[FAIT] Ce qui concorde.**
-- **Surface.** Le bloc de 17 townlands fait **1 199 ha**. Le Down Survey donne aux St Leger 1 840 acres de plantation (Tullaghane 876, Lislonen 520, Petennytewke 444), soit **1 206 ha**. Un acre de plantation vaut 0,6555 ha.
-- **Voisins.** Ils correspondent à ceux du texte : Grange (« Grange Tullaghan ») à l'est, la paroisse de Ballycallan au nord (« terres du Comte d'Ormond à Ballicallan »), Kilballykeefe au nord-ouest (« Killballikiffe »), Ballykeefecastle et Muck à l'ouest (« Ballikife », « bois nommé Muckballikife »), Booly, Tullamaine et Coontraght au sud (« Boly », « Tullaghmain », « fossé appelé Ponteraght »), et la paroisse de Burnchurch au sud-est.
-- **Point de départ.** Black Stick Bridge (OSM, 52.60032, -7.31746), que le tapuscrit identifie au gué « Maddeduffe », tombe à 8 m de la limite est du bloc.
+**Résultat : 19 townlands, 1 375 ha.**
 
-**[À VÉRIFIER] Ce qui ne colle pas encore.**
-- Le **sud-ouest**. Le texte passe par Killaloe, « l'extrémité ouest de Kilbehe » à Callan et « Ballinemony », alors que le bloc s'arrête avant, contre Graigueooly, Foxcover, Greatoak et Knockreagh. Les « deux Ballinemonys » (3 acres grande mesure) ne sont pas localisés.
-- Le townland de **Muck** est-il dans le domaine ou en limite ? Avec lui, le bloc fait 1 271 ha.
-- Les correspondances de forme **Coolapoge / Cowleloppoge** et **Coontraght / Pontraght** reposent sur la ressemblance des noms ; aucun texte ne les écrit.
-- Le partage interne entre Tullaghanbroge, Lyslonyn et Derrin, townland par townland, est déduit, pas sourcé.
+**[FAIT] Ce qui concorde avec le texte.**
+- **Voisins.** Grange (« Grange Tulleghan ») à l'est ; la paroisse de Ballycallan au nord (« lands of the Earl of Ormond in Ballicalan ») ; Kilballykeefe (« Kilballikife ») au nord-ouest ; Ballykeefecastle, Ballykeefe Bog et Muck (« Ballikife », « wood called Muckballikifa ») à l'ouest ; Kylevehagh Commons, Graigueooly et Knockreagh au sud-ouest ; Booly, Tullamaine et Coontraght (« Boly », « Tullaghmain », « ditch called Ponteragh ») au sud ; la paroisse de Burnchurch au sud-est.
+- **Point de départ.** Black Stick Bridge (OSM 52.60032, -7.31746), le gué « le Maddeduffe » (Carrigan, note 2 : « now Black Stick Bridge, near Grange chapel »), tombe à 8 m de la limite est.
+- **Points triples du sud-ouest.** Ce sont des points où trois townlands actuels se touchent, comme le texte le dit pour trois terres :
+  - « Kilbehe, where the town of Callan [the Commons of Callan town], Dyrryn and Ballinemony touch each other » : le point Kylevehagh Commons / Foxcover / Greatoak existe. C'est le seul communal (« commons ») au contact du bloc.
+  - « Ballikiffe, Diryntoyke and Cowlishill have the same bounds » : le point Ballykeefe Bog / Foxcover / Kylenaskeagh existe.
+  - « le Pallagh, where the lands of Dyrn, Gragowlin and Tullaghmain touch each other » : le point Riesk / Knockreagh / Tullamaine existe.
+- **Surface de Derrin.** Derreen, Dairyhill, Foxcover et Greatoak font 300 ha ; le Down Survey donne 444 acres de plantation, soit 291 ha, à Petennytewke (Derrin).
+
+**[HYPOTHÈSE] Les rapprochements de noms.** Rien ne les écrit, ils reposent sur la ressemblance des formes et la position : Kilbehe / Kylevehagh Commons ; Grayggowlin / Graigueooly (avec Knockreagh, si Gragowlin touchait Tullamaine) ; Cowlishill / Kylenaskeagh, alors que le tapuscrit familial dit « Mooretown », qui n'a pas été trouvé ; Ballinemony / Greatoak ; Cowleloppoge / Coolapoge ; Pontraght / Coontraght.
+
+**[À VÉRIFIER] Ce qui ne colle pas.**
+- **La surface autour de Grove.** Par partie, la carte donne Tullaghanbroge 696 ha contre 574 ha au Down Survey (876 acres de plantation), et Lyslonyn 380 ha (avec Greatwood, Riesk et Deerpark, attribution incertaine) contre 341 ha. Il y a environ 120 ha de trop au cœur du manoir. Piste non vérifiée : le « Farrinfreny », parcelle du manoir tenue en 1607 par Richard Comerford de Ballybur, aurait pu être compté chez les Comerford en 1641.
+- **« Aghsowltyn, where the lands of Derryn, Cowlishell and Killaloe touch each other ».** Avec les limites actuelles, Kylenaskeagh s'intercale entre Foxcover et le townland de Killaloe. Soit la limite a bougé, soit « Killaloe » désigne ici une terre plus large que le townland actuel.
+- **Muck.** Le texte longe ce bois sans dire de quel côté il est. Avec lui, le bloc fait 1 447 ha.
 
 ---
 

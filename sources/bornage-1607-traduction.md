@@ -2,7 +2,7 @@
 
 Transcription de 3 photos envoyées par Jean-Christophe St Leger le 2026-10-01 (mail « Idée », IMG_20261001_123518 / 123549 / 123605). Elles montrent un tapuscrit familial en français, la retranscription « des oncles ». La traduction suit Carrigan, *History and Antiquities of the Diocese of Ossory*, 1905, vol. 3, p. 387-388. Les notes entre parenthèses droites (« actuellement… ») sont celles du tapuscrit. Les appels de note (10), (11), (12 & 13), (c), (b) renvoient à des notes que les photos ne montrent pas.
 
-Lecture à l'écran, sans OCR. Les noms propres sont recopiés tels qu'ils sont tapés. **[À VÉRIFIER]** Il faut les comparer avec l'anglais de Carrigan avant de les utiliser comme toponymes.
+Lecture à l'écran, sans OCR. Les noms propres sont recopiés tels qu'ils sont tapés. Comparés le 2026-10-01 avec l'anglais de Carrigan : la traduction est fidèle. Les notes « actuellement Black Stick Bridge » et « Barnabwee » viennent des notes 2 et 4 de Carrigan ; « Cowlishill (Mooretown) » est un ajout du tapuscrit, absent chez Carrigan.
 
 ## Contexte (début de la page 1)
 
