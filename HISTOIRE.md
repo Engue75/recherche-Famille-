@@ -187,12 +187,24 @@ Les deux châteaux appartenaient alors à des branches Comerford voisines (Castl
   - « le Pallagh, where the lands of Dyrn, Gragowlin and Tullaghmain touch each other » : le point Riesk / Knockreagh / Tullamaine existe.
 - **Surface de Derrin.** Derreen, Dairyhill, Foxcover et Greatoak font 300 ha ; le Down Survey donne 444 acres de plantation, soit 291 ha, à Petennytewke (Derrin).
 
+**[FAIT] Le domaine suit les limites de paroisse et de baronnie (vérifié le 2026-10-01).** Selon townlands.ie, qui indique la baronnie et la paroisse civile de chaque townland, les 19 townlands du bloc se répartissent ainsi :
+- **Paroisse civile de Tullaghanbrogue, baronnie de Shillelogher** : Grove, Aghinraheen, Aghenderry, Coolapoge, Kyleandangan, Cappafaulish, Acraroe, Ryelanes, Monavaddra, Coolnabrone, Knockavally, Desart Demesne et Riesk (947 ha). Cela correspond à Tullaghane et Lislonen au Down Survey (1 396 acres de plantation = 915 ha).
+- **Paroisse civile de Killaloe, baronnie de Shillelogher** : Derreen, Dairyhill, Foxcover, Greatoak, Greatwood et Deerpark (429 ha). C'est ce que le Down Survey indique pour Derrin : « Petennytewke », paroisse de « Killalow ».
+
+Les townlands de la paroisse situés dans la baronnie de Crannagh (Ballykeefe, Ballykeefecastle, Ballykeeffe Hill, Kilballykeefe et **Muck**) sont tous hors du domaine : ce sont les terres d'Ormond que le bornage nomme « Ballikife » / « Kilballikife ». Le « wood called Muckballikifa » que longe le bornage est donc le townland de Muck, de l'autre côté de la limite. Le bornage précise d'ailleurs : « Tullaghanbroge, Lisloine otherwise Atymagh, Derynetoyke and Ballinemoney lie in the barony of Shilliligher ». Restent hors du bloc, sans explication : Ballybur (13 ha), Coontraght (9 ha, le « Pontraght » des Comerford de Ballymack), Muck Meadows (4 ha) et Graigueooly (« Grayggowlin »).
+
+**[FAIT] Lecture de la carte de l'Ordnance Survey de 1839** (feuilles de Kilkenny au 6 pouces, tuiles de la National Library of Scotland consultées pour la recherche, non publiées : SOURCES.md §2.3).
+- Les limites actuelles des townlands tombent sur les pointillés de 1839 sur tout le pourtour.
+- « Blackstick Br. » est gravé sur la limite entre Grove, Grange et Ballybur.
+- Au nord et à l'ouest, le pourtour suit la limite de paroisse ; au point Greatwood / Derreen / Muck (« Monynenemanleman »), il rejoint le gros trait de la **limite de baronnie Shillelogher / Crannagh**.
+- Au sud-ouest, le pourtour descend vers le sud le long de Kylevehagh Commons jusqu'à une grand-route, qui sépare ensuite Greatoak de Graigueooly. C'est la séquence du texte : « along by the ditch called Gorteskeboll on the west side, to the highway near Clashnesulty, where Ballinamony aforesaid and the lands of Grayggowlin touch each other ».
+- **[FAIT négatif]** La carte de 1839 ne nomme aucun des lieux-dits du bornage : ni Tobernedoihy, ni Pallagh, ni Barneboy, ni Skiaghnetraie-dierna. Aucune source n'est dessinée au point Rossdama / Grange, où Tobernedoihy devrait se trouver. La recherche de dúchas.ie ne porte que sur les titres des récits et ne donne rien pour ces noms.
+
 **[HYPOTHÈSE] Les rapprochements de noms.** Rien ne les écrit, ils reposent sur la ressemblance des formes et la position : Kilbehe / Kylevehagh Commons ; Grayggowlin / Graigueooly (avec Knockreagh, si Gragowlin touchait Tullamaine) ; Cowlishill / Kylenaskeagh, alors que le tapuscrit familial dit « Mooretown », qui n'a pas été trouvé ; Ballinemony / Greatoak ; Cowleloppoge / Coolapoge ; Pontraght / Coontraght.
 
 **[À VÉRIFIER] Ce qui ne colle pas.**
-- **La surface autour de Grove.** Par partie, la carte donne Tullaghanbroge 696 ha contre 574 ha au Down Survey (876 acres de plantation), et Lyslonyn 380 ha (avec Greatwood, Riesk et Deerpark, attribution incertaine) contre 341 ha. Il y a environ 120 ha de trop au cœur du manoir. Piste non vérifiée : le « Farrinfreny », parcelle du manoir tenue en 1607 par Richard Comerford de Ballybur, aurait pu être compté chez les Comerford en 1641.
+- **La surface.** Le bloc fait 1 375 ha contre 1 206 ha au Down Survey. Pour la partie de Tullaghanbrogue, l'écart est faible (947 ha contre 915 ha). Il se concentre dans la partie de Killaloe (429 ha contre 291 ha). Si Greatwood et Deerpark (129 ha, bois et parc de Desart) appartenaient à Lislonen, c'est le cœur du manoir qui serait trop grand ; s'ils n'étaient pas St Leger en 1641, le total tomberait à 1 246 ha. Le Down Survey ne compte que 44 acres de bois à Lislonen.
 - **« Aghsowltyn, where the lands of Derryn, Cowlishell and Killaloe touch each other ».** Avec les limites actuelles, Kylenaskeagh s'intercale entre Foxcover et le townland de Killaloe. Soit la limite a bougé, soit « Killaloe » désigne ici une terre plus large que le townland actuel.
-- **Muck.** Le texte longe ce bois sans dire de quel côté il est. Avec lui, le bloc fait 1 447 ha.
 
 ---
 
