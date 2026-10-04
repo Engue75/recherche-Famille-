@@ -113,8 +113,9 @@ Le lios (KK022-020) et l'église Cill Féichín avec son enclos (KK022-021) sont
 | « Monynenemanleman », où se touchent Lislone, Derrin et Ballikiffe | Point Greatwood / Derreen / Muck, sur la limite de baronnie Shillelogher / Crannagh | Probable |
 | « Le Pallagh », où se touchent Dyrn, Gragowlin et Tullaghmain | Point Riesk / Knockreagh / Tullamaine | Probable |
 | Le bois « Muckballikifa », longé par le bornage | Townland de Muck, baronnie de Crannagh (terres d'Ormond) : hors du domaine | Confirmé |
+| Ballikife et « Cowlishill », à l'ouest | En 1641, à la comtesse d'Ormond : Ballykeefe (831 acres) et « Cooleshillmore » (Cooleeshal) | Probable |
 | Derrin, terre St Leger dans la paroisse de « Killalow » (Down Survey, 1657) | Derreen, Dairyhill, Foxcover et Greatoak, paroisse civile de Killaloe : 300 ha contre 291 ha au Down Survey | Confirmé |
-| 1 840 acres de plantation au Down Survey (1 206 ha) | 1 375 ha sur la carte : l'écart vient de la partie Killaloe, peut-être des bois et du parc de Desart | Non résolu |
+| 1 840 acres de plantation au Down Survey (1 206 ha) | 1 375 ha sur la carte : l'écart tient presque entier dans Greatwood et Deerpark (bois et parc de Desart) | Non résolu |
 
 Les lieux-dits du bornage (la source Tobernedoihy, le Pallagh, Barneboy, le « buisson des trois seigneurs ») ne figurent pas sur la carte de l'Ordnance Survey de 1839 : leur emplacement exact est perdu. Carte en ligne : <https://carte-grove-production.up.railway.app>, bouton « Domaine 1607 ».
 

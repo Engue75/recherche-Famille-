@@ -24,6 +24,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `TOPONYMIE.md` + `data/toponymes.geojson` | Noms de lieux (logainm.ie), 50 lieux |
 | `SITES.md` + `data/monuments.geojson` | 134 monuments SMR à 5 km, NIAH, folklore |
 | `data/domaine-1607.geojson` + `sources/bornage-1607-traduction.md` | Domaine St Leger de 1607 reconstitué sur les townlands actuels (HYPOTHÈSE, HISTOIRE.md §4.7). Copié en dur dans `carte.html` (`const DOMAINE`) |
+| `domaine-1607/` | Document « carte et méthode » du domaine (`DOMAINE-1607.md` → `pdf.sh` → PDF copié sur le Bureau, n° 6). Figure : `python3 domaine-1607/figure.py` (relancer si la couche change) |
 | `CADRE_LEGAL.md` | Droit irlandais appliqué au site |
 | `EXIL.md` | Après 1691 : la branche passée en France (mission « Sellinger » de 1713, Laurent, Antoine et Mathieu, pedigree de Carrigan p. 203), archives de la famille, pistes |
 | `mission-sellinger/` | Page HTML illustrée de la mission de 1713 (`index.html` + `img/`), copie de l'artifact claude.ai `LU1gnDg8MtCvECm5n5q6h1`. Modifier la page puis republier l'artifact au même lien |

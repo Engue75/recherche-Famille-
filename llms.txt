@@ -16,7 +16,7 @@
 - [EXIL.md](EXIL.md): Après 1691, la branche passée en France : mission « Sellinger » à Hanovre (1713), Laurent, Antoine et Mathieu ; page illustrée dans [mission-sellinger/index.html](mission-sellinger/index.html)
 - [carte.html](carte.html): Carte Leaflet autonome ; [deploy.sh](deploy.sh) la met en ligne ; [pdf.sh](pdf.sh) régénère le PDF de la synthèse
 - [hors-ligne/construire.py](hors-ligne/construire.py): fabrique la carte sans internet à partir de carte.html et du fond OSM [data/osm-fond.json](data/osm-fond.json)
-- [data/domaine-1607.geojson](data/domaine-1607.geojson): domaine St Leger de 1607 sur les townlands actuels (hypothèse, HISTOIRE.md §4.7) ; texte source dans [sources/bornage-1607-traduction.md](sources/bornage-1607-traduction.md)
+- [data/domaine-1607.geojson](data/domaine-1607.geojson): domaine St Leger de 1607 sur les townlands actuels (hypothèse, HISTOIRE.md §4.7) ; texte source dans [sources/bornage-1607-traduction.md](sources/bornage-1607-traduction.md) ; document carte + méthode dans [domaine-1607/DOMAINE-1607.md](domaine-1607/DOMAINE-1607.md)
 
 ## Points non évidents (gotchas)
 - Aucune cible ni conseil de prospection : la détection d'objets archéologiques est interdite en Irlande sans consentement ministériel

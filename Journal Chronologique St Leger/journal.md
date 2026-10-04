@@ -259,3 +259,16 @@ Nouveau document, Découverte, Correction · Fichiers : EXIL.md §2.1, §2.3, §
 
 > [!NOTE]
 > Deux incohérences à soumettre à la famille : la date de naissance d'Antoine (1683 selon le document, 1673 selon Pattou, alors qu'un cadet de 11 ans en 1696 est né vers 1685), et l'ordre des fils de Mathieu (Richard, né en 1733, est dit troisième ; Guillaume, né en 1737, second). Meilleure piste pour une preuve d'archive : les preuves de noblesse de Jean-Bertin et de Louis-Justin, faites sur les pièces venues de Kilkenny.
+
+### Le domaine de 1607 : Cowlishill retrouvé, Ballykeefe écarté, et un document à part
+
+Découverte, Carte, Nouveau document · Fichiers : HISTOIRE.md §4.7, SYNTHESE.md, data/domaine-1607.geojson, domaine-1607/
+
+- [FAIT] Registre des confiscations de la baronnie de Crannagh (BSD, folio 202, [image 493](https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page493.jpg)) : la comtesse d'Ormond tient en 1641 « Ballykeife & Killballykeife, part of Tulloghan parish » (831 acres) et « Cooleshillmore in Killalooe parish » (234 acres). La carte de Crannagh envoyée par le père d'Engue écrit « Coolechill more ».
+- [HYPOTHÈSE] « Cowlishill » du bornage = Cooleshillmore = les townlands actuels de Cooleeshal et de Ballykeefe Bog. Deux bornes de l'ouest se placent alors sur la carte, et l'anomalie d'« Aghsowllyn » notée le 1er octobre disparaît.
+- [HYPOTHÈSE non retenue] Un empiètement du domaine sur Ballykeefe : les townlands actuels du groupe Ballykeefe font 528 ha, autant que la terre d'Ormond de 1641 (545 ha), et le texte de 1607 nomme Ballikife comme voisin.
+- [FAIT] L'écart de surface avec le Down Survey (environ 258 acres de trop sur la carte) tient presque entier dans Greatwood et Deerpark ; les autres parties tombent à moins de 4 % près.
+- Nouveau document « Domaine St Leger de 1607, carte et méthode » (3 pages), copié dans le dossier du Bureau ; carte en ligne et carte hors ligne mises à jour.
+
+> [!NOTE]
+> Reste à savoir si Greatwood et Deerpark, le bois et le parc de Desart, étaient aux St Leger en 1641. La ligne exacte du nord-ouest (la Dromyne, le bois de Muck) reste inconnue à quelques centaines de mètres près.
