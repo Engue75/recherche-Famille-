@@ -2,7 +2,7 @@
 
 *Ajout du 2026-10-04. Ce fichier prolonge [`HISTOIRE.md`](HISTOIRE.md) §4.6 (proscriptions jacobites de 1691) vers la branche passée en France.*
 
-*Point de départ : une note du père d'Engue (2026-10-02) citant la p. 340 de la « Bible » familiale, sur une mission confiée en 1713 par Torcy à « Laurent (Lawrence) », capitaine au régiment de Sheldon. Puis sa réponse du 2026-10-04, avec ce que disent les papiers de famille.*
+*Point de départ : une note du père d'Engue (2026-10-02) citant la p. 340 de la « Bible » familiale, sur une mission confiée en 1713 par Torcy à « Laurent (Lawrence) », capitaine au régiment de Sheldon. Puis sa réponse du 2026-10-04, avec ce que disent les papiers de famille, et le même jour un document familial, « St Leger : Brigades Irlandaises et Legion Irlandaise », qui donne les états de service de chacun (transcription : [`sources/etats-de-service-famille.md`](sources/etats-de-service-famille.md)).*
 
 **Famille** : selon sa tradition et ses papiers, la famille d'Engue descend de John St Leger, dont les fils Antoine et Mathieu passent en France vers 1695 (voir [`CLAUDE.md`](CLAUDE.md), « Famille »). Laurent est leur grand-oncle. Aucune archive publique consultée ici ne prouve encore cette filiation : tout ce qui vient des papiers de famille est attribué comme tel et marqué **[À VÉRIFIER]**.
 
@@ -78,6 +78,14 @@ Les lettres disent qui l'envoie, pas pourquoi. Deux lectures, qui ne s'excluent 
 - chevalier de Saint-Louis en 1729 ; retraite à 73 ans ; mort quatre ans plus tard ;
 - célibataire, sans enfants ; ses petits-neveux Antoine et Mathieu sont à son chevet ; il lègue notamment à Antoine sa paire de pistolets, conservée dans la famille jusqu'à un cambriolage.
 
+**[À VÉRIFIER] Compléments du document familial du 2026-10-04** (sources qu'il cite : archives et correspondances familiales, SHD, O'Callaghan, D'Alton) :
+- régiments : Tyrconnell (armée royale en Irlande), « Royal Regiment of Horses (Horse Guards) » à Saint-Germain-en-Laye, puis Sheldon, Nugent, Fitzjames ;
+- batailles : la Boyne, Aughrim, Limerick en Irlande, puis le départ avec les « Wild Geese » après le traité de Limerick (3 octobre 1691) ; Neerwinden, Crémone, Spire, Ramillies (grièvement blessé), Malplaquet sur le continent ;
+- retraite comme capitaine à 73 ans ;
+- la mission de 1713 en Angleterre « auprès du roi George Ier », confiée par Colbert de Torcy (le père d'Engue note lui-même que George n'est alors qu'électeur de Hanovre : c'est la mission de Hanovre du §1).
+
+**Une incohérence de parenté à lever.** Le message du 2026-10-02 fait d'Antoine et Mathieu les petits-neveux de Laurent ; le document du 2026-10-04 fait de Laurent « le cousin direct de John », leur père. Dans ce second cas, ce sont des petits-cousins.
+
 Pièces détenues par la famille, non consultées ici : brevets, états de service (copies du SHD), lettres de chevalier de Saint-Louis, testament, correspondance avec ses chefs de corps (voir §4).
 
 **[FAIT] Une précision.** Le « Régiment du Roi, cavalerie » (« King's Regiment ») d'où sort Sheldon est le régiment du roi Jacques II en exil (O'Callaghan, §2.3), distinct de la Maison du Roi de Louis XIV.
@@ -94,6 +102,8 @@ Pièces détenues par la famille, non consultées ici : brevets, états de servi
 - armée d'Italie en juillet 1701 (Chiari), Luzzara en 1702, Spire en 1703, Flandre en 1704-1705 ;
 - « By the retirement of Colonel Sheldon, he [Nugent] obtained his regiment, June 16th, 1706 ; changed its name to that of Nugent », puis Ramillies, Oudenarde et Malplaquet. En 1713, le régiment s'appelle donc **Nugent cavalerie**.
 
+**[FAIT] Un St. Leger dans la cavalerie de Tyrconnell en 1689.** Rôle « Régiment de cavallerie de Tyrconnell », colonne des maréchaux des logis : « St. Leger » ; même rôle, « M. Sheldon, lieutenant-colonel » (*Jacobite army in Ireland, 1689*, p. 241, sur [HathiTrust](https://babel.hathitrust.org/) ; vu sur une capture envoyée par le père d'Engue le 2026-09-30, titre exact du volume **[À VÉRIFIER]**). Pas de prénom. Pattou le dit cornette dès 1685 ; ce rôle le place au grade de maréchal des logis.
+
 **[HYPOTHÈSE]** Le parcours que Pattou et la famille donnent à Laurent suit exactement celui du régiment.
 
 ### 2.4 Laurent est-il « M. Sellinger » ?
@@ -106,6 +116,33 @@ Pièces détenues par la famille, non consultées ici : brevets, états de servi
 ---
 
 ## 3. Antoine, Mathieu et la branche française
+
+### 3.0 Selon les états de service de la famille (document du 2026-10-04)
+
+**[À VÉRIFIER]** Tout ce tableau vient des papiers de famille ; les sources publiques qui le recoupent sont aux §3.2 et §3.3.
+
+| Qui | Dates | Parcours selon la famille |
+| --- | --- | --- |
+| John de Johnrothstown (branche de la ville de Kilkenny) | 1635/40 – 1691 | Capitaine dans l'armée de Jacques II, tué à Aughrim. À ne pas confondre avec le suivant. |
+| **John** (branche de Tullaghanbrogue, propriétaire de maisons à Kilkenny, peut-être marchand) | 1650/60 – 1695 | Régiment Butler, puis Mountcashel et Lee ; envoyé en France en 1690 ; Staffarde, la Marsaille. Rentre en Irlande au printemps 1694, retrouve sa femme Honora Leigh (ou Lee) et son fils Antoine. Meurt « à une date voisine de la naissance » de Mathieu (22 mai 1695), « au service du roi », peut-être exécuté ; enterré à St Canice, Kilkenny. Son père, Anthony, est « outlaw » depuis 1692. |
+| Richard (branche de la ville de Kilkenny, famille de marchands) | 1710 – 1745 | Neveu de John. Mère Hellen Meagh ; prénom du père inconnu. Quitte l'Irlande à 18 ans ; régiments Lee, Bulkeley, Rothe ; tué à Fontenoy. |
+| **Antoine** (Anthony) | 1683 – 1747 | Fils aîné de John. Cadet au régiment de Lee dès juin 1696, « à l'âge de 11 ans » ; Lee puis Bulkeley (compagnie O'Neill) ; Augsbourg, Höchstädt, Schorndorf, Malplaquet, Denain, Fribourg, Philippsbourg ; chevalier de Saint-Louis ; retraite à Saint-Omer comme capitaine, à 63 ans. |
+| **Mathieu** (Mathew) | 1695 – 1746 | Fils cadet de John. Cadet au Lee en 1707-1708, lieutenant en second en 1711 ; Lee puis Bulkeley. Muté à Saint-Omer par lettre de cachet de Louis XV en 1739. Volontaire en 1745 dans les « piquets irlandais » envoyés en Écosse, dit « capitaine d'artillerie » (BN Paris), puis « capitaine de cavalerie » (Lord Louis Drummond). Falkirk ; tué à Culloden, mort confirmée par Lord Louis Drummond. La famille garde son brevet de 1711, taché de sang, et une breloque en or attribuée à Charles-Édouard Stuart. |
+| **Jean-Bertin** | 1724 – 1794 | Fils aîné de Mathieu, né à Lille. Bulkeley, puis Royal-Écossais en 1744 ; Dettingen, Fontenoy, Falkirk, Fort Augustus, Fort William, Culloden, Laufeld. Lieutenant sur la liste des prisonniers du marquis d'Eguilles, capitaine chez Bruce Seton (*Prisoners of the '45*). Retraité capitaine en 1762 ; chevalier de Saint-Louis ; obtient une **maintenue de noblesse** sur les papiers emportés en 1695 et des pièces envoyées de Kilkenny ; requête à Marie-Antoinette le 19 avril 1792 ; meurt le 19 janvier 1794. |
+| Guillaume « Billy » | 1737 – 1791 | Fils de Mathieu. Royal-Écossais, puis planteur à Saint-Domingue ; mort lors de la révolte des esclaves. |
+| Richard | 1733 – ? | Fils de Mathieu. Royal-Écossais, Saint-Domingue ; mort dans un naufrage selon la tradition orale. |
+| Louis-Justin-Joseph | 1772 – 1851 | Fils de Jean-Bertin. École royale militaire, capitaine du génie (Brienne), armée du Rhin, professeur à Saint-Cyr ; Légion d'honneur et chevalier de Saint-Louis. |
+| Edmond (branche du comté de Mayo) et ses fils Jean-Edmond, Patrick et Auguste | 1750 – 1809 ? | « Cousin lointain » émigré en 1768 ; médecin, contrôleur de la Marine, mission à Saint-Domingue en 1791, emprisonné à la Conciergerie en 1793. Ses trois fils servent dans la Légion irlandaise de Napoléon (Auguste retrouvé par Nick Dunne-Lynch et Stephen McGarry). |
+
+**Ce que ce document règle.**
+- Le capitaine St. Leger tué à Fontenoy avec le régiment de Rothe (O'Callaghan) est **Richard**. Mathieu survit à Fontenoy et meurt à **Culloden**.
+- Le « lieutenant » des listes françaises et le « capitaine » des listes anglaises sont le même Jean-Bertin (§3.3).
+- Les dates manquantes des orphelins sont données (§3.4).
+
+**Ce qu'il faut encore lever.**
+- **Antoine** : né en 1683 selon ce document, en 1673 selon Pattou. Or un cadet de 11 ans en juin 1696 est né vers 1684-1685.
+- **Ordre des fils de Mathieu** : Guillaume est dit « second fils » (né en 1737) et Richard « troisième » (né en 1733).
+
 
 ### 3.1 Selon Pattou
 
@@ -123,10 +160,16 @@ Fils de Mathieu : **Jean-François Jean-Bertin**, ° 15/08/1724 (Lille, baptisé
 
 **À noter pour ce dossier** : en 1905, la famille rattache sa lignée à la famille de **Ballyfinnan** (Ballyfennon), et Carrigan penche pour la branche de la **ville de Kilkenny** ; Pattou regroupe Tullaghan, Ballyfennon et Kilkenny dans une même « branche de Westling ». Le rattachement à Tullaghanbrogue que porte la tradition familiale (README) reste à concilier avec ces deux sources. **[À VÉRIFIER]** Les échanges avec Carrigan et les carnets de Jean-Bertin (§4) pourraient répondre à l'objection sur les générations.
 
+**[FAIT] Deux Anthony St. Leger proscrits dans la ville de Kilkenny.** Carrigan 1905, vol. 3, p. 46 : « 1690-6. The following citizens of Kilkenny were outlawed and attainted by the victorious Williamites : […] Walter Archer, merchant ; Michael Archer, surgeon ; […] Anthony St. Leger, do. ; […] Anthony St. Leger fitz George, gent. » ([OCR archive.org](https://archive.org/download/historyandantiq01carrgoog/historyandantiq01carrgoog_djvu.txt), édition Google du même volume).
+
+**[HYPOTHÈSE] Le maillon qui répondrait à Carrigan.** La famille et le pedigree de 1905 s'accordent sur le couple Anthony St Leger et Cecilia Archer, parents de John (le père de Mathieu). Ils ne divergent que sur le père d'Anthony : Geoffry de Newtown selon le pedigree, la branche de Tullaghanbrogue selon la famille. Or Kilkenny compte en 1690-96 un « Anthony St. Leger **fitz George** », c'est-à-dire fils d'un George. Si c'est lui, la chaîne devient George de Tullaghanbrogue (héritier en 1625, à 22 ans ; « of Tulloughane » en 1654) → Anthony fitz George (ville de Kilkenny, proscrit en 1690-96) → John († 1695) → Mathieu (né en 1695). Les écarts de génération deviennent normaux, ce qui lève l'objection de Carrigan sur Geoffry. Restent deux inconnues : lequel des deux Anthony est le père de John, et quel George est le père d'Anthony. Les Archer, marchands et chirurgien, sont sur la même liste.
+
 ### 3.3 Des St Leger dans les listes d'O'Callaghan
 
 **[FAIT]** O'Callaghan 1870 : à Fontenoy (1745), « Roth's Regiment. Captains Windham, St. Leger, Grace, and Christian, killed » (p. 365) ; à Inverness, sur la liste des officiers au service de la France qui signent leur parole le 28 avril 1746, « Royal Scotch Regiment. O'Donoghue, Captain — John St. Leger, Captain » (p. 454).
-**[HYPOTHÈSE]** Le premier serait le Richard de Pattou ; le second, Jean-Bertin (Pattou le place à Falkirk et Culloden ; Carrigan le dit « Captain in the French service »).
+**[HYPOTHÈSE]** Le premier serait le Richard de Pattou ; le second, Jean-Bertin (Pattou le place à Falkirk et Culloden ; Carrigan le dit « Captain in the French service »). Le document familial du 2026-10-04 confirme les deux identifications ; il explique aussi le grade de Jean-Bertin : lieutenant sur la liste française du marquis d'Eguilles, capitaine chez Bruce Seton, *Prisoners of the '45* (Scottish History Society), qui l'inscrit sous la forme irlandaise « St.Leger ».
+
+**[FAIT] Un lieutenant St. Leger dans la compagnie du capitaine Archer (1689).** Rôle « Régiment de Richard Butler » : capitaine « Archer », lieutenant « St. Leger », enseigne « Fitz Gerald », 28 hommes (*Jacobite army in Ireland, 1689*, p. 204, HathiTrust ; et D'Alton, *King James's Irish Army List*, vol. II, « Colonel Richard Butler's », lieutenant « —— St. Leger »). Vu sur des captures envoyées par le père d'Engue le 2026-09-30 ; l'OCR d'archive.org de D'Alton ne l'avait pas lu. **[HYPOTHÈSE]** C'est John, le père de Mathieu : la famille le place dans ce régiment, qui passe en France en 1690 avec la brigade de Mountcashel, et sa mère serait une Archer.
 
 ### 3.4 L'énigme des deux orphelins
 
@@ -136,6 +179,12 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 - **[FAIT]** Mathieu est né à Kilkenny en 1695 (Carrigan) ; son fils naît à Lille en 1724. La traversée a eu lieu entre ces deux dates.
 - **[À VÉRIFIER]** Selon Pattou, leur père John, lieutenant dans la Brigade irlandaise en 1689 (Staffarde, Montmélian, la Marsaille), « retourne en Irlande (~1694/95) » ; Antoine est « enrôlé en France (~1695/96) comme cadet » et Mathieu « exilé en France (~1695) ».
 - **Tension à résoudre** : si Antoine est né en 1673, il a 22 ans vers 1695, et Mathieu quelques mois. « Deux petits orphelins » ne décrit que Mathieu. Soit les dates de Pattou sont fausses, soit la traversée de Mathieu est plus tardive, soit la tradition familiale résume deux histoires différentes. Les dates de la « Bible » trancheront.
+
+**[À VÉRIFIER] Ce qu'en dit le document familial du 2026-10-04.**
+- Mathieu est né le 22 mai 1695 ; son père John meurt vers cette date en Irlande et il est enterré à St Canice, à Kilkenny.
+- Antoine est en France en juin 1696, date où il entre comme cadet au régiment de Lee. La traversée a donc eu lieu entre l'été 1695 et le printemps 1696, sans doute depuis Waterford, le port le plus proche de Kilkenny.
+- Les accompagnateurs possibles : les grands-parents Anthony St Leger et Cecilia Archer (Anthony est recherché comme « outlaw »), des tantes, ou des parentes parties avec leurs maris officiers.
+- Qui élève Mathieu jusqu'à son entrée comme cadet en 1707-1708 reste une énigme. La famille renvoie à l'essai de Mary Lyons, *Digne de compassion*.
 
 **Pistes** : le grand-oncle Laurent, déjà en France, qui a pu les faire venir ; les collèges irlandais en France ; les contrôles de troupes des régiments irlandais (cadets) au SHD ; les lettres de naturalité ; les preuves de noblesse de la fin du XVIII<sup>e</sup> siècle, qui remontent la filiation (Pattou, p. 24 : Louis-Justin, né à Saint-Omer en 1772, « admis sur preuves aux écoles militaires (avant 21/06/1783) » ; dans une note dont le rattachement n'est pas clair, il cite un certificat de noblesse de d'Hozier du 16/07/1783 pour une « famille dite irlandaise ») **[À VÉRIFIER]** ; les registres de Lille et de Saint-Omer.
 
@@ -170,7 +219,15 @@ Classé de la piste la plus rentable à la plus lourde.
 5. **Les originaux à Windsor** : Royal Archives, Stuart Papers, numérisés dans Gale *State Papers Online: The Stuart and Cumberland Papers* (abonnement ; gratuit aux National Archives de Kew), [Royal Collection Trust](https://www.rct.uk/collection/royal-archives/royal-archives-online/stuart-cumberland-and-melbourne-papers). Vérifier l'orthographe exacte du nom et chercher un rapport de mission.
 6. **Les archives de Torcy**, Archives diplomatiques (La Courneuve) : Correspondance politique « Brunswick-Hanovre » et « Hanovre supplément » (1710-1714), « Angleterre » 1713 ; Mémoires et documents Angleterre, 7MD/75, qui contient un mémoire de Le Dran (1716) sur la correspondance entre Jacques III et Torcy de 1688 à 1715 ([répertoire 7MD](https://archivesdiplomatiques.diplomatie.gouv.fr/media/b8079867-f312-41e5-bc2b-f555b0257810.pdf)). Numéros de volumes à demander sur place.
 
-**Résultats négatifs** (OCR archive.org, donc à risque d'erreur de lecture) : aucun Saint-Léger, St Leger ni Sellinger dans le *Journal* de Dangeau (t. XIV-XV), les *Mémoires* de Berwick (t. II) et de Torcy (t. I-III), Macpherson, *Original Papers*, les *Lockhart Papers*, Ruvigny, *The Jacobite Peerage* (1904), ni les extraits jacobites des registres de Saint-Germain-en-Laye (Lart, 1910-1912). Aucun officier St Leger dans les rôles de 1689 de D'Alton (*King James's Irish Army List*).
+7. **Les preuves de noblesse** : la maintenue de noblesse de Jean-Bertin et les preuves d'entrée de Louis-Justin à l'École royale militaire (avant juin 1783) reposent sur les pièces d'Irlande. Elles sont sans doute au Cabinet des titres de la BnF (fonds d'Hozier) ou aux Archives nationales **[À VÉRIFIER : cote]**. C'est la meilleure chance d'une preuve d'archive pour la filiation irlandaise.
+8. **Base Léonore** (Légion d'honneur, en ligne) : le dossier de Louis-Justin-Joseph de Saint-Léger (1772-1851) contient en principe son acte de naissance.
+9. **Les listes de l'Écosse (1745-1746)** : la liste des officiers prisonniers du marquis d'Eguilles ; Seton et Arnot, *The Prisoners of the '45* (Scottish History Society, 1928-1929), non trouvé en ligne ; les papiers de Lord Louis Drummond pour la mort de Mathieu.
+10. **Archives nationales** : la requête de Jean-Bertin à Marie-Antoinette (19 avril 1792) ; **SHD** : la lettre de cachet de 1739 mutant Mathieu à Saint-Omer, les contrôles du régiment de Lee (cadets de 1696 et 1707-1708).
+11. **Stephen McGarry**, *Irish Brigades Abroad* (2013), et Nick Dunne-Lynch, pour la branche de Mayo dans la Légion irlandaise.
+
+**Correction (2026-10-04)** : D'Alton porte bien un lieutenant St. Leger dans le régiment de Richard Butler (§3.3) ; le résultat négatif ci-dessous venait d'une erreur de l'OCR.
+
+**Résultats négatifs** (OCR archive.org, donc à risque d'erreur de lecture) : aucun Saint-Léger, St Leger ni Sellinger dans le *Journal* de Dangeau (t. XIV-XV), les *Mémoires* de Berwick (t. II) et de Torcy (t. I-III), Macpherson, *Original Papers*, les *Lockhart Papers*, Ruvigny, *The Jacobite Peerage* (1904), ni les extraits jacobites des registres de Saint-Germain-en-Laye (Lart, 1910-1912). ~~Aucun officier St Leger dans les rôles de 1689 de D'Alton~~ : faux, voir la correction ci-dessus.
 
 ---
 
@@ -184,3 +241,7 @@ Détail des accès et licences : [`SOURCES.md`](SOURCES.md) §6.7.
 - Pattou, « Famille(s) de Saint-Léger », 2023 : [PDF](http://racineshistoire.free.fr/LGN/PDF/Saint-Leger.pdf).
 - *A New English Dictionary on Historical Principles*, partie S-Sh (1914), s.v. *Sellenger's round*.
 - Papiers de la famille de Saint Léger (« Bible » familiale), cités d'après les messages du père d'Engue des 2 et 4 octobre 2026.
+- « St Leger : Brigades Irlandaises et Legion Irlandaise », document familial du 2026-10-04 : [`sources/etats-de-service-famille.md`](sources/etats-de-service-famille.md).
+- J. D'Alton, *Illustrations, Historical and Genealogical, of King James's Irish Army List (1689)*, vol. II : [archive.org](https://archive.org/details/illustrationshi01dalgoog) (l'OCR manque les noms des rôles en petits caractères).
+- *Jacobite army in Ireland, 1689*, p. 204 et 241, sur HathiTrust (captures du père d'Engue ; référence complète à relever).
+- Carrigan 1905, vol. 3, p. 46 (proscrits de la ville de Kilkenny, 1690-96).

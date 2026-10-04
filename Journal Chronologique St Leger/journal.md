@@ -245,3 +245,17 @@ Dossier · Fichiers : Journal Chronologique St Leger/, journal.sh, .githooks/pre
 
 > [!NOTE]
 > Les entrées précédentes ont été reconstituées le 4 octobre, à partir de l'historique des modifications du dossier, du rapport du 30 septembre et du dossier de l'exil. À partir d'ici, chaque entrée est écrite le jour même.
+
+### Les états de service de la famille, et deux rôles de 1689 qui les recoupent
+
+Nouveau document, Découverte, Correction · Fichiers : EXIL.md §2.1, §2.3, §3.0, §3.2-3.4, §5 ; sources/etats-de-service-famille.md
+
+- [À VÉRIFIER] Document familial « St Leger : Brigades Irlandaises et Legion Irlandaise », envoyé par le père d'Engue : états de service de Laurent, des deux John, de Richard, d'Antoine, de Mathieu, de Jean-Bertin, de ses frères et de son fils Louis-Justin, et de la branche de Mayo dans la Légion irlandaise.
+- [FAIT] Rôle de 1689 de la cavalerie de Tyrconnell : un « St. Leger » maréchal des logis, sous le lieutenant-colonel Sheldon. Rôle du régiment de Richard Butler : un lieutenant « St. Leger » dans la compagnie du capitaine Archer (*Jacobite army in Ireland, 1689*, p. 241 et 204 ; D'Alton, vol. II). La famille y place Laurent et John.
+- [FAIT] Carrigan (vol. 3, p. 46) cite deux Anthony St. Leger proscrits à Kilkenny en 1690-96, dont un « Anthony St. Leger fitz George », sur la même liste que des Archer.
+- [HYPOTHÈSE] Si le père de John est cet Anthony fils de George, la chaîne George de Tullaghanbrogue → Anthony → John → Mathieu (né en 1695) a des écarts de génération normaux, et l'objection de Carrigan au pedigree de 1905 tombe.
+- Réglé : le capitaine tué à Fontenoy est Richard ; Mathieu meurt à Culloden ; Jean-Bertin est lieutenant sur la liste française et capitaine sur la liste anglaise.
+- Correction : le résultat « aucun St Leger dans D'Alton » venait d'une erreur d'OCR.
+
+> [!NOTE]
+> Deux incohérences à soumettre à la famille : la date de naissance d'Antoine (1683 selon le document, 1673 selon Pattou, alors qu'un cadet de 11 ans en 1696 est né vers 1685), et l'ordre des fils de Mathieu (Richard, né en 1733, est dit troisième ; Guillaume, né en 1737, second). Meilleure piste pour une preuve d'archive : les preuves de noblesse de Jean-Bertin et de Louis-Justin, faites sur les pièces venues de Kilkenny.
