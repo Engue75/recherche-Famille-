@@ -12,12 +12,14 @@
 - [CADRE_LEGAL.md](CADRE_LEGAL.md): Droit irlandais cité mot pour mot
 - [SITES.md](SITES.md): Monuments SMR à 5 km ; données dans [data/monuments.geojson](data/monuments.geojson)
 - [TOPONYMIE.md](TOPONYMIE.md): Noms de lieux ; données dans [data/toponymes.geojson](data/toponymes.geojson)
+- [EXIL.md](EXIL.md): Après 1691, la branche passée en France : mission « Sellinger » à Hanovre (1713), Laurent, Antoine et Mathieu ; page illustrée dans [mission-sellinger/index.html](mission-sellinger/index.html)
 - [carte.html](carte.html): Carte Leaflet autonome ; [deploy.sh](deploy.sh) la met en ligne ; [pdf.sh](pdf.sh) régénère le PDF de la synthèse
 - [hors-ligne/construire.py](hors-ligne/construire.py): fabrique la carte sans internet à partir de carte.html et du fond OSM [data/osm-fond.json](data/osm-fond.json)
 - [data/domaine-1607.geojson](data/domaine-1607.geojson): domaine St Leger de 1607 sur les townlands actuels (hypothèse, HISTOIRE.md §4.7) ; texte source dans [sources/bornage-1607-traduction.md](sources/bornage-1607-traduction.md)
 
 ## Points non évidents (gotchas)
 - Aucune cible ni conseil de prospection : la détection d'objets archéologiques est interdite en Irlande sans consentement ministériel
-- Aucun lien établi entre la famille St Leger d'Engue et les St Leger de Tullaghanbrogue
+- Aucun lien établi entre la famille St Leger d'Engue et les St Leger de Tullaghanbrogue ; Carrigan (1905, p. 203) rattache la lignée revendiquée par la famille à Ballyfinnan, pas à Tullaghanbrogue
+- « Sellinger », « Sallinger » = prononciation de St Leger ; dans le chiffre jacobite, « Laurence » désigne l'Électeur de Hanovre, pas un prénom
 - Les données de carte.html sont copiées en dur : modifier les geojson ne met pas la carte à jour
 - Google étiquette le point « Grange Lower » ; le townland officiel est Grove

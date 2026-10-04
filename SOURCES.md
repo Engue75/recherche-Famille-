@@ -364,6 +364,21 @@ Trois textes directement cités par le SMR ont été localisés avec leur identi
 - **Old Kilkenny Review** : index en ligne confirmé accessible (`kilkennyarchaeologicalsociety.ie/okr-index/`, HTTP 200).
 - **O'Kelly 1969** : non testé, cité par le SMR uniquement → [HYPOTHÈSE].
 
+#### 6.7 L'exil jacobite en France (ajout du 2026-10-04)
+
+Sources de [`EXIL.md`](EXIL.md) et de [`mission-sellinger/`](mission-sellinger/index.html). Accès testés le 2026-10-02 depuis une session cloud : archive.org y répondait normalement, alors qu'il bloquait le Mac le 2026-09-29.
+
+| Source | Contenu utile | Accès | Statut | Licence |
+|---|---|---|---|---|
+| *Calendar of the Stuart Papers … preserved at Windsor Castle*, HMC, vol. I à VII | Lettres de Berwick à Jacques III (1713-1714) ; clé du chiffre royal (vol. VI, p. xxxvii) | archive.org : `calendarofstuart01grea` à `07grea`, `calendarofstuart0006unse`. Texte OCR `…_djvu.txt` ; images `…/page/nNNN.jpg` ; recherche plein texte `fulltext/inside.php`, qui donne la page et les coordonnées de chaque ligne | [FAIT] | publications de la HMC de 1902-1916, Crown copyright expiré |
+| Stuart Papers originaux (Royal Archives, Windsor) | Originaux des mêmes lettres | Gale, *State Papers Online: The Stuart and Cumberland Papers* : abonnement ; consultation gratuite aux National Archives de Kew. Le site du Royal Collection Trust répond 403 aux requêtes automatiques | [À VÉRIFIER] contenu non vu | Royal Archives |
+| O'Callaghan, *History of the Irish Brigades in the Service of France* (1870) | Régiments du Roi, de Sheldon, de Nugent ; listes de Fontenoy (p. 365) et d'Inverness (p. 454) | archive.org `historyofirishbr00ocaluoft` | [FAIT] | domaine public |
+| Carrigan 1905, vol. 3, p. 202-203 | Pedigree présenté par « Monsieur Jean Maurice de St. Leger, Paris », et objection de Carrigan | archive.org `historyantiquiti0003revw` (§6.4). Cet OCR lit à tort « Salinger » p. 389 : l'image porte *Sallinger* | [FAIT] | domaine public |
+| Pattou, « Famille(s) de Saint-Léger » | Généalogie compilée sans sources primaires : Laurent (p. 17), Antoine, Mathieu et Jean-Bertin (p. 24) | [PDF 2023](http://racineshistoire.free.fr/LGN/PDF/Saint-Leger.pdf) (HTTP 200) ; version 2013 sur stleger.info | [À VÉRIFIER] | droits de l'auteur, citation courte |
+| Archives diplomatiques (La Courneuve), Mémoires et documents Angleterre | 7MD/75 : mémoire de Le Dran (1716) sur la correspondance entre Jacques III et Torcy | [répertoire 7MD (PDF)](https://archivesdiplomatiques.diplomatie.gouv.fr/media/b8079867-f312-41e5-bc2b-f555b0257810.pdf). Les anciens PDF « Hanovre » du site redirigent vers l'accueil | [FAIT] répertoire, pièces non vues | — |
+| SHD Vincennes, sous-série GR Yb | Brevets et commissions par régiment, 1708-1720 (GR Yb 806-810) | [répertoire](https://ia800104.us.archive.org/21/items/GRYbRpertoireMthodiqueISADG/) | [FAIT] répertoire, pièces non vues | — |
+| Portraits (Berwick, Jacques III, Torcy, George I<sup>er</sup>) | Illustrations de la page | Wikimedia Commons. L'API de recherche renvoie souvent HTTP 429 ; les vignettes s'obtiennent directement par `upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[0:2]}/{nom}/500px-{nom}`, h = MD5 du nom de fichier (espaces remplacés par `_`) | [FAIT] | domaine public |
+
 ---
 
 ### 7. Folklore

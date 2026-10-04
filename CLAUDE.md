@@ -24,6 +24,8 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `SITES.md` + `data/monuments.geojson` | 134 monuments SMR à 5 km, NIAH, folklore |
 | `data/domaine-1607.geojson` + `sources/bornage-1607-traduction.md` | Domaine St Leger de 1607 reconstitué sur les townlands actuels (HYPOTHÈSE, HISTOIRE.md §4.7). Copié en dur dans `carte.html` (`const DOMAINE`) |
 | `CADRE_LEGAL.md` | Droit irlandais appliqué au site |
+| `EXIL.md` | Après 1691 : la branche passée en France (mission « Sellinger » de 1713, Laurent, Antoine et Mathieu, pedigree de Carrigan p. 203), archives de la famille, pistes |
+| `mission-sellinger/` | Page HTML illustrée de la mission de 1713 (`index.html` + `img/`), copie de l'artifact claude.ai `LU1gnDg8MtCvECm5n5q6h1`. Modifier la page puis republier l'artifact au même lien |
 | `carte.html` | Carte Leaflet autonome. **Données copiées en dur** (`const DATA`, ligne ~107) : modifier les geojson ne met pas la carte à jour |
 | `hors-ligne/` | Carte sans internet (`carte-hors-ligne.html`, un seul fichier). Après toute modif de `carte.html` : `python3 hors-ligne/construire.py`, puis recopier dans `~/Desktop/RECHERCHE ST LEGER /` (espace final). Fond OSM vectoriel `data/osm-fond.json` (`hors-ligne/osm-fond.py`) ; pas de satellite (CGU Esri) |
 | `deploy.sh` | Mise en ligne de la carte |
