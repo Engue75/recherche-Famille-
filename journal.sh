@@ -122,9 +122,9 @@ page = f'''<!doctype html>
   .fichiers {{ color: var(--gris); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }}
   .statut {{ font: 700 .66em/1 -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: .4px; padding: 3px 6px; border-radius: 3px; vertical-align: 2px; white-space: nowrap; }}
   .fait {{ background: #e3f1e8; color: #22603f; }} .verifier {{ background: #fbe7e3; color: #9a3324; }} .hypothese {{ background: #ece6f6; color: #5b3f8c; }}
-  .emarque {{ background: var(--or-fond); border: 1px solid #ecd9ae; border-left: 5px solid var(--or-bord); border-radius: 4px; padding: 10px 14px 4px; margin: 14px 0 0; color: #3b2e17; font-size: .95em; }}
-  .emarque .etiquette {{ font: 400 .85em/1 var(--titre-sc); letter-spacing: 1.5px; color: var(--or-texte); margin-bottom: 6px; text-transform: uppercase; }}
-  .emarque p {{ margin: 0 0 8px; }}
+  .remarque {{ background: var(--or-fond); border: 1px solid #ecd9ae; border-left: 5px solid var(--or-bord); border-radius: 4px; padding: 10px 14px 4px; margin: 14px 0 0; color: #3b2e17; font-size: .95em; }}
+  .remarque .etiquette {{ font: 400 .85em/1 var(--titre-sc); letter-spacing: 1.5px; color: var(--or-texte); margin-bottom: 6px; text-transform: uppercase; }}
+  .remarque p {{ margin: 0 0 8px; }}
   .pied {{ color: var(--gris); font-size: .85em; margin-top: 30px; text-align: center; }}
   @media (max-width: 560px) {{
     body {{ font-size: 16px; }}
@@ -141,7 +141,7 @@ page = f'''<!doctype html>
     .sommaire, .pied {{ display: none; }}
     .jour h2::before {{ border-color: #fff; }}
     .entree {{ break-inside: avoid-page; }}
-    .emarque {{ break-inside: avoid; }}
+    .remarque {{ break-inside: avoid; }}
     h2, h3 {{ break-after: avoid; }}
   }}
 </style></head><body><div class="page">
@@ -153,6 +153,13 @@ page = f'''<!doctype html>
 <p class="pied">Recherche St Leger · Grove / Tullaghanbrogue, Co. Kilkenny</p>
 </div></body></html>
 '''
+# Chaque entrée a sa remarque, et le cadre a bien son style.
+sans_remarque = [re.sub(r'<.*?>', '', e.split('</h3>')[0]) for e in corps_html.split('<article class="entree">')[1:]
+                 if 'class="remarque"' not in e.split('</article>')[0]]
+if sans_remarque:
+    sys.exit('Entrée sans cadre Remarque (> [!NOTE]) : ' + ' ; '.join(sans_remarque))
+if '.remarque {' not in page:
+    sys.exit('Style du cadre Remarque introuvable dans la page.')
 open(sortie, 'w', encoding='utf-8').write(page)
 PY
 
