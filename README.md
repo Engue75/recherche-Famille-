@@ -58,6 +58,7 @@ Google affiche « Grange Lower » : c'est un libellé de Google, pas le townland
 
 | Fichier | Contenu |
 |---|---|
+| [Journal chronologique](<Journal Chronologique St Leger/journal.md>) ([page web](<Journal Chronologique St Leger/Journal Chronologique St Leger.html>), [PDF](<Journal Chronologique St Leger/Journal Chronologique St Leger.pdf>)) | Chaque découverte, correction ou nouveau document, daté, du 28 septembre 2026 à aujourd'hui, avec une remarque sous chaque entrée. Copie dans le dossier « RECHERCHE ST LEGER » du Bureau. |
 | [`carte.html`](carte.html) | Carte satellite interactive (Leaflet) : les 134 monuments à 5 km par catégorie, les 75 zones de protection, les 50 noms de lieux, les 20 bâtiments NIAH, avec une fiche par point. Fond Esri (satellite) ou OpenStreetMap chargé en direct. Pas d'export GPX. En ligne : <https://carte-grove-production.up.railway.app> (mise à jour : `./deploy.sh`). |
 | [`SYNTHESE.md`](SYNTHESE.md) + [PDF](Grove-Tullaghanbrogue-St-Leger.pdf) | Synthèse lisible en 6 pages : plan du site ([`plan-grove.svg`](plan-grove.svg)), famille St Leger, Lyslonine (Desart), histoire, loi, sources. C'est la version à partager. |
 | [`CADRE_LEGAL.md`](CADRE_LEGAL.md) | Droit irlandais (lois de 1930, 1987, 1994 et 2023) appliqué au site, avec citations exactes, peines, un cas réel et ce qui reste légal. Comparaison France/Irlande. |

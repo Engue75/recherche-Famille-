@@ -4,6 +4,7 @@
 ## Vue d'ensemble
 - [CLAUDE.md](CLAUDE.md): Règles (statuts, loi irlandaise, famille), rôle des fichiers, mise en ligne
 - [README.md](README.md): Index du dossier et ce qu'il y a au point exact
+- [Journal Chronologique St Leger/journal.md](<Journal Chronologique St Leger/journal.md>): Journal daté de chaque découverte et changement ; [journal.sh](journal.sh) le met en page (web + PDF)
 
 ## Fichiers critiques
 - [SYNTHESE.md](SYNTHESE.md): Version à partager (le PDF en est l'impression)

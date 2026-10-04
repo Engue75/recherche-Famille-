@@ -1,0 +1,247 @@
+<!--
+Gabarit d'une entrée (la plus récente en bas, sous le titre de son jour) :
+
+## AAAA-MM-JJ
+
+### Titre court de la découverte ou du changement
+
+Découverte · Fichiers : HISTOIRE.md §x.y
+
+- [FAIT] Ce qui a été vu, avec la source en lien.
+- [À VÉRIFIER] / [HYPOTHÈSE] selon le cas.
+
+> [!NOTE]
+> La remarque : limite, point d'attention, piste suivante.
+
+Types possibles, séparés par une virgule : Découverte, Correction, Mise à jour, Nouveau document, Carte, Dossier, Piste.
+Après modification : ./journal.sh (page web + PDF + copie sur le Bureau).
+-->
+
+# Journal chronologique St Leger
+
+Recherche sur Grove / Tullaghanbrogue (Co. Kilkenny, Irlande) et les St Leger. Chaque découverte, correction ou nouveau document y est consigné à sa date, du plus ancien au plus récent.
+
+Statuts : [FAIT] vu dans la source · [À VÉRIFIER] plausible, non confirmé · [HYPOTHÈSE] déduction sans source. Le cadre doré sous chaque entrée est la remarque : une limite, un point d'attention ou la piste suivante.
+
+## 2026-09-28
+
+### Le point envoyé est un monument protégé
+
+Découverte · Fichiers : CADRE_LEGAL.md
+
+- [FAIT] Le point envoyé par le père d'Engue (52.600940, -7.328378) tombe sur le site à douves SMR KK023-031004, townland de Grove, paroisse de Tullaghanbrogue, baronnie de Shillelogher.
+- [FAIT] C'est le village médiéval déserté de Tullaghanbrogue, inscrit au registre des monuments (RMP) du comté de Kilkenny en 1996 (KK023-030, -031, -032).
+- [FAIT] Lois de 1987 et 1994 lues sur [irishstatutebook.ie](https://www.irishstatutebook.ie/eli/1987/act/17/enacted/en/html) : sur un monument inscrit, posséder un détecteur est un délit ; partout ailleurs, chercher des objets archéologiques demande un consentement ministériel.
+
+> [!NOTE]
+> Conséquence pour tout le dossier : recherche historique et généalogique uniquement, sans cible ni conseil de prospection.
+
+### L'histoire du manoir et les noms de lieux
+
+Découverte · Fichiers : HISTOIRE.md, TOPONYMIE.md, data/toponymes.geojson
+
+- [FAIT] Manoir anglo-normand fondé par William de St Leger : chartes de St Thomas's Abbey, 1202-1230.
+- [FAIT] Les St Leger le tiennent jusqu'à la confiscation de 1653. Inquisitions de 1607 et 1626-7 lues dans le texte latin.
+- [FAIT] En 1666, les terres sont concédées à Joseph Cuffe : c'est l'origine du domaine Desart.
+- 50 noms de lieux relevés (logainm.ie, Carrigan).
+
+> [!NOTE]
+> Source principale : Carrigan, *History and Antiquities of the Diocese of Ossory* (1905), vol. 3, relu dans le [texte intégral](https://archive.org/download/historyantiquiti0003revw/historyantiquiti0003revw_djvu.txt). Une date corrigée au passage : la charte de la grange cistercienne est de 1221-1229 (confirmée en 1252).
+
+### 43 sources inventoriées
+
+Nouveau document · Fichiers : SOURCES.md
+
+- 43 sources en 9 catégories (archéologie, cartes anciennes, archives, folklore…), avec l'adresse, l'accès testé et la licence.
+- [FAIT] Le RMP de Kilkenny de 1996 prouve l'inscription du complexe de Grove.
+
+> [!NOTE]
+> Aucun relevé LiDAR ouvert ne couvre le point (9 index du Geological Survey vérifiés). Plusieurs sites bloquent les requêtes automatiques : ils sont à ouvrir dans un navigateur ordinaire.
+
+### Les monuments autour de Grove
+
+Découverte · Fichiers : SITES.md, data/monuments.geojson
+
+- [FAIT] Le complexe de Grove compte 10 fiches au registre archéologique (SMR) : motte, site à douves, enceinte, village déserté, église, et la tombe d'un St Leger, seigneur de Tullaghanbrogue (Oliver, dans la lecture de Carrigan), mort le 5 septembre 1597, et d'Ellen Comerford, sa femme.
+- 134 monuments dans un rayon de 5 km et 5 bâtiments à l'inventaire du patrimoine bâti (NIAH).
+- Folklore recueilli en 1937-1938 dans 3 écoles (dúchas.ie).
+
+> [!NOTE]
+> Les récits de trésor du folklore sont gardés comme des motifs de conte, sans aucune localisation.
+
+### Les deux châteaux St Leger et la dépossession
+
+Découverte, Correction · Fichiers : HISTOIRE.md §4.6
+
+Relu dans Carrigan 1905, vol. 3, p. 386-389 :
+
+- [FAIT] En 1607, Edmund St Leger tient deux châteaux : Tullaghanbroge et Lyslonyn, l'actuel Desart.
+- [FAIT] 1653 : confiscation sur George et Patrick St Leger, « Irish Papists ». 1654 : ils sont condamnés à la transplantation au Connaught.
+- [FAIT] 20 avril 1691 : Geoffry St Leger « of Dizart » et Patrick St Leger « of Tullaghene » sont mis hors-la-loi comme jacobites.
+- [FAIT] Carrigan note qu'en irlandais le nom se prononce « Sallinger ».
+
+> [!NOTE]
+> Section écrite après l'échange avec la famille. Elle ne prouve pas de lien entre la famille d'Engue et ces St Leger. Correction : Desart Court a brûlé en février 1923 (IRA), et non en 1928.
+
+### Une synthèse à partager et une carte interactive
+
+Nouveau document, Carte · Fichiers : SYNTHESE.md, Grove-Tullaghanbrogue-St-Leger.pdf, plan-grove.svg, carte.html, README.md
+
+- Synthèse de 6 pages A4, avec un plan du site à l'échelle.
+- Carte satellite : 134 monuments en 6 catégories, 75 zones de protection, 50 noms de lieux, 20 bâtiments NIAH, une fiche par point avec le lien vers la fiche officielle.
+- Un index du dossier (README).
+
+> [!NOTE]
+> La carte ne permet ni d'ajouter des points ni d'exporter un tracé GPS, à dessein.
+
+## 2026-09-29
+
+### Le dossier devient un projet à part, la carte passe en ligne
+
+Dossier, Carte · Fichiers : deploy.sh, CLAUDE.md, llms.txt
+
+- Le dossier quitte le projet de l'application de détection pour un dépôt privé à lui.
+- La carte est publiée : <https://carte-grove-production.up.railway.app>
+
+> [!NOTE]
+> Plus rien en commun avec l'application de détection : ni code, ni données, ni mise en ligne.
+
+### Down Survey : les terres des St Leger en 1641 et leur nouveau maître
+
+Découverte, Correction · Fichiers : HISTOIRE.md §5.1, SOURCES.md, TOPONYMIE.md, SYNTHESE.md
+
+Lu sur [downsurvey.ie](https://www.downsurvey.ie/) (carte de la baronnie de Shillelogher, [registre des terres, page 407](https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page407.jpg)) et dans le recensement de 1659 (Pender, Irish Manuscripts Commission) :
+
+- [FAIT] George St Leger, « Irish papist » : Tullaghane, 876 acres, et Lislonen, 520 acres, données à Joseph Cuffe. Les chiffres de Carrigan se retrouvent à l'acre près.
+- [FAIT] Patrick St Leger : Petennytewke (Derrin), même sort.
+- [FAIT] La carte de la baronnie est datée de 1657 par son cartouche (« By Lt Draper Admeasured 1657 »), et non de 1655-6.
+- [FAIT] En 1659, Tulleghane compte 86 habitants et aucun notable nommé. Un « George St Leger gent » vit à Killfane, dans la baronnie de Gowran.
+
+> [!NOTE]
+> [À VÉRIFIER] Le George de Killfane est-il celui de Tullaghanbrogue ? Piège repéré : le champ « 1670 » de la base du site est faux pour Grove (il répète les St Leger). Toujours ouvrir l'image du registre.
+
+### Les cartes anciennes : des liens plutôt qu'une superposition
+
+Carte · Fichiers : carte.html
+
+- Liens vers la carte de l'Ordnance Survey de 1839, la carte du Down Survey de 1657 et la carte officielle des monuments, centrés sur Grove.
+
+> [!NOTE]
+> La National Library of Scotland exige un accord écrit avant de superposer sa carte de 1839 sur un site public ; la version officielle irlandaise est payante. Si on veut la superposition, il faut d'abord écrire à la NLS.
+
+### Le nom après 1691 : plus personne à Grove, des porteurs autour d'Inistioge
+
+Découverte, Correction · Fichiers : HISTOIRE.md §4.6, §6.2 bis, §6.3, §6.3 ter, SOURCES.md, SYNTHESE.md, pdf.sh
+
+- [FAIT] Aucun St Leger, St Ledger ni Sallinger à Grove ni dans la paroisse : registres de la dîme (années 1820-1830), [Griffith's](https://www.failteromhat.com/griffiths/kilkenny/tullaghanbrogue.php) (vers 1850), [recensements de 1901 et 1911](https://nationalarchives.ie/collections/search-the-census/).
+- [FAIT] Le nom vit dans le sud-est du comté, autour d'Inistioge, à une vingtaine de kilomètres : « Salinger » en 1829, « St. Ledger » vers 1850, puis 8 « St Leger » et 31 « St Ledger » en 1901-1911.
+- [FAIT] Grove : 21 lignes chez Griffith's (et non 18 comme écrit la veille), 6 habitants en 1901, 11 en 1911.
+- La synthèse et son PDF sont mis à jour.
+
+> [!NOTE]
+> [HYPOTHÈSE] « Salinger » en 1829, là où on lit « St. Ledger » vingt ans plus tard, illustre la prononciation notée par Carrigan. [À VÉRIFIER] Aucun lien établi entre ces familles d'Inistioge et les St Leger de Tullaghanbrogue. Archive.org a bloqué nos requêtes ce jour-là : les registres de la dîme d'Inistioge restent à finir.
+
+## 2026-09-30
+
+### Le rapport « De Cromwell à la France (1597-1746) »
+
+Nouveau document · Fichiers : hors dépôt, sur le Bureau : RECHERCHE ST LEGER / 1 - Les St Leger de Tullaghanbrogue (rapport).pdf
+
+Rapport de 22 pages en réponse au message de Jean-Christophe de Saint Leger, complété le soir même avec ses corrections. Ce qu'il avance :
+
+- La famille ne quitte pas la région après Cromwell : en 1665, Patrick et George St Leger habitent la ville de Kilkenny.
+- 1689 : les Cuffe sont évincés ; trois St Leger servent dans l'armée de Jacques II. En 1691, ils sont mis hors-la-loi.
+- Le rapport classe comme fait qu'un capitaine St Leger du régiment de Rothe est tué à Fontenoy le 11 mai 1745 (O'Callaghan, 1870, p. 365). Selon la famille, c'est Richard, neveu de John.
+- Selon la famille : vers 1695, Antoine (11 ans) et Mathieu, fils de John, arrivent en France et servent dans les Brigades irlandaises ; Mathieu meurt à Culloden en 1746. La lignée se poursuit par Jean-Bertin, né à Lille en 1724, puis à Paris.
+
+> [!NOTE]
+> Ce rapport n'est pas dans le dépôt. La partie France (Antoine, Mathieu, Fontenoy) est reprise et sourcée le 4 octobre dans le dossier de l'exil ; le reste (1665 à Kilkenny, éviction des Cuffe en 1689, les trois St Leger de l'armée de Jacques II) n'est pas encore recoupé ici. Deux écarts avec le dossier : il date la carte du Down Survey de 1655 (le cartouche dit 1657) et cite un LiDAR 1 m du Geological Survey, alors qu'aucun LiDAR ouvert n'avait été trouvé sur le point le 28 septembre. À reprendre source par source.
+
+## 2026-10-01
+
+### Le domaine St Leger de 1607 dessiné sur la carte
+
+Découverte, Carte · Fichiers : HISTOIRE.md §4.7, data/domaine-1607.geojson, sources/bornage-1607-traduction.md, carte.html
+
+Point de départ : la traduction française du bornage de l'inquisition de Thomastown (1607), tapuscrit familial envoyé par le père d'Engue. Méthode : trouver l'ensemble de townlands actuels dont les voisins et les points de jonction sont ceux du texte. Trois passes dans la journée :
+
+1. Premier tracé : 17 townlands.
+2. Le sud-ouest calé sur le texte anglais de Carrigan : Foxcover et Greatoak entrent ; trois points de jonction du texte (Kilbehe, Cowlishill, le Pallagh) se retrouvent sur les limites actuelles.
+3. Recoupement avec la carte de 1839 et les paroisses civiles : Muck, dans une autre baronnie, sort du domaine.
+
+- Résultat : 19 townlands, 1 375 ha.
+- [FAIT] Tous sont dans la baronnie de Shillelogher : paroisse de Tullaghanbrogue (947 ha, soit Tullaghane et Lislonen) et paroisse de Killaloe (429 ha, soit Derrin), exactement comme au Down Survey.
+- [FAIT] Le gué où commence le bornage, « le Maddeduffe », est l'actuel Black Stick Bridge, à 8 m de la limite est.
+
+> [!NOTE]
+> [HYPOTHÈSE] Le tracé reste une reconstitution. Il dépasse le Down Survey (1 375 ha contre 1 206), surtout côté Killaloe (429 ha contre 291) : Greatwood et Deerpark (129 ha, bois et parc de Desart) en faisaient-ils partie ? Aucun lieu-dit du bornage (Tobernedoihy, Pallagh…) n'est écrit sur la carte de 1839.
+
+### La synthèse s'enrichit du domaine de 1607
+
+Mise à jour · Fichiers : SYNTHESE.md, domaine-1607.jpg, Grove-Tullaghanbrogue-St-Leger.pdf
+
+- Nouvelle section sur le domaine de 1607, avec la carte du tracé.
+
+> [!NOTE]
+> C'est ce PDF qui est rangé en n° 2 dans le dossier du Bureau.
+
+### Le blason de la famille en couverture
+
+Nouveau document · Fichiers : blason.jpg, blason.svg, pdf.sh, README.md, carte.html ; sur le Bureau : Blason - propositions
+
+- Armes « d'azur fretté d'argent, au chef d'or », dessinées en plusieurs versions ; retenue : la gravure rehaussée aux couleurs d'époque.
+- Placées en couverture du PDF, en tête de l'index du dossier et dans l'en-tête de la carte.
+
+> [!NOTE]
+> Le lien entre la famille d'Engue et les St Leger de Tullaghanbrogue repose sur la tradition et les papiers de famille (livre des oncles : branche de John, fils Antoine et Mathieu en France vers 1695). Aucune archive publique consultée ne le prouve encore. Piste : le Service historique de la Défense, à Vincennes.
+
+### La carte sans internet, et le dossier du Bureau
+
+Carte, Dossier · Fichiers : hors-ligne/, data/osm-fond.json ; sur le Bureau : RECHERCHE ST LEGER
+
+- Carte hors ligne en un seul fichier, avec un fond OpenStreetMap intégré (routes, chemins, haies, bâtiments, eau, bois) : elle s'ouvre sans connexion.
+- Dossier « RECHERCHE ST LEGER » sur le Bureau : 1, le rapport ; 2, la synthèse ; 3, la carte interactive ; 4, la carte hors ligne ; le raccourci vers la carte en ligne ; les propositions de blason.
+
+> [!NOTE]
+> Pas de vue satellite hors ligne : les conditions d'Esri l'interdisent.
+
+## 2026-10-02
+
+### Une note de la « Bible » familiale : la mission de 1713
+
+Piste · Fichiers : EXIL.md
+
+- Note du père d'Engue citant la page 340 de la « Bible » familiale : en 1713, Torcy, ministre de Louis XIV, confie une mission à « Laurent (Lawrence) », capitaine au régiment de Sheldon.
+- Deux recherches lancées en parallèle : sources françaises, puis sources irlandaises et jacobites.
+
+> [!NOTE]
+> La note datait la lettre de juin et envoyait l'agent en Angleterre : les deux points sont corrigés le 4 octobre, à la lecture des lettres elles-mêmes.
+
+## 2026-10-04
+
+### La mission « Sellinger » à Hanovre (1713) et la branche française
+
+Découverte, Correction, Nouveau document · Fichiers : EXIL.md, mission-sellinger/, HISTOIRE.md §4.6, SOURCES.md §6.7, README.md
+
+Lu dans le *Calendar of the Stuart Papers* (vol. I et VI), chaque citation relue sur l'image de la page :
+
+- [FAIT] 24 juillet 1713, Berwick à Jacques III : « I believe M. Tallon will employ M. Sellinger (St. Leger) in Mr. Horne's (Elector of Hanover's) country ». Torcy envoie un St Leger chez l'Électeur de Hanovre ([page 270-271](https://archive.org/details/calendarofstuart01grea/page/n379/mode/2up)).
+- [FAIT] 31 août 1713 : départ prévu sous quatre ou cinq jours, équipé par Torcy. Après septembre 1713, plus aucune lettre n'en parle.
+- [FAIT] Dans la clé du chiffre de Jacques III, « Selinger » a son propre numéro : S 1.
+- [FAIT] 28 mars 1714 : la conversion exigée de Jacques III bloque sa restauration. La reine Anne meurt le 1er août 1714 et l'Électeur de Hanovre devient le roi George Ier.
+- [À VÉRIFIER] Laurent de Saint-Léger (1659-1737), d'après les papiers de famille et la généalogie Pattou : cavalerie de Tyrconnell, Brigade irlandaise, blessé à Ramillies en 1706, chevalier de Saint-Louis en 1729.
+- [FAIT] En 1905, Carrigan (p. 203) publie le pedigree remis par un Jean Maurice de St Leger, de Paris : il fait naître Mathieu à Kilkenny en 1695 et son fils à Lille en 1724, et se rattache aux St Leger de Ballyfinnan. Carrigan en doute et penche pour la branche de la ville de Kilkenny.
+- Une page illustrée de la mission (lettres, portraits, chiffre, carte) : dans le dossier et sur [claude.ai](https://claude.ai/artifact/LU1gnDg8MtCvECm5n5q6h1).
+
+> [!NOTE]
+> [HYPOTHÈSE] Laurent est-il « M. Sellinger » ? Très cohérent, pas prouvé : aucune lettre ne donne son prénom, son grade ni son régiment. Piège : dans ces lettres, « Laurence » est un nom de code de l'Électeur, pas le prénom de Laurent. [À VÉRIFIER] Le rattachement à Tullaghanbrogue porté par la tradition reste à concilier avec Ballyfinnan (1905) et la branche de Kilkenny (Carrigan). Prochaine étape : les papiers de Laurent pour 1712-1715, puis son acte de sépulture à Mézières (1737) et le SHD.
+
+### Ouverture du journal chronologique
+
+Dossier · Fichiers : Journal Chronologique St Leger/, journal.sh, .githooks/pre-commit
+
+- Chaque découverte, correction, nouveau document ou changement de la carte est désormais consigné ici, daté, avec sa remarque.
+- Le journal existe en page web et en PDF ; une copie part dans le dossier du Bureau à chaque mise à jour.
+
+> [!NOTE]
+> Les entrées précédentes ont été reconstituées le 4 octobre, à partir de l'historique des modifications du dossier, du rapport du 30 septembre et du dossier de l'exil. À partir d'ici, chaque entrée est écrite le jour même.
