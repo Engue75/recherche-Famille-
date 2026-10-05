@@ -6,7 +6,7 @@ set -euo pipefail
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 REPO="$(git rev-parse --show-toplevel)"
 PDF="$REPO/domaine-1607/Domaine-St-Leger-1607.pdf"
-BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /6 - Domaine St Leger de 1607, carte et méthode.pdf"
+BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/6 - Domaine St Leger de 1607, carte et méthode.pdf"
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 

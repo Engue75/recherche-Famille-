@@ -29,11 +29,12 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `EXIL.md` | Après 1691 : la branche passée en France (mission « Sellinger » de 1713, Laurent, Antoine et Mathieu, pedigree de Carrigan p. 203), archives de la famille, pistes |
 | `mission-sellinger/` | Page HTML illustrée de la mission de 1713 (`index.html` + `img/`), copie de l'artifact claude.ai `LU1gnDg8MtCvECm5n5q6h1`. Modifier la page puis republier l'artifact au même lien |
 | `carte.html` | Carte Leaflet autonome. **Données copiées en dur** (`const DATA`, ligne ~107) : modifier les geojson ne met pas la carte à jour |
-| `hors-ligne/` | Carte sans internet (`carte-hors-ligne.html`, un seul fichier). Après toute modif de `carte.html` : `python3 hors-ligne/construire.py`, puis recopier dans `~/Desktop/RECHERCHE ST LEGER /` (espace final). Fond OSM vectoriel `data/osm-fond.json` (`hors-ligne/osm-fond.py`) ; pas de satellite (CGU Esri) |
+| `hors-ligne/` | Carte sans internet (`carte-hors-ligne.html`, un seul fichier). Après toute modif de `carte.html` : `python3 hors-ligne/construire.py`, puis recopier dans `~/Desktop/RECHERCHE ST LEGER /Recherches St leger/Cartes/` (espace final après LEGER). Fond OSM vectoriel `data/osm-fond.json` (`hors-ligne/osm-fond.py`) ; pas de satellite (CGU Esri) |
 | `deploy.sh` | Mise en ligne de la carte |
 | `blason.jpg` / `blason.svg` | Armes de la famille d'Engue (gravure rehaussée), couverture du PDF et en-tête du README. Lien avec Tullaghanbrogue = tradition familiale, voir « Famille » |
 | `pdf.sh` | Régénère le PDF de la synthèse (gabarit CSS inclus dans le script) |
-| `Journal Chronologique St Leger/` + `journal.sh` | Journal daté de la recherche : `journal.md` (source) → page web + PDF dans le dossier, copiés dans `~/Desktop/RECHERCHE ST LEGER /Journal Chronologique St Leger/` |
+| `Journal Chronologique St Leger/` + `journal.sh` | Journal daté de la recherche : `journal.md` (source) → page web + PDF dans le dossier, copiés dans `~/Desktop/RECHERCHE ST LEGER /Recherches St leger/Journal Chronologique St Leger/` |
+| Bureau : `Recherches St leger/Pièces jointes/` | Pièces des mails avec le père (depuis sept. 2026, une sous-dossier par mail) et sources consultées. Pas dans le dépôt |
 
 ## Carte en ligne
 

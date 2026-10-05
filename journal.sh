@@ -7,7 +7,7 @@ CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 REPO="$(git rev-parse --show-toplevel)"
 DOSSIER="$REPO/Journal Chronologique St Leger"
 NOM="Journal Chronologique St Leger"
-BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /$NOM"
+BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/$NOM"
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
