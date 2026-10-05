@@ -288,3 +288,16 @@ Découverte, Mise à jour, Nouveau document, Dossier · Fichiers : EXIL.md §3.0
 
 > [!NOTE]
 > Le grade ne concorde pas : « lieutenant » dans la pièce du SHD, « capitaine d'artillerie » dans le certificat de Melfort. La « Bible » transcrit l'arrêt de 1783 sans le reproduire : l'original est à chercher aux Archives nationales. La photo du SHD est en basse définition, et une meilleure prise de vue préciserait la date et la cote.
+
+### Le dossier Saint-Léger de la BnF : les pièces de 1777, lues en ligne
+
+Découverte, Nouveau document · Fichiers : EXIL.md §3.5, §3.6
+
+- [FAIT] La cote donnée par la famille est juste : BnF, Chérin 183, dossier 3664, numérisé sur [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10081108f/f183.item). Chérin y résume les six pièces de Jean-Bertin : l'attestation du maire de Kilkenny (24 janvier 1777), la généalogie de Molloy (27 janvier 1777), le certificat de Melfort (1781), le certificat du collège des Irlandais sur la naissance de Mathieu (22 mai 1695) et deux extraits de baptême à Saint-Omer.
+- [FAIT] Les pièces de 1777 font descendre Mathieu de Geoffroy St Leger « de Newtown » et d'Hélène Knaresborough, par Antoine (et Cécile Archer) puis Jean (et Honora Leigh). Molloy ajoute que ce Geoffroy perdit ses biens après 1641, donnés à un Cuffe dont l'arrière-petit-fils fut fait baron de Desart en 1733.
+- [HYPOTHÈSE] Ce sort est celui de George de Tullaghanbrogue (registre de 1653) : Molloy aurait réuni deux hommes sous un seul nom. Les générations penchent aussi pour George.
+- [FAIT] Louis-Justin dans la base Léonore (LH/2437/64) : né le 6 août 1772 à Saint-Omer, parrain son oncle Guillaume-Joseph ; membre de la Légion d'honneur en 1804 comme capitaine du génie.
+- La seconde cote (Nouveau d'Hozier 206) ne contient pas de dossier Saint-Léger.
+
+> [!NOTE]
+> Ni l'attestation ni la généalogie de 1777 ne nomment George ou Tullaghanbrogue : la correction « lire George » vient de la « Bible ». Pistes suivantes : l'arrêt du 21 juin 1783 aux Archives nationales (série E), et le dossier d'élève de Louis-Justin (Archives nationales, fonds de l'École royale militaire).
