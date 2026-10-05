@@ -272,3 +272,19 @@ Découverte, Carte, Nouveau document · Fichiers : HISTOIRE.md §4.7, SYNTHESE.m
 
 > [!NOTE]
 > Reste à savoir si Greatwood et Deerpark, le bois et le parc de Desart, étaient aux St Leger en 1641. La ligne exacte du nord-ouest (la Dromyne, le bois de Muck) reste inconnue à quelques centaines de mètres près.
+
+## 2026-10-05
+
+### Les réponses de la famille, la maintenue de 1783 et une pension pour la veuve d'un officier de Culloden
+
+Découverte, Mise à jour, Nouveau document, Dossier · Fichiers : EXIL.md §3.0, §3.5, §5
+
+- [À VÉRIFIER] Selon la famille, George a deux fils, Patrick et Anthony, mariés tous deux à des Archer. Anthony est le père de John, John celui d'Antoine et de Mathieu : l'« Anthony fitz George » de Carrigan est bien ce maillon. Laurent est un fils de Patrick, cousin germain de John.
+- [À VÉRIFIER] « Bible », p. 384-387, transcription de l'arrêt du Conseil du 21 juin 1783 qui maintient Jean-Bertin dans sa noblesse : « cinq degrés d'une filiation suivie » jusqu'à « Geoffroi (lire George) », un aïeul qui vivait en 1641. Cela fait exactement Jean-Bertin, Mathieu, John, Anthony, George.
+- [FAIT] Pièce du SHD (photo de Philippe Florentin) : en 1748, le prince Charles-Édouard demande « 150 à la veuve du S<sup>r</sup> de S<sup>t</sup> Leger ci-devant lieutenant dans la Brigade de Bulkeley qui a servi 30 ans et est mort des blessures qu'il a reçues à la bataille de Culloden ». [HYPOTHÈSE forte] C'est Mathieu.
+- Réglé : Antoine est né en 1683 (son testament) ; Richard (1733) est le second fils de Mathieu, Guillaume (1737) le troisième.
+- Cotes à vérifier à la BnF : Chérin 183, dossier 3664, et Nouveau d'Hozier 206.
+- Nouveau dossier « Pièces jointes » sur le Bureau : les pièces des mails échangés depuis septembre, et les registres et scans consultés pendant la recherche.
+
+> [!NOTE]
+> Le grade ne concorde pas : « lieutenant » dans la pièce du SHD, « capitaine d'artillerie » dans le certificat de Melfort. La « Bible » transcrit l'arrêt de 1783 sans le reproduire : l'original est à chercher aux Archives nationales. La photo du SHD est en basse définition, et une meilleure prise de vue préciserait la date et la cote.
