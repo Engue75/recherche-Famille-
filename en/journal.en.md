@@ -326,3 +326,25 @@ New document, Map, Folder · Files: en/, journal.sh, pdf.sh, deploy.sh
 
 > [!NOTE]
 > Every new finding will need to be recorded in both languages. Quotations from English sources (Carrigan, registers) are given in their original English, not translated back.
+
+### The Latin text of the 1607 inquisition, and Bunbury's article on the Cuffes
+
+Discovery, Correction · Files: HISTOIRE.md §4.3, §5.2; sources/bornage-1607-traduction.md
+
+- [FACT] The original of the Thomastown inquisition is located: *Inquisitionum Repertorium* I (1826), Kilkenny, James I, no. 2, "Ib' 5 Sept' an' 5", [scan view 153](https://archive.org/details/india.history.resource.77918/page/n153/mode/1up). Edmund's property at the bottom of the left column, the Latin bounds at the top of the right column.
+- [FACT] The same inquisition names "Patric' Sentleger de Kilken'", who holds two crofts in Kilkenny from Edmund ("Oliver's croft", "James his croft"): the city branch, already tied to the head of Tullaghanbroge in 1607.
+- [FACT] Turtle Bunbury's article (2002), archived copy sent by Engue's father: Joseph Cuffe elected MP for Knocktopher in 1665 and unseated on petition; confirmed in 1678 in possession of Castleinch; 420 acres "in Killaloe"; Agmondesham mayor of Kilkenny from June to December 1687, then MP in 1695-1699 despite an inquiry into fabricated voters.
+- Correction: Bunbury inverts the two names of the 1666 patent; Carrigan gives Tullaghane = Cuffe's grove and Lislonen = Cuffe's Desert.
+
+> [!NOTE]
+> The article names no St Leger. It settles two family recollections: the seat lost on petition was a seat in Parliament (Knocktopher), not a mayoralty, and the "1678 confirmation" concerns Castleinch.
+
+### The English version brought up to date
+
+Update · Files: en/RAPPORT-1597-1746.en.md, en/SYNTHESE.en.md, en/journal.en.md, SYNTHESE.md
+
+- The English report now includes Bunbury's article: Joseph Cuffe MP for Knocktopher in 1665, confirmed at Castleinch in 1678, Agmondesham mayor in 1687. The question "Cuffe mayor of Kilkenny in 1678" is closed.
+- Both summaries (French and English) link directly to the page of the 1607 inquisition in the *Repertorium*.
+
+> [!NOTE]
+> The French report "Les St. Leger de Tullaghanbrogue" (Claude document) still has the old version on the Cuffes: to be aligned with the English report.

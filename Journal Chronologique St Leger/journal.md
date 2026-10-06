@@ -338,3 +338,13 @@ Découverte, Correction · Fichiers : HISTOIRE.md §4.3, §5.2 ; sources/bornage
 
 > [!NOTE]
 > L'article ne nomme aucun St Leger. Il règle deux souvenirs de la famille : le siège perdu sur pétition était un siège de député (Knocktopher), pas une mairie, et la « confirmation de 1678 » porte sur Castleinch.
+
+### La version anglaise mise à jour
+
+Mise à jour · Fichiers : en/RAPPORT-1597-1746.en.md, en/SYNTHESE.en.md, en/journal.en.md, SYNTHESE.md
+
+- Le rapport anglais intègre l'article de Bunbury : Joseph Cuffe député de Knocktopher en 1665, confirmé à Castleinch en 1678, Agmondesham maire en 1687. La question « Cuffe maire de Kilkenny en 1678 » est close.
+- Les deux synthèses (française et anglaise) renvoient directement à la page de l'inquisition de 1607 dans le *Repertorium*.
+
+> [!NOTE]
+> Le rapport français « Les St. Leger de Tullaghanbrogue » (document Claude) garde encore l'ancienne version sur les Cuffe : à aligner sur le rapport anglais.
