@@ -1,6 +1,7 @@
 # Inquisition de Thomastown (5 septembre 1607) — traduction française du bornage
 
 Transcription de 3 photos envoyées par Jean-Christophe St Leger le 2026-10-01 (mail « Idée », IMG_20261001_123518 / 123549 / 123605). Elles montrent un tapuscrit familial en français, la retranscription « des oncles ». La traduction suit Carrigan, *History and Antiquities of the Diocese of Ossory*, 1905, vol. 3, p. 387-388. Les notes entre parenthèses droites (« actuellement… ») sont celles du tapuscrit. Les appels de note (10), (11), (12 & 13), (c), (b) renvoient à des notes que les photos ne montrent pas.
+**Texte latin original** : *Inquisitionum Repertorium* I (1826), Kilkenny, Jacques I<sup>er</sup>, n° 2 : [vue 153 du scan sur archive.org](https://archive.org/details/india.history.resource.77918/page/n153/mode/1up) ; copie locale `sources/inquisition-thomastown-1607-repertorium-p153.jpg`.
 
 Lecture à l'écran, sans OCR. Les noms propres sont recopiés tels qu'ils sont tapés. Comparés le 2026-10-01 avec l'anglais de Carrigan : la traduction est fidèle. Les notes « actuellement Black Stick Bridge » et « Barnabwee » viennent des notes 2 et 4 de Carrigan ; « Cowlishill (Mooretown) » est un ajout du tapuscrit, absent chez Carrigan.
 

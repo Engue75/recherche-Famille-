@@ -326,3 +326,15 @@ Nouveau document, Carte, Dossier · Fichiers : en/, journal.sh, pdf.sh, deploy.s
 
 > [!NOTE]
 > Chaque nouvelle découverte devra être reportée dans les deux langues. Les citations de sources anglaises (Carrigan, registres) sont rendues dans leur anglais d'origine, pas retraduites.
+
+### Le texte latin de l'inquisition de 1607, et l'article de Bunbury sur les Cuffe
+
+Découverte, Correction · Fichiers : HISTOIRE.md §4.3, §5.2 ; sources/bornage-1607-traduction.md
+
+- [FAIT] L'original de l'inquisition de Thomastown est localisé : *Inquisitionum Repertorium* I (1826), Kilkenny, Jacques Ier, n° 2, « Ib' 5 Sept' an' 5 », [vue 153 du scan](https://archive.org/details/india.history.resource.77918/page/n153/mode/1up). Biens d'Edmund en bas à gauche, bornage latin en haut à droite.
+- [FAIT] La même inquisition cite « Patric' Sentleger de Kilken' », qui tient d'Edmund deux enclos à Kilkenny (« Oliver's croft », « James his croft ») : la branche de la ville, liée au chef de Tullaghanbroge dès 1607.
+- [FAIT] Article de Turtle Bunbury (2002), copie archivée transmise par le père d'Engue : Joseph Cuffe élu député de Knocktopher en 1665 et invalidé sur pétition ; confirmé en 1678 dans la possession de Castleinch ; 420 acres « in Killaloe » ; Agmondesham maire de Kilkenny de juin à décembre 1687, puis député en 1695-1699 malgré une enquête sur des électeurs fabriqués.
+- Correction : Bunbury inverse les deux noms de la patente de 1666 ; Carrigan donne Tullaghane = Cuffe's grove et Lislonen = Cuffe's Desert.
+
+> [!NOTE]
+> L'article ne nomme aucun St Leger. Il règle deux souvenirs de la famille : le siège perdu sur pétition était un siège de député (Knocktopher), pas une mairie, et la « confirmation de 1678 » porte sur Castleinch.
