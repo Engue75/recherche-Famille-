@@ -315,3 +315,14 @@ Découverte, Nouveau document · Fichiers : HISTOIRE.md §4.6, EXIL.md §3.6
 
 > [!NOTE]
 > Le « Patrick Sallinger » cité par Carrigan vers 1908-1911 ne peut pas être celui de 1770. Pistes : registres catholiques de Danesfort, Tithe Applotment Books et Griffith's Valuation pour Burnchurch.
+
+### Le dossier existe aussi en anglais
+
+Nouveau document, Carte, Dossier · Fichiers : en/, journal.sh, pdf.sh, deploy.sh
+
+- Traduits en anglais : le rapport « De Cromwell à la France (1597-1746) », la synthèse, le document sur le domaine de 1607 (avec sa carte) et ce journal. Les deux schémas du rapport (frise et arbre des deux branches) sont redessinés en anglais.
+- La carte existe en anglais, en ligne ([version anglaise](https://carte-grove-production.up.railway.app/en/)) et sans internet ; un bouton passe d'une langue à l'autre.
+- Le tout est sur le Bureau, dans « English version ».
+
+> [!NOTE]
+> Chaque nouvelle découverte devra être reportée dans les deux langues. Les citations de sources anglaises (Carrigan, registres) sont rendues dans leur anglais d'origine, pas retraduites.

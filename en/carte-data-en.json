@@ -1,0 +1,1071 @@
+{
+ "m": {
+  "KK023-031004": {
+   "c": "Moated site",
+   "fr": "Moated site of the Grove/Tullaghanbrogue complex (starting point)"
+  },
+  "KK023-031001": {
+   "c": "Deserted medieval settlement",
+   "fr": "Deserted medieval village of Tullaghanbrogue, with a well and foundations mentioned by Carrigan"
+  },
+  "KK023-093": {
+   "c": "Castle",
+   "fr": "Castle shown on the Down Survey (1655-6), above the motte"
+  },
+  "KK023-032": {
+   "c": "Motte",
+   "fr": "Castle motte, manor of Tullaghanbrogue (St Leger)"
+  },
+  "KK023-031005": {
+   "c": "Enclosure",
+   "fr": "Large enclosure (48 x 60.5 m) east of the moated site"
+  },
+  "KK023-030003": {
+   "c": "Chest tomb",
+   "fr": "Chest tomb of Oliver Sentleger (d. 1597) and Ellen Comerford"
+  },
+  "KK023-030001": {
+   "c": "Church",
+   "fr": "Medieval parish church of Tullaghanbrogue (ruin)"
+  },
+  "KK023-030005": {
+   "c": "Grave-marker",
+   "fr": "Quenlin headstone (1696/1725)"
+  },
+  "KK023-030004": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab with a cross, late 13th/14th c."
+  },
+  "KK023-030002": {
+   "c": "Graveyard",
+   "fr": "Tullaghanbrogue graveyard (\"Roilig a Tulacháin\")"
+  },
+  "KK023-033": {
+   "c": "Ringfort - rath",
+   "fr": "Ringfort of Aghenderry"
+  },
+  "KK023-034": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Kyleandangan"
+  },
+  "KK023-038": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Church Hill"
+  },
+  "KK023-037": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Church Hill"
+  },
+  "KK023-036002": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Church Hill"
+  },
+  "KK023-036004": {
+   "c": "Wall monument",
+   "fr": "Wall monument — Church Hill"
+  },
+  "KK023-036005": {
+   "c": "Architectural feature",
+   "fr": "Architectural feature — Church Hill"
+  },
+  "KK023-036003": {
+   "c": "Graveyard cross",
+   "fr": "Graveyard cross — Church Hill"
+  },
+  "KK023-036001": {
+   "c": "Church",
+   "fr": "Medieval church of Grange (Church Hill), dedicated to the Holy Cross"
+  },
+  "KK023-050": {
+   "c": "Burnt mound (fulacht fia)",
+   "fr": "Fulacht fia (cooking site) — Ballybur Lower"
+  },
+  "KK023-094": {
+   "c": "Ritual site - holy well",
+   "fr": "Holy well of Grange (\"Patron Well\"), pattern day on 15 August"
+  },
+  "KK023-132": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Grange (Shillelogher)"
+  },
+  "KK023-035": {
+   "c": "Large enclosure",
+   "fr": "Large enclosure — Raheenduff (Shillelogher)"
+  },
+  "KK023-169": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Ballybur Lower"
+  },
+  "KK022-021003": {
+   "c": "Ecclesiastical enclosure",
+   "fr": "Ecclesiastical enclosure — Desart Demesne"
+  },
+  "KK022-021001": {
+   "c": "Church",
+   "fr": "Church of Kilfeachin/Desart (St Feichín)"
+  },
+  "KK022-021004": {
+   "c": "Ritual site - holy well",
+   "fr": "Holy well of St Feichín, Desart"
+  },
+  "KK022-021002": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Desart Demesne"
+  },
+  "KK023-039": {
+   "c": "Castle - tower house",
+   "fr": "Ballybur tower house (Comerford family)"
+  },
+  "KK023-001": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Castleinch/Inchyolaghan"
+  },
+  "KK023-051": {
+   "c": "Burnt spread",
+   "fr": "Burnt spread — Ballybur Upper"
+  },
+  "KK023-065": {
+   "c": "Burnt mound (fulacht fia)",
+   "fr": "Fulacht fia (cooking site) — Ballymack (Desart)"
+  },
+  "KK023-064": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Booly"
+  },
+  "KK022-020": {
+   "c": "Large enclosure",
+   "fr": "Large enclosure — Desart Demesne"
+  },
+  "KK023-002": {
+   "c": "Castle",
+   "fr": "Castleinch castle (Comerford, then Cuffe after 1650)"
+  },
+  "KK019-038": {
+   "c": "Mill - horizontal-wheeled",
+   "fr": "Horizontal-wheeled mill examined by A.T. Lucas for the National Museum (1955)"
+  },
+  "KK023-003004": {
+   "c": "Effigial tomb",
+   "fr": "Effigial tomb — Castleinch/Inchyolaghan"
+  },
+  "KK023-003002": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Castleinch/Inchyolaghan"
+  },
+  "KK023-003001": {
+   "c": "Church",
+   "fr": "Church of Castleinch/Inchyolaghan (St David)"
+  },
+  "KK023-003003": {
+   "c": "Wall monument",
+   "fr": "Wall monument — Castleinch/Inchyolaghan"
+  },
+  "KK022-019001": {
+   "c": "Church",
+   "fr": "Church — Greatwood"
+  },
+  "KK022-019002": {
+   "c": "Ecclesiastical enclosure",
+   "fr": "Ecclesiastical enclosure — Greatwood"
+  },
+  "KK023-170": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Farmley"
+  },
+  "KK023-053001": {
+   "c": "Church",
+   "fr": "Church — Burnchurch"
+  },
+  "KK023-054": {
+   "c": "Ritual site - holy well",
+   "fr": "Holy well — Burnchurch"
+  },
+  "KK023-053002": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Burnchurch"
+  },
+  "KK022-009": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Curragh (Crannagh)"
+  },
+  "KK023-052": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Ballybur Upper"
+  },
+  "KK023-053003": {
+   "c": "Ritual site - holy well",
+   "fr": "Holy well — Burnchurch"
+  },
+  "KK022-010": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Ballycallan"
+  },
+  "KK023-100": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Burnchurch"
+  },
+  "KK023-163": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Ballymack (Desart)"
+  },
+  "KK023-006": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Rathaleek"
+  },
+  "KK023-174": {
+   "c": "Kiln - corn-drying",
+   "fr": "Corn-drying kiln, radiocarbon-dated to the 11th-12th c., Raheenapisha"
+  },
+  "KK022-015001": {
+   "c": "Church",
+   "fr": "Church — Kilballykeefe"
+  },
+  "KK022-015002": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Kilballykeefe"
+  },
+  "KK022-008": {
+   "c": "Cross",
+   "fr": "Cross — Curragh (Crannagh)"
+  },
+  "KK022-006": {
+   "c": "Moated site",
+   "fr": "Moated site — Kilballykeefe"
+  },
+  "KK022-007": {
+   "c": "Inscribed stone",
+   "fr": "Inscribed stone — Ballycallan"
+  },
+  "KK018-072004": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Ballycallan"
+  },
+  "KK018-072001": {
+   "c": "Church",
+   "fr": "Church — Ballycallan"
+  },
+  "KK018-072003": {
+   "c": "Cross",
+   "fr": "Cross — Ballycallan"
+  },
+  "KK018-072006": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Ballycallan"
+  },
+  "KK018-072007": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Ballycallan"
+  },
+  "KK018-072002": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Ballycallan"
+  },
+  "KK018-072005": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Ballycallan"
+  },
+  "KK023-005": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Raheenapisha"
+  },
+  "KK023-071003": {
+   "c": "Bawn",
+   "fr": "Farmley bawn (one round turret surviving)"
+  },
+  "KK023-071001": {
+   "c": "Castle - tower house",
+   "fr": "Farmley tower house (Fitzgerald, barons of Burnchurch)"
+  },
+  "KK023-135": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Oldtown (Shillelogher)"
+  },
+  "KK023-136": {
+   "c": "Field system",
+   "fr": "Field system — Oldtown (Shillelogher)"
+  },
+  "KK023-072011": {
+   "c": "Chest tomb",
+   "fr": "Chest tomb — Burnchurch"
+  },
+  "KK023-072007": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Burnchurch"
+  },
+  "KK023-072005": {
+   "c": "Chest tomb",
+   "fr": "Chest tomb — Burnchurch"
+  },
+  "KK023-004": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Parkmore"
+  },
+  "KK023-072012": {
+   "c": "Wall monument",
+   "fr": "Wall monument — Burnchurch"
+  },
+  "KK023-072008": {
+   "c": "Chest tomb",
+   "fr": "Chest tomb — Burnchurch"
+  },
+  "KK023-072010": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Burnchurch"
+  },
+  "KK023-072009": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Burnchurch"
+  },
+  "KK023-072004": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Burnchurch"
+  },
+  "KK023-072003": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Burnchurch"
+  },
+  "KK023-072001": {
+   "c": "Church",
+   "fr": "Church — Burnchurch"
+  },
+  "KK023-072002": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Burnchurch"
+  },
+  "KK023-072006": {
+   "c": "Grave-slab",
+   "fr": "Grave-slab — Burnchurch"
+  },
+  "KK019-108": {
+   "c": "Burnt mound (fulacht fia)",
+   "fr": "Fulacht fia (cooking site) — Castleinch/Inchyolaghan"
+  },
+  "KK022-025": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Tullamaine (Ashbrook)"
+  },
+  "KK018-099": {
+   "c": "Architectural fragment",
+   "fr": "Architectural fragment — Ballycallan"
+  },
+  "KK023-134": {
+   "c": "Field system",
+   "fr": "Field system — Oldtown (Shillelogher)"
+  },
+  "KK023-133": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Oldtown (Shillelogher)"
+  },
+  "KK023-055": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Oldtown (Shillelogher)"
+  },
+  "KK023-068": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Ballymack (Desart)"
+  },
+  "KK023-070": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Coalsfarm"
+  },
+  "KK023-172": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Ballymack/Newtown (Desart-Baker)"
+  },
+  "KK023-007": {
+   "c": "Moated site",
+   "fr": "Moated site — Raheenapisha"
+  },
+  "KK019-125": {
+   "c": "17th-century house",
+   "fr": "17th-century house at Damma (Smyth family)"
+  },
+  "KK023-180": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Raheenapisha"
+  },
+  "KK022-057": {
+   "c": "Large enclosure",
+   "fr": "Large enclosure — Ballykeefe Hill"
+  },
+  "KK022-056": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Ballykeefe Hill"
+  },
+  "KK022-013001": {
+   "c": "Castle",
+   "fr": "Vanished castle of Ballykeefecastle (Shortall)"
+  },
+  "KK022-013005": {
+   "c": "Bawn",
+   "fr": "Ballykeefecastle bawn (one flanking turret surviving)"
+  },
+  "KK023-008": {
+   "c": "Standing stone",
+   "fr": "Standing stone (liagán) of Knocklegan"
+  },
+  "KK023-069": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Ovenstown"
+  },
+  "KK023-067": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Newtown (Baker)"
+  },
+  "KK023-041": {
+   "c": "Shell midden",
+   "fr": "Shell midden (oysters), Cork-Dublin gas pipeline"
+  },
+  "KK022-014": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Ballykeefe Bog"
+  },
+  "KK023-010": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Kilmog/Racecourse"
+  },
+  "KK018-071": {
+   "c": "Ringfort - rath",
+   "fr": "Ringfort of Gorteenteen (causeway entrance)"
+  },
+  "KK019-107": {
+   "c": "Pit burial",
+   "fr": "Cremation pit burial, Cork-Dublin pipeline (1999)"
+  },
+  "KK022-027001": {
+   "c": "Church",
+   "fr": "Church — Tullamaine (Ashbrook)"
+  },
+  "KK022-027002": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Tullamaine (Ashbrook)"
+  },
+  "KK023-009004": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Kilmog/Racecourse"
+  },
+  "KK023-009001": {
+   "c": "Bullaun stone",
+   "fr": "Bullaun \"Glúin Phádraig\", legend of Fionn Mac Cumhaill and St Patrick"
+  },
+  "KK023-009002": {
+   "c": "Ritual site - holy tree",
+   "fr": "\"Patrick's Bush\", votive-offering tree, Kilmog"
+  },
+  "KK023-009003": {
+   "c": "Church",
+   "fr": "Vanished church of Kilmog (St Magadh)"
+  },
+  "KK022-027005": {
+   "c": "House cluster",
+   "fr": "Settlement cluster — Tullamaine (Ashbrook)"
+  },
+  "KK022-059": {
+   "c": "Architectural fragment",
+   "fr": "Architectural fragment — Ballykeefe Bog"
+  },
+  "KK019-039001": {
+   "c": "Castle - tower house",
+   "fr": "Goslingstown tower house (\"Castle Bamford\", Wall then Comerford)"
+  },
+  "KK019-039003": {
+   "c": "16th/17th-century house",
+   "fr": "16th/17th-century house adjoining Castle Bamford, Goslingstown"
+  },
+  "KK023-011": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Bodalmore"
+  },
+  "KK022-027004": {
+   "c": "Ritual site - holy well",
+   "fr": "Holy well — Tullamaine (Ashbrook)"
+  },
+  "KK019-032002": {
+   "c": "Bawn",
+   "fr": "Castleblunden bawn/moated enclosure"
+  },
+  "KK019-032001": {
+   "c": "Castle",
+   "fr": "Vanished castle of Castleblunden (Shee)"
+  },
+  "KK023-056": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Newlands"
+  },
+  "KK023-042": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Grevine West"
+  },
+  "KK022-053": {
+   "c": "Burnt mound (fulacht fia)",
+   "fr": "Fulacht fia (cooking site) — Knockreagh"
+  },
+  "KK022-049": {
+   "c": "Burial",
+   "fr": "Human burials found around 1980, Graigueooly"
+  },
+  "KK027-079": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Newtown (Baker)"
+  },
+  "KK019-031": {
+   "c": "Enclosure",
+   "fr": "Enclosure — Castleblunden"
+  },
+  "KK022-024": {
+   "c": "Ringfort - rath",
+   "fr": "Ringfort of Graigueooly"
+  },
+  "KK018-051005": {
+   "c": "Wall monument",
+   "fr": "Wall monument — Michaelschurch"
+  },
+  "KK018-051004": {
+   "c": "Wall monument",
+   "fr": "Wall monument — Michaelschurch"
+  },
+  "KK018-051001": {
+   "c": "Church",
+   "fr": "Church — Michaelschurch"
+  },
+  "KK018-051002": {
+   "c": "Graveyard",
+   "fr": "Graveyard — Michaelschurch"
+  },
+  "KK022-050": {
+   "c": "Burnt mound (fulacht fia)",
+   "fr": "Fulacht fia (cooking site) — Graigueooly"
+  }
+ },
+ "t": {
+  "0": {
+   "n": "Tullaghanbrogue (civil parish)",
+   "m": "tulchán = small mound/small hill (diminutive of tulach) + bróg, second element unresolved this session. The parish name fossilises the tulach element: see Grove.",
+   "s": "TO BE VERIFIED",
+   "h": "Thulachbroc, Tulachbroc, Tolachanbroc, Tulagbroc (St Thomas Abbey register, Dublin, 13th c.) ; Tilhanbrog, Tylabrog, Tyllahtnebrog, Tillaghbrok, Tulohanbrog (Red Book of Ossory) ; Tullachbroch / \"Chapel of Balykene\" (confirmation c.1230) ; Tullaghanbroge (inquisition 1607 and 1626-7) ; Tullihanbrog",
+   "loc": "logainm.ie (general point for the civil parish, via web search; exact logainm ID not confirmed this session)"
+  },
+  "1": {
+   "n": "Grove",
+   "m": "garrán = grove, thicket (§ glossary). Purely descriptive and RECENT name (1666): see warning §5 — the old name Tullaghanbroge/tulachán carried the real archaeological signal, this one erases it.",
+   "s": "FACT",
+   "h": "see Tullaghanbrogue above: Grove is the SAME settlement unit, renamed in 1666",
+   "loc": "logainm.ie (townland Grove, via townlands.ie)"
+  },
+  "2": {
+   "n": "Kyleandangan",
+   "m": "coill (wood) + daingean (stronghold, fortress — related to dún): \"the wood of the fortress\". A name that directly designates a fortification.",
+   "s": "FACT",
+   "h": "",
+   "loc": "SMR monument KK023-034---- (Enclosure), only point available for this townland this session"
+  },
+  "3": {
+   "n": "Aghenderry",
+   "m": "achadh (field) + doire (oak wood, oak grove): \"the field of the oak wood\". Purely descriptive name — signals no monument, although a ringfort is recorded there: a textbook case of a \"silent\" name (§5).",
+   "s": "FACT",
+   "h": "",
+   "loc": "SMR monument KK023-033---- (Ringfort - rath), only point available for this townland this session"
+  },
+  "4": {
+   "n": "Booly",
+   "m": "buaile = summer pasture, seasonal cattle enclosure (transhumance). A recognised site type in Irish landscape archaeology.",
+   "s": "FACT",
+   "h": "",
+   "loc": "townlands.ie/logainm.ie (townland Booly)"
+  },
+  "5": {
+   "n": "Ballybur",
+   "m": "baile (town, hamlet, tenure) + \"an Bhurraigh\" — element not translated by logainm (probably patronymic, cf. de Burgh/Burke or a personal name). No SMR monument recorded in this townland within the study radius.",
+   "s": "TO BE VERIFIED",
+   "h": "Ballibur / Balybur (Comerford, lord of Ballibur, altar-tomb 1637, Carrigan p.391)",
+   "loc": "logainm.ie (web search)"
+  },
+  "6": {
+   "n": "Ballybur Lower",
+   "m": "baile an Bhurraigh (see Ballybur) + íochtarach (lower). Probable personal name — no SMR monument recorded within the study radius.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "Nominatim (OSM relation, boundary/administrative, County Kilkenny confirmed)"
+  },
+  "7": {
+   "n": "Ballybur Upper",
+   "m": "baile an Bhurraigh (see Ballybur) + uachtarach (upper). Probable personal name — SMR: tower house and enclosures recorded in the neighbouring townland Ballybur Upper (barony Shillelogher) according to the SMR summary in the shared brief.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "Nominatim (OSM relation, boundary/administrative, County Kilkenny confirmed)"
+  },
+  "8": {
+   "n": "Church Hill",
+   "m": "cnoc (hill) + teampall (church): \"the hill of the church\". A name that directly designates an ecclesiastical monument.",
+   "s": "FACT",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records)"
+  },
+  "9": {
+   "n": "Castleinch or Inchyolaghan",
+   "m": "Official Irish name: inis (island, riverside meadow) + Ó Uallacháin (surname, \"Woulahan\"). English name \"Castleinch\" = 1666 renaming that EXPLICITLY signals the castle (the opposite of the Grove case: here the recent name reveals the monument, the old Irish name does not).",
+   "s": "FACT",
+   "h": "Inchevolahane (1666 grant, renamed \"Castle Inch\" at that date — Carrigan p.389) ; Inchywoolahan / Inchyholohan (attested forms, GENUKI)",
+   "loc": "logainm.ie (direct)"
+  },
+  "10": {
+   "n": "Desart Court / Desart Demesne",
+   "m": "The modern name \"Desart\" looks like díseart (hermitage — trap, see §5) but its documented origin is \"Lios\" (ringfort/enclosure), + a disputed second element: Loinín (personal name, logainm.ie) or Cluainín (little meadow, Carrigan's 1905 reading). Segmentation not settled this session.",
+   "s": "TO BE VERIFIED",
+   "h": "Lyslonyn, Lislonyn, Leslonyn, Lislone (inquisitions 1607, 1626-7, 1636) ; Lissnonyne (1641) ; Lislonen, 520 ac. (forfeiture 1653) ; Lislonen (renamed \"Cuffe's Desert\" in 1666 — Carrigan p.389) ; Dizart / Desart (from 1691, \"Geoffry St. Leger of Dizart\") ; Lischlooineen / Lislooineen (Irish pronunciation",
+   "loc": "SMR monument (mean of the \"Desart Demesne\" records)"
+  },
+  "11": {
+   "n": "Ballymack (Desart)",
+   "m": "baile + Mac Dáith (surname). Carrigan himself gives the translation: \"the Town of David's Son\" — a textbook case of the personal-name trap (§5). Comerford family (Ballymacka) attested 16th-17th c.",
+   "s": "FACT",
+   "h": "",
+   "loc": "logainm.ie (direct)"
+  },
+  "12": {
+   "n": "Grangecuffe",
+   "m": "gráinseach = grange, monastic farm. Carrigan places HERE (and not in the townland \"Grange\" on its own) the physical remains of the monastic grange: foundations, \"monastery yard\", graveyard (field called Mooneearawrdh).",
+   "s": "TO BE VERIFIED",
+   "h": "Cuffe's Grange / Cuff's Grange (local forms, logainm.ie)",
+   "loc": "logainm.ie (direct)"
+  },
+  "13": {
+   "n": "Raheenduff",
+   "m": "ráithín (diminutive of ráth, \"little ringfort\") + dubh (black). A name that directly designates a monument.",
+   "s": "FACT",
+   "h": "",
+   "loc": "logainm.ie (direct)"
+  },
+  "14": {
+   "n": "Grange (Shillelogher By.)",
+   "m": "gráinseach = grange, monastic farm (glossary). Distinct from Grangecuffe (above), where Carrigan places the actual monastic grange.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument KK023-132---- (Enclosure)"
+  },
+  "15": {
+   "n": "Kilballykeefe",
+   "m": "cill (church) + baile Uí Chaoimh (town of the Ó Caoimh/O'Keeffes). Chapel of ease of the parish of Tullaghanbroge; well Thubberniclaush (Tobar Naomh Nioclás, patron saint St Nicholas) attested nearby.",
+   "s": "FACT",
+   "h": "Balykene / Balykeeffe (\"Chapel of Balykene\", confirmation c.1230)",
+   "loc": "SMR monument (mean of the townland's records)"
+  },
+  "16": {
+   "n": "Burnchurch",
+   "m": "teampall loiscthe = \"the burnt church\": the English name \"Burnchurch\" is the direct and exact translation of the Irish, not a mere resemblance. Strongly confirmed by the SMR complex (church, 2 holy wells, graveyard, 5 tombs).",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records)"
+  },
+  "17": {
+   "n": "Ballykeefe",
+   "m": "baile + Ó Caoimh (O'Keeffe, surname). Carrigan: \"the Town of O'Keeffe\" — explicit personal name.",
+   "s": "FACT",
+   "h": "",
+   "loc": "SMR monument (mean, neighbouring townland \"Ballykeefe Hill\")"
+  },
+  "18": {
+   "n": "Ballycallan",
+   "m": "baile + probable surname (Callan/Ó Cathaláin ?) [HYPOTHESIS]. Church/cross/tombs complex (KK018-072) distinct from an enclosure (KK022-010) and an inscribed stone (KK022-007) in the same townland.",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "19": {
+   "n": "Ballykeefe Bog",
+   "m": "baile Uí Chaoimh + \"bog\" (peat bog, modern English qualifier) [HYPOTHESIS].",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "20": {
+   "n": "Ballykeefe Hill",
+   "m": "baile Uí Chaoimh + \"hill\" [HYPOTHESIS]. Cf. Ballykeefe above (Tier 1).",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "21": {
+   "n": "Ballykeefecastle",
+   "m": "baile Uí Chaoimh + \"castle\": the English name directly signals the castle, confirmed by the SMR (Castle + Bawn).",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "22": {
+   "n": "Bodalmore",
+   "m": "element not identified this session + mór (big ?) [HYPOTHESIS].",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "23": {
+   "n": "Castleblunden",
+   "m": "\"castle\" + Blunden (Anglo-Norman/English family). The word \"castle\" directly designates the monument, confirmed by the SMR (Castle + Bawn).",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "24": {
+   "n": "Coalsfarm",
+   "m": "descriptive English name (farm + surname Coals ?) [HYPOTHESIS]. An SMR enclosure not predicted by the name.",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "25": {
+   "n": "Curragh (Crannagh By.)",
+   "m": "curragh < currach (marsh, wet plain) — topographic description.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "26": {
+   "n": "Damma Upper",
+   "m": "element not identified this session + \"upper\" [HYPOTHESIS]. 17th-century house recorded (not a medieval monument).",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "27": {
+   "n": "Farmley",
+   "m": "English name (farm + -ley) [HYPOTHESIS]. Tower house and bawn confirmed by the SMR — the name does not announce them.",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "28": {
+   "n": "Gorteenteen",
+   "m": "goirtín (little field) + additional element unresolved [HYPOTHESIS]. Ringfort-rath confirmed, not announced by \"gort\" alone.",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "29": {
+   "n": "Goslingstown",
+   "m": "English surname Gosling + \"town\" — explicit personal name.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "30": {
+   "n": "Graigueooly",
+   "m": "gráig (hamlet, village) + unresolved element [HYPOTHESIS]. Ringfort-rath confirmed.",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "31": {
+   "n": "Greatwood",
+   "m": "descriptive English name (\"big wood\") — not a monument word, despite a church and an ecclesiastical enclosure being recorded: a \"silent\" name.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "32": {
+   "n": "Grevine West",
+   "m": "element not identified this session + \"west\" [HYPOTHESIS].",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "33": {
+   "n": "Knocklegan",
+   "m": "cnoc (hill) + unresolved element [HYPOTHESIS]. Standing stone confirmed — \"cnoc\" alone does not announce a megalith.",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "34": {
+   "n": "Knockreagh",
+   "m": "cnoc (hill) + riabhach (greyish/speckled) — topographic description.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "35": {
+   "n": "Michaelschurch",
+   "m": "\"church\" dedicated to St Michael: the English name directly designates the monument, confirmed by the SMR (Church + 2 Wall monuments + Graveyard).",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "36": {
+   "n": "Newlands",
+   "m": "modern English name, purely descriptive (\"new lands\").",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "37": {
+   "n": "Newtown (Baker)",
+   "m": "baile nua (new town) + surname Baker (disambiguation) — a generic name, very common in Ireland.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "38": {
+   "n": "Oldtown (Shillelogher By.)",
+   "m": "baile sean (old town) — generic name. Two ancient field systems and two enclosures confirmed.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "39": {
+   "n": "Ovenstown",
+   "m": "English name (oven ?) + \"town\" [HYPOTHESIS].",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "40": {
+   "n": "Parkmore",
+   "m": "páirc mór (big field/park) — topographic description, often linked to a demesne.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "41": {
+   "n": "Raheenapisha",
+   "m": "ráithín (little ringfort) + a' phíosa (?) [HYPOTHESIS on the 2nd element]. Strongly confirmed: moated site + 2 enclosures + corn-drying kiln.",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "42": {
+   "n": "Rathaleek",
+   "m": "ráth (ringfort) + unresolved element [HYPOTHESIS]. Enclosure confirmed.",
+   "s": "HYPOTHESIS",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "43": {
+   "n": "Tullamaine (Ashbrook)",
+   "m": "tulach (hill, mound — glossary) + additional element. Strongly confirmed: enclosure, church, graveyard, clustered settlement, holy well. Cited by Carrigan as \"Kiltullaghmaine\" within the boundaries of the manor of Tullaghanbroge (1607/1626-7).",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "44": {
+   "n": "Kilmog or Racecourse",
+   "m": "cill (church) + Mogh (saint or personal name) [HYPOTHESIS on the 2nd element]. Cited by Carrigan as \"Kilmeggeth otherwise Kilmogg, now the Race Course\" from the 13th c. Confirmed: church, graveyard, bullaun stone, sacred tree/bush, midden.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "SMR monument (mean of the townland's records, smr_5km.geojson)"
+  },
+  "45": {
+   "n": "Roilig a Tulacháin",
+   "m": "\"the graveyard of the tulchán/mound\" — name of the Tullaghanbrogue graveyard recorded by the 1839 OS Letters. Literally ties the graveyard (SMR KK023-030002-) to the word tulach in the parish name.",
+   "s": "FACT",
+   "h": "",
+   "loc": "SMR point KK023-030002- (Graveyard), ~250 m W of the starting point"
+  },
+  "46": {
+   "n": "The Glebe (Grove)",
+   "m": "field called \"the glebe\" (church land) east of a probably sacred well and of foundations said to be an \"old monastery\", at Tullaghanbrogue/Grove.",
+   "s": "TO BE VERIFIED",
+   "h": "",
+   "loc": "APPROXIMATE position [HYPOTHESIS]: field south of the L1013 road, opposite the motte field (\"opposite this field, at the other side of the road\", Carrigan 1905 p. 386). The well KK023-031002- cited by the SMR is not published in the SMR open data: no official coordinates."
+  },
+  "47": {
+   "n": "Cill Féichín / Tamplefeighane (Desart)",
+   "m": "\"church of St Féichín\" — destroyed church and ecclesiastical enclosure, a quarter of a mile east of Desart Court, in the \"Church field\" of the demesne. Holy well and graveyard associated.",
+   "s": "FACT",
+   "h": "",
+   "loc": "coincides with the Desart Court/Demesne point (SMR monument)"
+  },
+  "48": {
+   "n": "Thubberniclaush (Kilballykeefe)",
+   "m": "\"the well of St Nicholas\", patron of the church of Kylegballykeeffe, very close to it.",
+   "s": "FACT",
+   "h": "",
+   "loc": "coincides with the Kilballykeefe point (SMR monument)"
+  },
+  "49": {
+   "n": "Pawrknagullam (Grangecuffe)",
+   "m": "\"the field of the pigeons\" — field where Carrigan places the remains (foundations, \"monastery yard\") of the monastic grange of Cuffe's Grange.",
+   "s": "FACT",
+   "h": "",
+   "loc": "coincides with the Grangecuffe point (approximate, logainm.ie)"
+  }
+ },
+ "n_types": [
+  "bridge",
+  "church/chapel",
+  "country house",
+  "farmyard complex",
+  "gate lodge",
+  "gates/railings/walls",
+  "house",
+  "icehouse",
+  "mausoleum",
+  "school",
+  "walled garden"
+ ],
+ "domaine": {
+  "0": {
+   "kind": "domaine"
+  },
+  "1": {
+   "kind": "townland",
+   "name": "Grove",
+   "part": "Tullaghanbroge",
+   "note": "Heart of the manor: church, motte, moated site. Name given by the Cuffes after 1666."
+  },
+  "2": {
+   "kind": "townland",
+   "name": "Aghinraheen",
+   "part": "Tullaghanbroge",
+   "note": ""
+  },
+  "3": {
+   "kind": "townland",
+   "name": "Aghenderry",
+   "part": "Tullaghanbroge",
+   "note": ""
+  },
+  "4": {
+   "kind": "townland",
+   "name": "Kyleandangan",
+   "part": "Tullaghanbroge",
+   "note": ""
+  },
+  "5": {
+   "kind": "townland",
+   "name": "Cappafaulish",
+   "part": "Tullaghanbroge",
+   "note": ""
+  },
+  "6": {
+   "kind": "townland",
+   "name": "Acraroe",
+   "part": "Tullaghanbroge",
+   "note": ""
+  },
+  "7": {
+   "kind": "townland",
+   "name": "Ryelanes",
+   "part": "Tullaghanbroge",
+   "note": ""
+  },
+  "8": {
+   "kind": "townland",
+   "name": "Monavaddra",
+   "part": "Tullaghanbroge",
+   "note": ""
+  },
+  "9": {
+   "kind": "townland",
+   "name": "Coolnabrone",
+   "part": "Tullaghanbroge",
+   "note": ""
+  },
+  "10": {
+   "kind": "townland",
+   "name": "Knockavally",
+   "part": "Tullaghanbroge",
+   "note": ""
+  },
+  "11": {
+   "kind": "townland",
+   "name": "Coolapoge",
+   "part": "Tullaghanbroge",
+   "note": "The name recalls the hamlet of \"Cowleloppoge\" cited in 1607 (resemblance of form, to be verified)."
+  },
+  "12": {
+   "kind": "townland",
+   "name": "Desart Demesne",
+   "part": "Lyslonyn",
+   "note": "Lyslonyn / Lislonen, second St Leger castle in 1607, later the Cuffe demesne of Desart."
+  },
+  "13": {
+   "kind": "townland",
+   "name": "Greatwood",
+   "part": "Lyslonyn ?",
+   "note": "Civil parish of Killaloe. Touches Derreen and Muck at the point \"Monynenemanleman, where the lands of Lislone, Dirrinetoyke and Ballikiffe meet\"."
+  },
+  "14": {
+   "kind": "townland",
+   "name": "Riesk",
+   "part": "Derrin or Lyslonyn ?",
+   "note": "Touches Knockreagh and Tullamaine at the same point: candidate for \"the Pallagh, where Dyrn, Gragowlin and Tullaghmain meet\"."
+  },
+  "15": {
+   "kind": "townland",
+   "name": "Deerpark",
+   "part": "Lyslonyn ?",
+   "note": "Civil parish of Killaloe. Deer park of the Desart demesne (18th c.)."
+  },
+  "16": {
+   "kind": "townland",
+   "name": "Derreen",
+   "part": "Dirrintoyke / Derrin",
+   "note": "\"Dirrinetoyeke alias Durrinbege\" in 1607, Petennytewke in the Down Survey."
+  },
+  "17": {
+   "kind": "townland",
+   "name": "Dairyhill",
+   "part": "Dirrintoyke / Derrin",
+   "note": "Attached to Derrin by the Down Survey database."
+  },
+  "18": {
+   "kind": "townland",
+   "name": "Foxcover",
+   "part": "Dirrintoyke / Derrin",
+   "note": "Touches Ballykeefe Bog (Cowlishill), Kylenaskeagh (Killaloe) and the Callan commons (Kylevehagh Commons): the boundary runs through \"Aghsowllyn\" then \"Kilbehe, where the commons of Callan, Derrin and Ballinemony meet\"."
+  },
+  "19": {
+   "kind": "townland",
+   "name": "Greatoak",
+   "part": "Ballinemony ?",
+   "note": "The \"two Ballinemonys\" (3 acres great measure in 1607): touches Kylevehagh Commons and Graigueooly (\"Grayggowlin\"), as the text says."
+  },
+  "20": {
+   "kind": "townland_doute",
+   "name": "Muck",
+   "part": "Outside the estate: wood of “Muckballikifa”",
+   "note": "Muck is in the barony of Crannagh, with the Ballykeefe block of the Ormonds: it is the wood \"of Ballykeefe\" that the boundary follows, on the other side of the limit. In 1641, \"Ballykeife & Killballykeife, part of Tulloghan parish\" amounts to 831 acres held by the Countess of Ormond (BSD 1641, barony of Crannagh, folio 202 (QRO 1/1/3/12, image 493)): that is the area of the whole present-day Ballykeefe group, Muck included."
+  },
+  "21": {
+   "kind": "borne",
+   "name": "Black Stick Bridge = ford “Maddeduffe”",
+   "note": "Start and end of the boundary perambulation, to the east, against Grange Tullaghan. The present bridge stands 8 m from the townland boundary.",
+   "statut": "FACT: OSM position; identification given by the family typescript"
+  },
+  "22": {
+   "kind": "borne",
+   "name": "“Monynenemanleman”: Lislone, Derrin and Ballikiffe",
+   "note": "Point where Greatwood, Derreen and Muck / Ballykeefecastle meet, on the Shillelogher / Crannagh barony boundary drawn in 1839.",
+   "statut": "HYPOTHESIS: triple point of the present-day townlands"
+  },
+  "23": {
+   "kind": "borne",
+   "name": "“Kilbehe”: Callan, Derrin and Ballinemony",
+   "note": "Point where Kylevehagh Commons (Callan commons), Foxcover and Greatoak meet. Kilbehe / Kylevehagh: resemblance of form.",
+   "statut": "HYPOTHESIS: triple point of the present-day townlands"
+  },
+  "24": {
+   "kind": "borne",
+   "name": "Ballikiffe, Derrin and Cowlishill",
+   "note": "Point where Derreen, Ballykeefecastle and Ballykeefe Bog meet. Cowlishill = “Cooleshillmore in Killalooe parish”, 234 acres held by the Countess of Ormond in 1641 (BSD 1641, barony of Crannagh, folio 202 (QRO 1/1/3/12, image 493)), now Cooleeshal (An Chúil Íseal) and probably Ballykeefe Bog, part of Killaloe in the barony of Crannagh.",
+   "statut": "HYPOTHESIS: triple point of the present-day townlands; name identified in the BSD"
+  },
+  "25": {
+   "kind": "borne",
+   "name": "“Aghsowllyn”: Derrin, Cowlishill and Killaloe",
+   "note": "Point where Foxcover, Ballykeefe Bog (Cowlishill) and Kylenaskeagh meet; Kylenaskeagh would then be part of the “Killaloe” denomination. This reading resolves the anomaly noted on 2026-10-01.",
+   "statut": "HYPOTHESIS: triple point of the present-day townlands"
+  },
+  "26": {
+   "kind": "borne",
+   "name": "“The Pallagh”: Dyrn, Gragowlin and Tullaghmain",
+   "note": "Point where Riesk, Knockreagh and Tullamaine (Ashbrook) meet.",
+   "statut": "HYPOTHESIS: triple point of the present-day townlands"
+  }
+ },
+ "domaine_collection": {
+  "source": "Townland boundaries: Tailte Éireann, Townland Boundaries Generalised 20m (National Statutory Boundaries 2015), CC BY 4.0. Attachment to the estate: working HYPOTHESIS, cross-checked against the 1607 inquisition and the Down Survey.",
+  "statut": "HYPOTHESIS",
+  "date": "2026-10-01"
+ }
+}

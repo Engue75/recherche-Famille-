@@ -30,6 +30,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `mission-sellinger/` | Page HTML illustrée de la mission de 1713 (`index.html` + `img/`), copie de l'artifact claude.ai `LU1gnDg8MtCvECm5n5q6h1`. Modifier la page puis republier l'artifact au même lien |
 | `carte.html` | Carte Leaflet autonome. **Données copiées en dur** (`const DATA`, ligne ~107) : modifier les geojson ne met pas la carte à jour |
 | `hors-ligne/` | Carte sans internet (`carte-hors-ligne.html`, un seul fichier). Après toute modif de `carte.html` : `python3 hors-ligne/construire.py`, puis recopier dans `~/Desktop/RECHERCHE ST LEGER /Recherches St leger/Cartes/` (espace final après LEGER). Fond OSM vectoriel `data/osm-fond.json` (`hors-ligne/osm-fond.py`) ; pas de satellite (CGU Esri) |
+| `en/` | **Version anglaise** (demandée le 2026-10-06) : `*.en.md` (rapport 1597-1746, synthèse, domaine 1607), `journal.en.md`, carte (`carte-ui-en.json` = paires exactes FR→EN de l'interface, `carte-data-en.json` = textes des données). Toute modif d'un document, du journal ou de la carte FR se reporte en anglais. Fabriquer : `en/pdf-en.sh` (PDF + journal), `python3 en/carte-en.py` (s'arrête si un texte FR de l'interface a changé), `LANGUE=en python3 hors-ligne/construire.py`. Bureau : `Recherches St leger/English version/`. En ligne : `/en/` |
 | `deploy.sh` | Mise en ligne de la carte |
 | `blason.jpg` / `blason.svg` | Armes de la famille d'Engue (gravure rehaussée), couverture du PDF et en-tête du README. Lien avec Tullaghanbrogue = tradition familiale, voir « Famille » |
 | `pdf.sh` | Régénère le PDF de la synthèse (gabarit CSS inclus dans le script) |
@@ -39,7 +40,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 ## Carte en ligne
 
 <https://carte-grove-production.up.railway.app> : projet Railway `grove-tullaghanbrogue`, service `carte-grove` (compte engue75).
-Publier : commiter, puis `./deploy.sh` (envoie `carte.html` du dernier commit, rien d'autre). Preuve ensuite : `railway deployment list` → `SUCCESS` et page chargée sans erreur console.
+Publier : commiter, puis `./deploy.sh` (envoie `carte.html` et `en/carte-en.html` du dernier commit, rien d'autre). Preuve ensuite : `railway deployment list` → `SUCCESS` et page chargée sans erreur console.
 
 ## Git
 

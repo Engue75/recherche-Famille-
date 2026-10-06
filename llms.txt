@@ -14,6 +14,7 @@
 - [SITES.md](SITES.md): Monuments SMR à 5 km ; données dans [data/monuments.geojson](data/monuments.geojson)
 - [TOPONYMIE.md](TOPONYMIE.md): Noms de lieux ; données dans [data/toponymes.geojson](data/toponymes.geojson)
 - [EXIL.md](EXIL.md): Après 1691, la branche passée en France : mission « Sellinger » à Hanovre (1713), Laurent, Antoine et Mathieu ; page illustrée dans [mission-sellinger/index.html](mission-sellinger/index.html)
+- [en/](en/): version anglaise des documents, du journal et de la carte (sources `*.en.md`, scripts `en/pdf-en.sh` et `en/carte-en.py`)
 - [carte.html](carte.html): Carte Leaflet autonome ; [deploy.sh](deploy.sh) la met en ligne ; [pdf.sh](pdf.sh) régénère le PDF de la synthèse
 - [hors-ligne/construire.py](hors-ligne/construire.py): fabrique la carte sans internet à partir de carte.html et du fond OSM [data/osm-fond.json](data/osm-fond.json)
 - [data/domaine-1607.geojson](data/domaine-1607.geojson): domaine St Leger de 1607 sur les townlands actuels (hypothèse, HISTOIRE.md §4.7) ; texte source dans [sources/bornage-1607-traduction.md](sources/bornage-1607-traduction.md) ; document carte + méthode dans [domaine-1607/DOMAINE-1607.md](domaine-1607/DOMAINE-1607.md)

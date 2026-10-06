@@ -1,10 +1,20 @@
 # Fabrique hors-ligne/carte-hors-ligne.html à partir de carte.html : Leaflet intégré, fond OpenStreetMap
 # vectoriel (data/osm-fond.json) à la place des tuiles satellite/plan. Un seul fichier, aucun accès réseau.
 # Usage : python3 hors-ligne/construire.py   (à relancer après toute modification de carte.html)
+# Version anglaise : LANGUE=en python3 hors-ligne/construire.py (part de en/carte-en.html, écrit en/carte-offline-en.html)
 import os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HL = os.path.join(ROOT, 'hors-ligne')
-h = open(os.path.join(ROOT, 'carte.html'), encoding='utf-8').read()
+EN = os.environ.get('LANGUE') == 'en'
+h = open(os.path.join(ROOT, 'en', 'carte-en.html') if EN else os.path.join(ROOT, 'carte.html'), encoding='utf-8').read()
+T = dict(
+    titre=('Grove / Tullaghanbrogue — monuments map', 'Grove / Tullaghanbrogue — offline map') if EN else ('Grove / Tullaghanbrogue — carte des monuments', 'Grove / Tullaghanbrogue — carte hors ligne'),
+    rangee='Base map' if EN else 'Fond de carte',
+    off=('<b>Offline version.</b> OpenStreetMap base map built into the file (roads, tracks, hedges, buildings, streams, woods). No satellite imagery. The “Official record” links and the old maps need the internet.' if EN else
+         '<b>Version hors ligne.</b> Fond de plan OpenStreetMap intégré au fichier (routes, chemins, haies, bâtiments, cours d’eau, bois). Pas d’image satellite. Les liens « Fiche officielle » et les cartes anciennes demandent internet.'),
+    anciennes=('<h2>Old maps (open separately)</h2>', '<h2>Old maps (internet needed)</h2>') if EN else ("<h2>Cartes anciennes (s'ouvrent à part)</h2>", '<h2>Cartes anciennes (internet requis)</h2>'),
+    fond="Base map © OpenStreetMap (ODbL, 1/10/2026)" if EN else 'Fond © OpenStreetMap (ODbL, 1/10/2026)',
+    lien='<a class="lang" href="https://carte-grove-production.up.railway.app/">Version française</a>' if EN else '<a class="lang" href="https://carte-grove-production.up.railway.app/en/">English version</a>')
 css = open(os.path.join(HL, 'leaflet.css'), encoding='utf-8').read()
 js = open(os.path.join(HL, 'leaflet.js'), encoding='utf-8').read()
 osm = open(os.path.join(ROOT, 'data', 'osm-fond.json'), encoding='utf-8').read()
@@ -15,18 +25,19 @@ def sub(old, new, count=1):
         sys.exit('Motif introuvable dans carte.html : ' + old[:80])
     h = h.replace(old, new, count)
 
-sub('<title>Grove / Tullaghanbrogue — carte des monuments</title>', '<title>Grove / Tullaghanbrogue — carte hors ligne</title>')
+sub('<title>' + T['titre'][0] + '</title>', '<title>' + T['titre'][1] + '</title>')
+sub('\n  ' + T['lien'], '')
 sub('<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />', '<style>\n' + css + '\n</style>')
 sub('<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>',
     '<script>\n' + js.replace('</script', '<\\/script') + '\n</script>\n<script>\nconst OSM = ' + osm + ';\n</script>')
 sub('.leaflet-container{background:#0b0d0e;font:inherit}', '.leaflet-container{background:#f1eee6;font:inherit}\n  .off{font-size:11.5px;line-height:1.45;background:#212a2e;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:4px 0 6px;color:var(--mute)}\n  .off b{color:var(--txt)}')
 
-sub(re.search(r'  <div class="row" role="group" aria-label="Fond de carte">.*?</div>\n', h, re.S).group(0),
-    '  <div class="off"><b>Version hors ligne.</b> Fond de plan OpenStreetMap intégré au fichier (routes, chemins, haies, bâtiments, cours d’eau, bois). Pas d’image satellite. Les liens « Fiche officielle » et les cartes anciennes demandent internet.</div>\n')
-sub("<h2>Cartes anciennes (s'ouvrent à part)</h2>", "<h2>Cartes anciennes (internet requis)</h2>")
+sub(re.search(r'  <div class="row" role="group" aria-label="' + T['rangee'] + r'">.*?</div>\n', h, re.S).group(0),
+    '  <div class="off">' + T['off'] + '</div>\n')
+sub(*T['anciennes'])
 
 base = re.search(r"  const sat = L\.tileLayer\(.*?document\.getElementById\('b-plan'\)\.onclick = \(\) => setBase\('plan'\);\n", h, re.S).group(0)
-sub(base, r"""  map.attributionControl.addAttribution('Fond © OpenStreetMap (ODbL, 1/10/2026)');
+sub(base, "  map.attributionControl.addAttribution('" + T['fond'] + "');" + r"""
   map.attributionControl.addAttribution('Monuments © National Monuments Service (CC BY 4.0) · NIAH · Townlands © Tailte Éireann (CC BY 4.0)');
   (function fond() {
     const R = L.canvas({ padding: 0.5 });
@@ -79,6 +90,6 @@ sub("  .hide-topo .topo-lbl{display:none}", "  .hide-topo .topo-lbl{display:none
 for bad in ('unpkg.com', 'arcgisonline', 'tile.openstreetmap.org'):
     if bad in h:
         sys.exit('Reste une dépendance réseau : ' + bad)
-out = os.path.join(HL, 'carte-hors-ligne.html')
+out = os.path.join(ROOT, 'en', 'carte-offline-en.html') if EN else os.path.join(HL, 'carte-hors-ligne.html')
 open(out, 'w', encoding='utf-8').write(h)
 print(out, round(len(h.encode()) / 1e6, 2), 'Mo')

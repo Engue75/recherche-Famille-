@@ -7,7 +7,8 @@ from shapely.ops import transform, unary_union
 from pyproj import Transformer
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'domaine-1607', 'domaine-1607.svg')
+EN = os.environ.get('LANGUE') == 'en'   # LANGUE=en : légendes en anglais, écrit en/domaine-1607.en.svg
+OUT = os.path.join(ROOT, 'en', 'domaine-1607.en.svg') if EN else os.path.join(ROOT, 'domaine-1607', 'domaine-1607.svg')
 URL = 'https://services-eu1.arcgis.com/FH5XCsx8rYXqnjF5/arcgis/rest/services/Townland_Boundaries_Generalised_20m/FeatureServer/0/query'
 tmp = os.path.join(tempfile.gettempdir(), 'townlands-grove.geojson')
 if not os.path.exists(tmp):
@@ -85,7 +86,7 @@ for tid, (name, g) in TL.items():
         o.append(label(g, nm, 10.5 if inside else 9.5, 600 if inside else 400, '#2b2b2b' if inside else '#7a776d', 12 if nm == 'Cappafaulish' else 0))
 ballyk = unary_union([TL[i][1] for i in ORMOND if i in TL])
 cowl = unary_union([TL[i][1] for i in COWLIS if i in TL])
-for g, l1, l2, dy in [(ballyk, 'BALLYKEEFE : terres d’Ormond', '831 acres en 1641', 22), (cowl, 'COWLISHILL', 'Cooleeshal et Ballykeefe Bog', 0)]:
+for g, l1, l2, dy in [(ballyk, 'BALLYKEEFE: Ormond lands' if EN else 'BALLYKEEFE : terres d’Ormond', '831 acres in 1641' if EN else '831 acres en 1641', 22), (cowl, 'COWLISHILL', 'Cooleeshal and Ballykeefe Bog' if EN else 'Cooleeshal et Ballykeefe Bog', 0)]:
     c = g.representative_point()
     o.append(f'<text x="{X(c.x):.0f}" y="{Y(c.y) + dy:.0f}" font-size="12" font-weight="700" fill="#4a5a78" text-anchor="middle" class="h">{l1}</text>')
     o.append(f'<text x="{X(c.x):.0f}" y="{Y(c.y) + dy + 14:.0f}" font-size="10.5" fill="#4a5a78" text-anchor="middle" class="h">{l2}</text>')

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Régénère Grove-Tullaghanbrogue-St-Leger.pdf à partir de SYNTHESE.md (Markdown → HTML → Chrome sans interface).
 # À relancer après toute modification de SYNTHESE.md ou de plan-grove.svg.
+# Réutilisable pour d'autres documents (versions anglaises : en/pdf-en.sh) : SRC, OUT, LANGUE, TITRE, SOUS_TITRE, BANDEAU, ALT.
 set -euo pipefail
 
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -8,7 +9,17 @@ REPO="$(git rev-parse --show-toplevel)"
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
-npx --yes marked@12 --gfm -i "$REPO/SYNTHESE.md" -o "$TMP/corps.html"
+SRC="${SRC:-$REPO/SYNTHESE.md}"
+OUT="${OUT:-$REPO/Grove-Tullaghanbrogue-St-Leger.pdf}"
+LANGUE="${LANGUE:-fr}"
+TITRE="${TITRE:-Grove / Tullaghanbrogue}"
+SOUS_TITRE="${SOUS_TITRE:-Le manoir des St Leger et le domaine de 1607}"
+BANDEAU="${BANDEAU:-RECHERCHE ST LEGER · OCTOBRE 2026}"
+ALT_FR="Armes de la famille de Saint Léger : d'azur fretté d'argent, au chef d'or"
+ALT="${ALT:-$ALT_FR}"
+BASE="${BASE:-$REPO}"
+
+npx --yes marked@12 --gfm -i "$SRC" -o "$TMP/corps.html"
 
 # Le texte alternatif du plan devient sa légende.
 python3 - "$TMP/corps.html" <<'PY'
@@ -22,9 +33,9 @@ PY
 
 cat > "$TMP/synthese.html" <<EOF
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8">
-<base href="file://$REPO/">
-<title>Grove / Tullaghanbrogue — le manoir des St Leger</title>
+<html lang="$LANGUE"><head><meta charset="utf-8">
+<base href="file://$BASE/">
+<title>$TITRE — $SOUS_TITRE</title>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=block" rel="stylesheet">
 <style>
   @page { size: A4; margin: 14mm 14mm; }
@@ -52,12 +63,12 @@ cat > "$TMP/synthese.html" <<EOF
   .cover .d { font-family: "IM Fell English SC", serif; font-size: 10pt; letter-spacing: 3pt; margin-top: 10mm; }
   .alert { border-left: 3px solid #c0392b; background: #fdf0ee; padding: 6pt 9pt; margin: 8pt 0 10pt; }
 </style></head><body>
-<section class="cover"><img src="blason.jpg" alt="Armes de la famille de Saint Léger : d'azur fretté d'argent, au chef d'or">
-<div class="t">Grove / Tullaghanbrogue</div><div class="s">Le manoir des St Leger et le domaine de 1607</div><div class="d">RECHERCHE ST LEGER · OCTOBRE 2026</div></section>
+<section class="cover"><img src="file://$REPO/blason.jpg" alt="$ALT">
+<div class="t">$TITRE</div><div class="s">$SOUS_TITRE</div><div class="d">$BANDEAU</div></section>
 EOF
 cat "$TMP/corps.html" >> "$TMP/synthese.html"
 echo '</body></html>' >> "$TMP/synthese.html"
 
 "$CHROME" --headless=new --disable-gpu --no-pdf-header-footer --allow-file-access-from-files --virtual-time-budget=8000 \
-  --print-to-pdf="$REPO/Grove-Tullaghanbrogue-St-Leger.pdf" "file://$TMP/synthese.html" 2>/dev/null
-echo "PDF régénéré : $REPO/Grove-Tullaghanbrogue-St-Leger.pdf"
+  --print-to-pdf="$OUT" "file://$TMP/synthese.html" 2>/dev/null
+echo "PDF régénéré : $OUT"

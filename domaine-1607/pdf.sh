@@ -5,12 +5,19 @@ set -euo pipefail
 
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 REPO="$(git rev-parse --show-toplevel)"
-PDF="$REPO/domaine-1607/Domaine-St-Leger-1607.pdf"
-BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/6 - Domaine St Leger de 1607, carte et méthode.pdf"
+# Version anglaise : LANGUE=en domaine-1607/pdf.sh (source en/DOMAINE-1607.en.md).
+LANGUE="${LANGUE:-fr}"
+if [ "$LANGUE" = en ]; then
+  SRC="$REPO/en/DOMAINE-1607.en.md"; BASE="$REPO/en"; PDF="$REPO/en/St-Leger-Estate-1607.en.pdf"; TITRE="The estate of Edmund St Leger in 1607"
+  BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/English version/6 - The St Leger estate in 1607, map and method.pdf"
+else
+  SRC="$REPO/domaine-1607/DOMAINE-1607.md"; BASE="$REPO"; PDF="$REPO/domaine-1607/Domaine-St-Leger-1607.pdf"; TITRE="Le domaine d'Edmund St Leger en 1607"
+  BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/6 - Domaine St Leger de 1607, carte et méthode.pdf"
+fi
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
-npx --yes marked@12 --gfm -i "$REPO/domaine-1607/DOMAINE-1607.md" -o "$TMP/corps.html"
+npx --yes marked@12 --gfm -i "$SRC" -o "$TMP/corps.html"
 python3 - "$TMP/corps.html" <<'PY'
 import re, sys
 p = sys.argv[1]
@@ -22,9 +29,9 @@ PY
 
 cat > "$TMP/doc.html" <<HTML
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8">
-<base href="file://$REPO/">
-<title>Le domaine d'Edmund St Leger en 1607</title>
+<html lang="$LANGUE"><head><meta charset="utf-8">
+<base href="file://$BASE/">
+<title>$TITRE</title>
 <style>
   @page { size: A4; margin: 14mm; }
   body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 9.6pt; line-height: 1.45; color: #1d1d1f; margin: 0; }

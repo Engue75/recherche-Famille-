@@ -1,0 +1,330 @@
+[
+ [
+  "<html lang=\"fr\">",
+  "<html lang=\"en\">"
+ ],
+ [
+  "Grove / Tullaghanbrogue — carte des monuments",
+  "Grove / Tullaghanbrogue — monuments map"
+ ],
+ [
+  ">Légende et couches<",
+  ">Legend and layers<"
+ ],
+ [
+  "aria-label=\"Fermer le panneau\"",
+  "aria-label=\"Close the panel\""
+ ],
+ [
+  "alt=\"Armes de la famille de Saint Léger : d'azur fretté d'argent, au chef d'or\"",
+  "alt=\"Arms of the de Saint Léger family: azure fretty argent, a chief or\""
+ ],
+ [
+  "Armes de la famille de Saint Léger, descendante des St Leger de Tullaghanbrogue selon la tradition et les papiers de famille.",
+  "Arms of the de Saint Léger family, descended from the St Legers of Tullaghanbrogue according to family tradition and papers."
+ ],
+ [
+  "Monuments protégés, noms de lieux et bâtiments historiques dans un rayon de 5 km · comté de Kilkenny, Irlande",
+  "Protected monuments, place names and historic buildings within a 5 km radius · County Kilkenny, Ireland"
+ ],
+ [
+  "aria-label=\"Fond de carte\"",
+  "aria-label=\"Base map\""
+ ],
+ [
+  "id=\"b-plan\" class=\"btn\" type=\"button\">Plan</button>",
+  "id=\"b-plan\" class=\"btn\" type=\"button\">Map</button>"
+ ],
+ [
+  "aria-label=\"Aller à\"",
+  "aria-label=\"Go to\""
+ ],
+ [
+  ">Tout (5 km)<",
+  ">All (5 km)<"
+ ],
+ [
+  ">Domaine 1607<",
+  ">1607 estate<"
+ ],
+ [
+  "type=\"button\">Ma position (GPS)</button>",
+  "type=\"button\">My position (GPS)</button>"
+ ],
+ [
+  "<h2>Le domaine St Leger en 1607</h2>",
+  "<h2>The St Leger estate in 1607</h2>"
+ ],
+ [
+  "Terres d’Edmund St Leger (hypothèse)",
+  "Lands of Edmund St Leger (hypothesis)"
+ ],
+ [
+  "Reconstitué d’après le bornage de l’inquisition de Thomastown (5 sept. 1607) et le Down Survey, sur les limites actuelles des townlands. Clic sur une parcelle = détail.",
+  "Reconstructed from the boundary description of the Thomastown inquisition (5 Sept. 1607) and the Down Survey, on the present-day townland boundaries. Click a parcel for details."
+ ],
+ [
+  "Monuments recensés (clic sur un point = fiche)",
+  "Recorded monuments (click a point for its record)"
+ ],
+ [
+  "</i>Complexe de Grove (St Leger)<",
+  "</i>Grove complex (St Leger)<"
+ ],
+ [
+  "Églises, cimetières, puits sacrés",
+  "Churches, graveyards, holy wells"
+ ],
+ [
+  "Châteaux et maisons fortes",
+  "Castles and tower houses"
+ ],
+ [
+  "Enceintes et ringforts",
+  "Enclosures and ringforts"
+ ],
+ [
+  "</i>Préhistoire<",
+  "</i>Prehistory<"
+ ],
+ [
+  "Moulin, four à grain",
+  "Mill, corn-drying kiln"
+ ],
+ [
+  "<h2>Autres couches</h2>",
+  "<h2>Other layers</h2>"
+ ],
+ [
+  "</i>Zones de protection<",
+  "</i>Protection zones<"
+ ],
+ [
+  "</i>Noms de lieux<",
+  "</i>Place names<"
+ ],
+ [
+  "Bâtiments historiques (NIAH)<span",
+  "Historic buildings (NIAH)<span"
+ ],
+ [
+  "Cartes anciennes (s'ouvrent à part)",
+  "Old maps (open separately)"
+ ],
+ [
+  "Carte de l'Ordnance Survey, levée en 1839 ↗",
+  "Ordnance Survey map, surveyed in 1839 ↗"
+ ],
+ [
+  "National Library of Scotland, centrée sur Grove",
+  "National Library of Scotland, centred on Grove"
+ ],
+ [
+  "Carte du Down Survey, 1657 ↗",
+  "Down Survey map, 1657 ↗"
+ ],
+ [
+  "Baronnie de Sheelogher : l'église et le petit bâtiment de « Tullohane »",
+  "Barony of Sheelogher: the church and the small building of “Tullohane”"
+ ],
+ [
+  "Carte officielle des monuments ↗",
+  "Official monuments map ↗"
+ ],
+ [
+  "Historic Environment Viewer (National Monuments Service), centrée sur Grove",
+  "Historic Environment Viewer (National Monuments Service), centred on Grove"
+ ],
+ [
+  "<b>Monuments protégés.</b> En Irlande, avoir un détecteur de métaux sur un monument inscrit est un délit, même éteint, et chercher des objets anciens au détecteur est interdit partout sans autorisation du ministère.",
+  "<b>Protected monuments.</b> In Ireland, having a metal detector on a registered monument is an offence, even switched off, and searching for archaeological objects with a detector is forbidden everywhere without ministerial consent."
+ ],
+ [
+  "Positions officielles : Sites and Monuments Record du National Monuments Service (open data du 1er décembre 2025, CC BY 4.0) et NIAH. Noms de lieux : logainm.ie, Carrigan (1905). Les zones de protection ne délimitent pas l'étendue exacte des monuments. Recherche des 28 et 29 septembre 2026.",
+  "Official positions: Sites and Monuments Record of the National Monuments Service (open data of 1 December 2025, CC BY 4.0) and NIAH. Place names: logainm.ie, Carrigan (1905). The protection zones do not mark the exact extent of the monuments. Research of 28 and 29 September 2026."
+ ],
+ [
+  "Imagerie © Esri — Source : Esri, Maxar, Earthstar Geographics et la communauté GIS",
+  "Imagery © Esri — Source: Esri, Maxar, Earthstar Geographics and the GIS User Community"
+ ],
+ [
+  "© contributeurs OpenStreetMap",
+  "© OpenStreetMap contributors"
+ ],
+ [
+  "grove: 'Complexe de Grove'",
+  "grove: 'Grove complex'"
+ ],
+ [
+  "'Site religieux'",
+  "'Religious site'"
+ ],
+ [
+  "'Château / maison forte'",
+  "'Castle / tower house'"
+ ],
+ [
+  "'Enceinte / ringfort'",
+  "'Enclosure / ringfort'"
+ ],
+ [
+  "prehist: 'Préhistoire'",
+  "prehist: 'Prehistory'"
+ ],
+ [
+  "'Artisanat'",
+  "'Crafts'"
+ ],
+ [
+  "Le point envoyé. Au cœur du manoir des St Leger (vers 1202-1653), rebaptisé « Cuffe’s grove » en 1666.",
+  "The starting point. At the heart of the St Leger manor (c. 1202-1653), renamed “Cuffe’s grove” in 1666."
+ ],
+ [
+  "Motte du manoir : une « bretage » pour Orpen (1909). Le château du Down Survey (1655-6) l’occupait sans doute.",
+  "Motte of the manor: a “bretage” according to Orpen (1909). The castle of the Down Survey (1655-6) probably stood on it."
+ ],
+ [
+  "Tombe d’Oliver St Leger, « seigneur de Tullihanbrog », mort le 5 septembre 1597, et d’Ellen Comerford (Carrigan 1905).",
+  "Tomb of Oliver St Leger, “lord of Tullihanbrog”, who died on 5 September 1597, and of Ellen Comerford (Carrigan 1905)."
+ ],
+ [
+  "Église paroissiale médiévale de Tullaghanbrogue (19,5 × 6 m en 1839).",
+  "Medieval parish church of Tullaghanbrogue (19.5 × 6 m in 1839)."
+ ],
+ [
+  "Le lios de Desart, « Lios-Chluainín » (Carrigan) : c’est lui qui a donné le nom Lyslonyn / Lislonen. Les St Leger y avaient un second château en 1607, emplacement exact inconnu.",
+  "The lios of Desart, “Lios-Chluainín” (Carrigan): it gave the name Lyslonyn / Lislonen. The St Legers had a second castle there in 1607, exact location unknown."
+ ],
+ [
+  "Cill Féichín, l’église de saint Féchín, citée dans les actes St Leger.",
+  "Cill Féichín, the church of St Féchín, cited in the St Leger deeds."
+ ],
+ [
+  "Ballybur : la tour des Comerford, famille alliée aux St Leger.",
+  "Ballybur: the tower of the Comerfords, a family allied to the St Legers."
+ ],
+ [
+  ".toFixed(1).replace('.', ',')",
+  ".toFixed(1).replace('.', '.')"
+ ],
+ [
+  "toLocaleString('fr-FR')",
+  "toLocaleString('en-GB')"
+ ],
+ [
+  " acres de plantation)",
+  " plantation acres)"
+ ],
+ [
+  "Bornage de 1607",
+  "1607 boundary survey"
+ ],
+ [
+  "Voisin, hors domaine",
+  "Neighbouring, outside the estate"
+ ],
+ [
+  "Domaine de 1607 · hypothèse",
+  "1607 estate · hypothesis"
+ ],
+ [
+  "Townland actuel · ",
+  "Present-day townland · "
+ ],
+ [
+  "<div>Partie : ",
+  "<div>Part: "
+ ],
+ [
+  "Rattachement déduit des voisins cités en 1607, pas d’une source parcelle par parcelle.",
+  "Attachment deduced from the neighbours cited in 1607, not from a parcel-by-parcel source."
+ ],
+ [
+  "<div class=\"tt\">Zone de protection</div>",
+  "<div class=\"tt\">Protection zone</div>"
+ ],
+ [
+  "Secteur d’un monument inscrit. Elle ne délimite pas l’étendue exacte du monument. Pas de détecteur.",
+  "Area of a registered monument. It does not mark the exact extent of the monument. No detectors."
+ ],
+ [
+  "<div class=\"ex\">« ",
+  "<div class=\"ex\">“"
+ ],
+ [
+  "esc(m.ex) + ' »</div>'",
+  "esc(m.ex) + '”</div>'"
+ ],
+ [
+  "<div class=\"fi\">À ' + fmtD(m.d) + ' du point envoyé'",
+  "<div class=\"fi\">' + fmtD(m.d) + ' from the starting point'"
+ ],
+ [
+  "Fiche officielle ↗",
+  "Official record ↗"
+ ],
+ [
+  "<div class=\"tt\">Nom de lieu</div>",
+  "<div class=\"tt\">Place name</div>"
+ ],
+ [
+  "Formes anciennes : ",
+  "Early forms: "
+ ],
+ [
+  "Statut : ",
+  "Status: "
+ ],
+ [
+  " · position approximative",
+  " · approximate position"
+ ],
+ [
+  "Desart Court, maison des Cuffe bâtie vers 1733, détruite en 1923, démolie en 1957 : seul ce jardin clos subsiste.",
+  "Desart Court, house of the Cuffes built c. 1733, destroyed in 1923, demolished in 1957: only this walled garden survives."
+ ],
+ [
+  "Bâtiment historique (NIAH)</div>",
+  "Historic building (NIAH)</div>"
+ ],
+ [
+  "Intérêt ' + (n.r === 'National' ? 'national' : 'régional') + ' · à ' + fmtD(n.d) + ' du point envoyé</div>'",
+  "' + (n.r === 'National' ? 'National' : 'Regional') + ' interest · ' + fmtD(n.d) + ' from the starting point</div>'"
+ ],
+ [
+  "Fiche NIAH ↗",
+  "NIAH record ↗"
+ ],
+ [
+  "<div class=\"tag\">Point envoyé</div>",
+  "<div class=\"tag\">Starting point</div>"
+ ],
+ [
+  "<div class=\"tt\">Point envoyé</div><b>Site à douves KK023-031004</b>",
+  "<div class=\"tt\">Starting point</div><b>Moated site KK023-031004</b>"
+ ],
+ [
+  "'GPS indisponible sur cet appareil'",
+  "'GPS unavailable on this device'"
+ ],
+ [
+  "geoBtn.textContent = 'Ma position (GPS)'",
+  "geoBtn.textContent = 'My position (GPS)'"
+ ],
+ [
+  "'Recherche de la position…'",
+  "'Searching for your position…'"
+ ],
+ [
+  "Position suivie (± ",
+  "Tracking position (± "
+ ],
+ [
+  " m) · arrêter",
+  " m) · stop"
+ ],
+ [
+  "'Position refusée ou introuvable'",
+  "'Position denied or not found'"
+ ]
+]

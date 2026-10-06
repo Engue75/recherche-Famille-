@@ -1,0 +1,328 @@
+<!--
+Template for an entry (most recent at the bottom, under the heading of its day):
+
+## YYYY-MM-DD
+
+### Short title of the discovery or change
+
+Discovery · Files: HISTOIRE.md §x.y
+
+- [FACT] What was seen, with the source as a link.
+- [TO BE VERIFIED] / [HYPOTHESIS] as appropriate.
+
+> [!NOTE]
+> The remark: a limit, a point of caution or the next lead.
+
+Possible types, separated by a comma: Discovery, Correction, Update, New document, Map, Folder, Lead.
+After any change: ./journal.sh (web page + PDF + copy to the Desktop).
+-->
+
+# Chronological Journal St Leger
+
+Research on Grove / Tullaghanbrogue (Co. Kilkenny, Ireland) and the St Leger family. Each discovery, correction or new document is recorded under its date, from oldest to most recent.
+
+Statuses: [FACT] seen in the source · [TO BE VERIFIED] plausible, not confirmed · [HYPOTHESIS] deduction without a source. The gold frame under each entry is the remark: a limit, a point of caution or the next lead.
+
+## 2026-09-28
+
+### The point sent is a protected monument
+
+Discovery · Files: CADRE_LEGAL.md
+
+- [FACT] The point sent by Engue's father (52.600940, -7.328378) falls on the moated site SMR KK023-031004, townland of Grove, parish of Tullaghanbrogue, barony of Shillelogher.
+- [FACT] It is the deserted medieval village of Tullaghanbrogue, entered in the Record of Monuments and Places (RMP) of County Kilkenny in 1996 (KK023-030, -031, -032).
+- [FACT] Acts of 1987 and 1994 read on [irishstatutebook.ie](https://www.irishstatutebook.ie/eli/1987/act/17/enacted/en/html): on a registered monument, possessing a detector is an offence; elsewhere, searching for archaeological objects requires ministerial consent.
+
+> [!NOTE]
+> Consequence for the whole folder: historical and genealogical research only, with no targets and no prospecting advice.
+
+### The history of the manor and the place names
+
+Discovery · Files: HISTOIRE.md, TOPONYMIE.md, data/toponymes.geojson
+
+- [FACT] Anglo-Norman manor founded by William de St Leger: charters of St Thomas's Abbey, 1202-1230.
+- [FACT] The St Leger family hold it until the confiscation of 1653. Inquisitions of 1607 and 1626-7 read in the Latin text.
+- [FACT] In 1666, the lands are granted to Joseph Cuffe: this is the origin of the Desart estate.
+- 50 place names recorded (logainm.ie, Carrigan).
+
+> [!NOTE]
+> Main source: Carrigan, *History and Antiquities of the Diocese of Ossory* (1905), vol. 3, re-read in the [full text](https://archive.org/download/historyantiquiti0003revw/historyantiquiti0003revw_djvu.txt). One date corrected along the way: the charter of the Cistercian grange is of 1221-1229 (confirmed in 1252).
+
+### 43 sources catalogued
+
+New document · Files: SOURCES.md
+
+- 43 sources in 9 categories (archaeology, old maps, archives, folklore, etc.), with the address, the access tested and the licence.
+- [FACT] The 1996 Kilkenny RMP proves the registration of the Grove complex.
+
+> [!NOTE]
+> No open LiDAR survey covers the point (9 Geological Survey indexes checked). Several sites block automated requests: they must be opened in an ordinary browser.
+
+### The monuments around Grove
+
+Discovery · Files: SITES.md, data/monuments.geojson
+
+- [FACT] The Grove complex has 10 entries in the archaeological register (SMR): motte, moated site, enclosure, deserted village, church, and the tomb of a St Leger, lord of Tullaghanbrogue (Oliver, in Carrigan's reading), who died on 5 September 1597, and of Ellen Comerford, his wife.
+- 134 monuments within a 5 km radius and 5 buildings in the National Inventory of Architectural Heritage (NIAH).
+- Folklore collected in 1937-1938 in 3 schools (dúchas.ie).
+
+> [!NOTE]
+> The treasure tales in the folklore are kept as folk-tale motifs, with no location at all.
+
+### The two St Leger castles and the dispossession
+
+Discovery, Correction · Files: HISTOIRE.md §4.6
+
+Re-read in Carrigan 1905, vol. 3, pp. 386-389:
+
+- [FACT] In 1607, Edmund St Leger holds two castles: Tullaghanbroge and Lyslonyn, the present Desart.
+- [FACT] 1653: confiscation from George and Patrick St Leger, "Irish Papists". 1654: they are sentenced to transplantation to Connaught.
+- [FACT] 20 April 1691: Geoffry St Leger "of Dizart" and Patrick St Leger "of Tullaghene" are outlawed as Jacobites.
+- [FACT] Carrigan notes that in Irish the name is pronounced "Sallinger".
+
+> [!NOTE]
+> Section written after the exchange with the family. It does not prove a link between Engue's family and these St Leger. Correction: Desart Court burned in February 1923 (IRA), not in 1928.
+
+### A summary to share and an interactive map
+
+New document, Map · Files: SYNTHESE.md, Grove-Tullaghanbrogue-St-Leger.pdf, plan-grove.svg, carte.html, README.md
+
+- Summary of 6 A4 pages, with a scale plan of the site.
+- Satellite map: 134 monuments in 6 categories, 75 protection zones, 50 place names, 20 NIAH buildings, one sheet per point with a link to the official record.
+- An index of the folder (README).
+
+> [!NOTE]
+> The map does not allow adding points or exporting a GPS track, by design.
+
+## 2026-09-29
+
+### The folder becomes a separate project, the map goes online
+
+Folder, Map · Files: deploy.sh, CLAUDE.md, llms.txt
+
+- The folder leaves the detection app project for its own private repository.
+- The map is published: <https://carte-grove-production.up.railway.app>
+
+> [!NOTE]
+> Nothing is shared any more with the detection app: no code, no data, no hosting.
+
+### Down Survey: the St Leger lands in 1641 and their new master
+
+Discovery, Correction · Files: HISTOIRE.md §5.1, SOURCES.md, TOPONYMIE.md, SYNTHESE.md
+
+Read on [downsurvey.ie](https://www.downsurvey.ie/) (map of the barony of Shillelogher, [register of lands, page 407](https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page407.jpg)) and in the 1659 census (Pender, Irish Manuscripts Commission):
+
+- [FACT] George St Leger, "Irish papist": Tullaghane, 876 acres, and Lislonen, 520 acres, given to Joseph Cuffe. Carrigan's figures are found again to the acre.
+- [FACT] Patrick St Leger: Petennytewke (Derrin), same fate.
+- [FACT] The map of the barony is dated 1657 by its cartouche ("By Lt Draper Admeasured 1657"), and not 1655-6.
+- [FACT] In 1659, Tulleghane has 86 inhabitants and no named notable. A "George St Leger gent" lives at Killfane, in the barony of Gowran.
+
+> [!NOTE]
+> [TO BE VERIFIED] Is the George of Killfane the same as the one of Tullaghanbrogue? Trap spotted: the "1670" field in the site's database is wrong for Grove (it repeats the St Leger). Always open the register image.
+
+### Old maps: links rather than an overlay
+
+Map · Files: carte.html
+
+- Links to the 1839 Ordnance Survey map, the 1657 Down Survey map and the official monuments map, centred on Grove.
+
+> [!NOTE]
+> The National Library of Scotland requires written agreement before its 1839 map is overlaid on a public site; the official Irish version is paid for. If we want the overlay, we must first write to the NLS.
+
+### The name after 1691: nobody left at Grove, bearers around Inistioge
+
+Discovery, Correction · Files: HISTOIRE.md §4.6, §6.2 bis, §6.3, §6.3 ter, SOURCES.md, SYNTHESE.md, pdf.sh
+
+- [FACT] No St Leger, St Ledger or Sallinger at Grove or in the parish: tithe registers (1820s-1830s), [Griffith's](https://www.failteromhat.com/griffiths/kilkenny/tullaghanbrogue.php) (about 1850), [1901 and 1911 censuses](https://nationalarchives.ie/collections/search-the-census/).
+- [FACT] The name lives on in the south-east of the county, around Inistioge, about twenty kilometres away: "Salinger" in 1829, "St. Ledger" about 1850, then 8 "St Leger" and 31 "St Ledger" in 1901-1911.
+- [FACT] Grove: 21 lines in Griffith's (not 18 as written the day before), 6 inhabitants in 1901, 11 in 1911.
+- The summary and its PDF are updated.
+
+> [!NOTE]
+> [HYPOTHESIS] "Salinger" in 1829, where "St. Ledger" is read twenty years later, illustrates the pronunciation noted by Carrigan. [TO BE VERIFIED] No link established between these Inistioge families and the St Leger of Tullaghanbrogue. Archive.org blocked our requests that day: the Inistioge tithe registers remain to be finished.
+
+## 2026-09-30
+
+### The report "From Cromwell to France (1597-1746)"
+
+New document · Files: outside the repository, on the Desktop: RECHERCHE ST LEGER / 1 - Les St Leger de Tullaghanbrogue (rapport).pdf
+
+Report of 22 pages in answer to the message from Jean-Christophe de Saint Leger, completed the same evening with his corrections. What it puts forward:
+
+- The family does not leave the region after Cromwell: in 1665, Patrick and George St Leger live in the town of Kilkenny.
+- 1689: the Cuffes are ousted; three St Leger serve in the army of James II. In 1691, they are outlawed.
+- The report classes as fact that a captain St Leger of Rothe's regiment was killed at Fontenoy on 11 May 1745 (O'Callaghan, 1870, p. 365). According to the family, this is Richard, John's nephew.
+- According to the family: about 1695, Antoine (aged 11) and Mathieu, sons of John, arrive in France and serve in the Irish Brigades; Mathieu dies at Culloden in 1746. The line continues through Jean-Bertin, born at Lille in 1724, then in Paris.
+
+> [!NOTE]
+> This report is not in the repository. The France part (Antoine, Mathieu, Fontenoy) is taken up and sourced on 4 October in the exile folder; the rest (1665 at Kilkenny, the ousting of the Cuffes in 1689, the three St Leger of the army of James II) has not yet been cross-checked here. Two discrepancies with the folder: it dates the Down Survey map to 1655 (the cartouche says 1657) and cites a 1 m LiDAR from the Geological Survey, whereas no open LiDAR had been found on the point on 28 September. To be redone source by source.
+
+## 2026-10-01
+
+### The St Leger estate of 1607 drawn on the map
+
+Discovery, Map · Files: HISTOIRE.md §4.7, data/domaine-1607.geojson, sources/bornage-1607-traduction.md, carte.html
+
+Starting point: the French translation of the boundary description of the Thomastown inquisition (1607), a family typescript sent by Engue's father. Method: find the set of present-day townlands whose neighbours and junction points are those of the text. Three passes during the day:
+
+1. First outline: 17 townlands.
+2. The south-west fixed on Carrigan's English text: Foxcover and Greatoak come in; three junction points of the text (Kilbehe, Cowlishill, the Pallagh) are found again on the present boundaries.
+3. Cross-check with the 1839 map and the civil parishes: Muck, in another barony, leaves the estate.
+
+- Result: 19 townlands, 1,375 ha.
+- [FACT] All are in the barony of Shillelogher: parish of Tullaghanbrogue (947 ha, that is Tullaghane and Lislonen) and parish of Killaloe (429 ha, that is Derrin), exactly as in the Down Survey.
+- [FACT] The ford where the boundary description begins, "le Maddeduffe", is the present Black Stick Bridge, 8 m from the eastern boundary.
+
+> [!NOTE]
+> [HYPOTHESIS] The outline remains a reconstruction. It exceeds the Down Survey (1,375 ha against 1,206), mainly on the Killaloe side (429 ha against 291): were Greatwood and Deerpark (129 ha, Desart's wood and park) part of it? No place name from the boundary description (Tobernedoihy, Pallagh, etc.) is written on the 1839 map.
+
+### The summary is enriched with the 1607 estate
+
+Update · Files: SYNTHESE.md, domaine-1607.jpg, Grove-Tullaghanbrogue-St-Leger.pdf
+
+- New section on the 1607 estate, with the map of the outline.
+
+> [!NOTE]
+> This is the PDF filed as no. 2 in the Desktop folder.
+
+### The family coat of arms on the cover
+
+New document · Files: blason.jpg, blason.svg, pdf.sh, README.md, carte.html; on the Desktop: Blason - propositions
+
+- Arms "azure fretty argent, a chief or", drawn in several versions; the one retained is the engraving heightened in period colours.
+- Placed on the cover of the PDF, at the head of the folder index and in the header of the map.
+
+> [!NOTE]
+> The link between Engue's family and the St Leger of Tullaghanbrogue rests on the family tradition and papers (the uncles' book: branch of John, sons Antoine and Mathieu in France about 1695). No public archive consulted proves it yet. Lead: the Service historique de la Défense, at Vincennes.
+
+### The map without internet, and the Desktop folder
+
+Map, Folder · Files: hors-ligne/, data/osm-fond.json; on the Desktop: RECHERCHE ST LEGER
+
+- Offline map in a single file, with a built-in OpenStreetMap background (roads, paths, hedges, buildings, water, woods): it opens without a connection.
+- "RECHERCHE ST LEGER" folder on the Desktop: 1, the report; 2, the summary; 3, the interactive map; 4, the offline map; the shortcut to the online map; the coat of arms proposals.
+
+> [!NOTE]
+> No offline satellite view: Esri's terms forbid it.
+
+## 2026-10-02
+
+### A note from the family "Bible": the 1713 mission
+
+Lead · Files: EXIL.md
+
+- Note from Engue's father citing page 340 of the family "Bible": in 1713, Torcy, minister of Louis XIV, entrusts a mission to "Laurent (Lawrence)", captain in Sheldon's regiment.
+- Two searches launched in parallel: French sources, then Irish and Jacobite sources.
+
+> [!NOTE]
+> The note dated the letter to June and sent the agent to England: both points are corrected on 4 October, on reading the letters themselves.
+
+## 2026-10-04
+
+### The "Sellinger" mission to Hanover (1713) and the French branch
+
+Discovery, Correction, New document · Files: EXIL.md, mission-sellinger/, HISTOIRE.md §4.6, SOURCES.md §6.7, README.md
+
+Read in the *Calendar of the Stuart Papers* (vols. I and VI), each quotation re-read on the page image:
+
+- [FACT] 24 July 1713, Berwick to James III: "I believe M. Tallon will employ M. Sellinger (St. Leger) in Mr. Horne's (Elector of Hanover's) country". Torcy sends a St Leger to the Elector of Hanover ([pages 270-271](https://archive.org/details/calendarofstuart01grea/page/n379/mode/2up)).
+- [FACT] 31 August 1713: departure planned in four or five days, equipped by Torcy. After September 1713, no letter mentions it any more.
+- [FACT] In the key to James III's cipher, "Selinger" has his own number: S 1.
+- [FACT] 28 March 1714: the conversion demanded of James III blocks his restoration. Queen Anne dies on 1 August 1714 and the Elector of Hanover becomes King George I.
+- [TO BE VERIFIED] Laurent de Saint-Léger (1659-1737), according to the family papers and the Pattou genealogy: Tyrconnell's cavalry, Irish Brigade, wounded at Ramillies in 1706, knight of Saint-Louis in 1729.
+- [FACT] In 1905, Carrigan (p. 203) publishes the pedigree handed over by a Jean Maurice de St Leger, of Paris: it has Mathieu born at Kilkenny in 1695 and his son at Lille in 1724, and links itself to the St Leger of Ballyfinnan. Carrigan doubts it and leans towards the branch of Kilkenny town.
+- An illustrated page on the mission (letters, portraits, cipher, map): in the folder and on [claude.ai](https://claude.ai/artifact/LU1gnDg8MtCvECm5n5q6h1).
+
+> [!NOTE]
+> [HYPOTHESIS] Is Laurent "M. Sellinger"? Very consistent, not proved: no letter gives his first name, rank or regiment. Trap: in these letters, "Laurence" is a code name for the Elector, not Laurent's first name. [TO BE VERIFIED] The link to Tullaghanbrogue carried by tradition remains to be reconciled with Ballyfinnan (1905) and the Kilkenny branch (Carrigan). Next step: Laurent's papers for 1712-1715, then his burial record at Mézières (1737) and the SHD.
+
+### Opening of the chronological journal
+
+Folder · Files: Journal Chronologique St Leger/, journal.sh, .githooks/pre-commit
+
+- Each discovery, correction, new document or change to the map is now recorded here, dated, with its remark.
+- The journal exists as a web page and as a PDF; a copy goes to the Desktop folder at each update.
+
+> [!NOTE]
+> The earlier entries were reconstructed on 4 October, from the folder's change history, the report of 30 September and the exile folder. From here on, each entry is written on the day itself.
+
+### The family's service records, and two 1689 rolls that match them
+
+New document, Discovery, Correction · Files: EXIL.md §2.1, §2.3, §3.0, §3.2-3.4, §5; sources/etats-de-service-famille.md
+
+- [TO BE VERIFIED] Family document "St Leger : Brigades Irlandaises et Legion Irlandaise", sent by Engue's father: service records of Laurent, the two Johns, Richard, Antoine, Mathieu, Jean-Bertin, his brothers and his son Louis-Justin, and of the Mayo branch in the Irish Legion.
+- [FACT] 1689 roll of Tyrconnell's cavalry: a "St. Leger" quartermaster, under Lieutenant-Colonel Sheldon. Roll of Richard Butler's regiment: a lieutenant "St. Leger" in Captain Archer's company (*Jacobite army in Ireland, 1689*, pp. 241 and 204; D'Alton, vol. II). The family places Laurent and John there.
+- [FACT] Carrigan (vol. 3, p. 46) cites two Anthony St. Leger outlawed at Kilkenny in 1690-96, one of them an "Anthony St. Leger fitz George", on the same list as some Archers.
+- [HYPOTHESIS] If John's father is this Anthony son of George, the chain George of Tullaghanbrogue → Anthony → John → Mathieu (born in 1695) has normal generation gaps, and Carrigan's objection to the 1905 pedigree falls.
+- Settled: the captain killed at Fontenoy is Richard; Mathieu dies at Culloden; Jean-Bertin is a lieutenant on the French list and a captain on the English list.
+- Correction: the result "no St Leger in D'Alton" came from an OCR error.
+
+> [!NOTE]
+> Two inconsistencies to put to the family: Antoine's date of birth (1683 according to the document, 1673 according to Pattou, whereas a younger son aged 11 in 1696 was born about 1685), and the order of Mathieu's sons (Richard, born in 1733, is said to be third; Guillaume, born in 1737, second). Best lead for archive proof: the proofs of nobility of Jean-Bertin and Louis-Justin, made on documents that came from Kilkenny.
+
+### The 1607 estate: Cowlishill found, Ballykeefe ruled out, and a separate document
+
+Discovery, Map, New document · Files: HISTOIRE.md §4.7, SYNTHESE.md, data/domaine-1607.geojson, domaine-1607/
+
+- [FACT] Register of confiscations of the barony of Crannagh (BSD, folio 202, [image 493](https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page493.jpg)): the Countess of Ormond holds in 1641 "Ballykeife & Killballykeife, part of Tulloghan parish" (831 acres) and "Cooleshillmore in Killalooe parish" (234 acres). The map of Crannagh sent by Engue's father writes "Coolechill more".
+- [HYPOTHESIS] "Cowlishill" in the boundary description = Cooleshillmore = the present townlands of Cooleeshal and Ballykeefe Bog. Two western boundary points then fall into place on the map, and the "Aghsowllyn" anomaly noted on 1 October disappears.
+- [HYPOTHESIS NOT RETAINED] An encroachment of the estate onto Ballykeefe: the present townlands of the Ballykeefe group measure 528 ha, as much as Ormond's land of 1641 (545 ha), and the 1607 text names Ballikife as a neighbour.
+- [FACT] The area gap with the Down Survey (about 258 acres too many on the map) lies almost entirely in Greatwood and Deerpark; the other parts come within 4% or less.
+- New document "Domaine St Leger de 1607, carte et méthode" (3 pages), copied into the Desktop folder; online map and offline map updated.
+
+> [!NOTE]
+> It remains to be known whether Greatwood and Deerpark, Desart's wood and park, belonged to the St Leger in 1641. The exact line of the north-west (the Dromyne, the wood of Muck) remains unknown to within a few hundred metres.
+
+## 2026-10-05
+
+### The family's answers, the 1783 confirmation and a pension for the widow of a Culloden officer
+
+Discovery, Update, New document, Folder · Files: EXIL.md §3.0, §3.5, §5
+
+- [TO BE VERIFIED] According to the family, George has two sons, Patrick and Anthony, both married to Archers. Anthony is John's father, John is the father of Antoine and Mathieu: Carrigan's "Anthony fitz George" is indeed this link. Laurent is a son of Patrick, first cousin of John.
+- [TO BE VERIFIED] "Bible", pp. 384-387, transcription of the Council's decree of 21 June 1783 which maintains Jean-Bertin in his nobility: "five degrees of continuous descent" back to "Geoffroi (read George)", an ancestor who was living in 1641. That makes exactly Jean-Bertin, Mathieu, John, Anthony, George.
+- [FACT] SHD document (photo by Philippe Florentin): in 1748, Prince Charles Edward asks for "150 à la veuve du S<sup>r</sup> de S<sup>t</sup> Leger ci-devant lieutenant dans la Brigade de Bulkeley qui a servi 30 ans et est mort des blessures qu'il a reçues à la bataille de Culloden" (150 for the widow of Sieur de St Leger, formerly lieutenant in Bulkeley's Brigade, who served 30 years and died of the wounds he received at the battle of Culloden). [STRONG HYPOTHESIS] This is Mathieu.
+- Settled: Antoine was born in 1683 (his will); Richard (1733) is Mathieu's second son, Guillaume (1737) the third.
+- Shelfmarks to check at the BnF: Chérin 183, file 3664, and Nouveau d'Hozier 206.
+- New folder "Pièces jointes" on the Desktop: the attachments of the emails exchanged since September, and the registers and scans consulted during the research.
+
+> [!NOTE]
+> The rank does not match: "lieutenant" in the SHD document, "captain of artillery" in the Melfort certificate. The "Bible" transcribes the 1783 decree without reproducing it: the original is to be sought at the Archives nationales. The SHD photo is low resolution, and a better shot would give the date and the shelfmark.
+
+### The BnF Saint-Léger file: the 1777 documents, read online
+
+Discovery, New document · Files: EXIL.md §3.5, §3.6
+
+- [FACT] The shelfmark given by the family is right: BnF, Chérin 183, file 3664, digitised on [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b10081108f/f183.item). Chérin summarises there the six documents of Jean-Bertin: the attestation of the mayor of Kilkenny (24 January 1777), Molloy's genealogy (27 January 1777), the Melfort certificate (1781), the certificate of the Irish College on Mathieu's birth (22 May 1695) and two baptism extracts at Saint-Omer.
+- [FACT] The 1777 documents make Mathieu descend from Geoffroy St Leger "of Newtown" and Hélène Knaresborough, through Antoine (and Cécile Archer) then Jean (and Honora Leigh). Molloy adds that this Geoffroy lost his property after 1641, given to a Cuffe whose great-grandson was made Baron Desart in 1733.
+- [HYPOTHESIS] This fate is that of George of Tullaghanbrogue (register of 1653): Molloy would have merged two men under one name. The generations also lean towards George.
+- [FACT] Louis-Justin in the Léonore database (LH/2437/64): born on 6 August 1772 at Saint-Omer, godfather his uncle Guillaume-Joseph; member of the Legion of Honour in 1804 as a captain of engineers.
+- The second shelfmark (Nouveau d'Hozier 206) contains no Saint-Léger file.
+
+> [!NOTE]
+> Neither the 1777 attestation nor the genealogy names George or Tullaghanbrogue: the correction "read George" comes from the "Bible". Next leads: the decree of 21 June 1783 at the Archives nationales (series E), and Louis-Justin's pupil file (Archives nationales, fonds of the École royale militaire).
+
+## 2026-10-06
+
+### St Leger and Sallinger gravestones at Burnchurch (18th century)
+
+Discovery, New document · Files: HISTOIRE.md §4.6, EXIL.md §3.6
+
+- [FACT] Photos by Bernie Kirwan, Burnchurch graveyard: "Patrick St Leger", who died on 27 February 17[70] aged 65, and his wife "Mary St Leger alias Nowlan", who died on 3 June 1826 aged 99, stone erected by their son John; beside it, "Edm[un]d Sallinger", who died on 2 February 1771 aged 70, stone erected by his nephew Timothy Martin.
+- [NEGATIVE FACT] Carrigan (1905) does not record these stones; at Burnchurch, he gives only the tombs of the Fitzgeralds, including that of Anastatia St. Leger, wife of Roland Fitzgerald (16th century).
+- [FACT] Carrigan p. 202: a Geoffrey of Newtown is outlawed on 21 April 1691 with his son James, the same day as Geoffrey "of Desart" and Patrick "of Tullaghene" (p. 388). So there are indeed two Geoffreys.
+- [HYPOTHESIS] Patrick and Edmund, born about 1701-1705, may be brothers. They are St Leger who stayed Catholic and modest beside their former lands; their branch is not established.
+
+> [!NOTE]
+> The "Patrick Sallinger" cited by Carrigan about 1908-1911 cannot be the one of 1770. Leads: Catholic registers of Danesfort, Tithe Applotment Books and Griffith's Valuation for Burnchurch.
+
+### The research is now also available in English
+
+New document, Map, Folder · Files: en/, journal.sh, pdf.sh, deploy.sh
+
+- Translated into English: the report "From Cromwell to France (1597-1746)", the summary, the document on the 1607 estate (with its map) and this journal. The two diagrams of the report (timeline and tree of the two branches) have been redrawn in English.
+- The map exists in English, online ([English version](https://carte-grove-production.up.railway.app/en/)) and offline; a button switches between the two languages.
+- Everything is on the Desktop, in "English version".
+
+> [!NOTE]
+> Every new finding will need to be recorded in both languages. Quotations from English sources (Carrigan, registers) are given in their original English, not translated back.

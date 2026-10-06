@@ -1,40 +1,59 @@
 #!/usr/bin/env bash
 # Met en page le journal chronologique : journal.md → page web + PDF, puis copie dans le dossier du Bureau.
 # À relancer après chaque nouvelle entrée de "Journal Chronologique St Leger/journal.md".
+# Version anglaise : LANGUE=en ./journal.sh (source en/journal.en.md, copie dans « English version » sur le Bureau).
 set -euo pipefail
 
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 REPO="$(git rev-parse --show-toplevel)"
-DOSSIER="$REPO/Journal Chronologique St Leger"
-NOM="Journal Chronologique St Leger"
-BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/$NOM"
+LANGUE="${LANGUE:-fr}"
+if [ "$LANGUE" = en ]; then
+  SOURCE="$REPO/en/journal.en.md"; DOSSIER="$REPO/en"; NOM="St Leger Research Journal"
+  BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/English version/$NOM"
+else
+  DOSSIER="$REPO/Journal Chronologique St Leger"; SOURCE="$DOSSIER/journal.md"; NOM="Journal Chronologique St Leger"
+  BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/$NOM"
+fi
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
-npx --yes marked@12 --gfm -i "$DOSSIER/journal.md" -o "$TMP/corps.html"
+npx --yes marked@12 --gfm -i "$SOURCE" -o "$TMP/corps.html"
 sips -Z 220 "$REPO/blason.jpg" --out "$TMP/blason.jpg" >/dev/null
 
-python3 - "$TMP/corps.html" "$TMP/blason.jpg" "$DOSSIER/$NOM.html" <<'PY'
+python3 - "$TMP/corps.html" "$TMP/blason.jpg" "$DOSSIER/$NOM.html" "$LANGUE" <<'PY'
 import base64, datetime, re, sys
-corps, blason, sortie = sys.argv[1:]
+corps, blason, sortie, langue = sys.argv[1:]
+EN = langue == 'en' 
 t = open(corps, encoding='utf-8').read()
 
 MOIS = 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
 JOURS = 'lundi mardi mercredi jeudi vendredi samedi dimanche'.split()
 def date_fr(iso, jour=True):
     d = datetime.date.fromisoformat(iso)
+    if EN:
+        s = f"{d.day} {d.strftime('%B')} {d.year}"
+        return f"{d.strftime('%A')} {s}" if jour else s
     s = f"{d.day}{'er' if d.day == 1 else ''} {MOIS[d.month - 1]} {d.year}"
     return f"{JOURS[d.weekday()]} {s}" if jour else s
 
 TYPES = {'Découverte': 'decouverte', 'Correction': 'correction', 'Mise à jour': 'maj',
          'Nouveau document': 'document', 'Carte': 'carte', 'Dossier': 'dossier', 'Piste': 'piste'}
+if EN:
+    TYPES = {'Discovery': 'decouverte', 'Correction': 'correction', 'Update': 'maj',
+             'New document': 'document', 'Map': 'carte', 'Folder': 'dossier', 'Lead': 'piste'}
+L = dict(remarque='Note', fichiers='Files:', statuts=(('FACT', 'fait'), ('TO BE VERIFIED', 'verifier'), ('HYPOTHESIS', 'hypothese'), ('STRONG HYPOTHESIS', 'hypothese'), ('NEGATIVE FACT', 'fait')),
+         entree='entry', entrees='entries', titre='St Leger Research Journal', maj='last updated', lang='en',
+         alt="Arms of the de Saint Léger family: azure fretty argent, a chief or", pied='St Leger research · Grove / Tullaghanbrogue, Co. Kilkenny') if EN else \
+    dict(remarque='Remarque', fichiers='Fichiers :', statuts=(('FAIT', 'fait'), ('À VÉRIFIER', 'verifier'), ('HYPOTHÈSE', 'hypothese')),
+         entree='entrée', entrees='entrées', titre='Journal chronologique St Leger', maj='dernière mise à jour le', lang='fr',
+         alt="Armes de la famille de Saint Léger : d'azur fretté d'argent, au chef d'or", pied='Recherche St Leger · Grove / Tullaghanbrogue, Co. Kilkenny')
 
 # Cadre « Remarque » : les blocs > [!NOTE] du Markdown.
 t = re.sub(r'<blockquote>\s*<p>\[!NOTE\]\s*(.*?)</blockquote>',
-           r'<aside class="remarque"><div class="etiquette">Remarque</div><p>\1</aside>', t, flags=re.S)
+           r'<aside class="remarque"><div class="etiquette">' + L['remarque'] + r'</div><p>\1</aside>', t, flags=re.S)
 
 # Statuts en pastilles.
-for st, cl in (('FAIT', 'fait'), ('À VÉRIFIER', 'verifier'), ('HYPOTHÈSE', 'hypothese')):
+for st, cl in sorted(L['statuts'], key=lambda x: -len(x[0])):
     t = t.replace(f'[{st}]', f'<span class="statut {cl}">{st}</span>')
 
 # Ligne « Type · Fichiers : … » sous chaque titre d'entrée.
@@ -45,7 +64,7 @@ def meta(m):
     puces = ''.join(f'<span class="type t-{TYPES[x]}">{x}</span>' for x in types)
     fichiers = f'<span class="fichiers">{m.group(2)}</span>' if m.group(2) else ''
     return f'<p class="meta">{puces}{fichiers}</p>'
-t = re.sub(r'<p>([^<·]+?)(?: · Fichiers : (.*?))?</p>', meta, t)
+t = re.sub(r'<p>([^<·]+?)(?: · ' + re.escape(L['fichiers']) + r' (.*?))?</p>', meta, t)
 
 # Jours (h2 = date ISO) et entrées (h3) en sections et cartes, avec sommaire.
 morceaux = re.split(r'(?=<h2>)|(?=<h3>)', t)
@@ -73,16 +92,16 @@ html[0] = '<div class="intro">' + re.sub(r'<h1>.*?</h1>\s*', '', html[0], count=
 corps_html = ''.join(html)
 
 liens = ''.join(
-    f'<li><a href="#j-{iso}">{date_fr(iso, False)}</a><span>{compte[iso]} entrée{"s" if compte[iso] > 1 else ""}</span></li>'
+    f'<li><a href="#j-{iso}">{date_fr(iso, False)}</a><span>{compte[iso]} {L["entrees"] if compte[iso] > 1 else L["entree"]}</span></li>'
     for iso in sommaire)
 total = sum(compte.values())
 derniere = date_fr(sommaire[-1], False) if sommaire else ''
 img = base64.b64encode(open(blason, 'rb').read()).decode()
 
 page = f'''<!doctype html>
-<html lang="fr"><head><meta charset="utf-8">
+<html lang="{L['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Journal chronologique St Leger</title>
+<title>{L['titre']}</title>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
 <style>
   :root {{
@@ -145,12 +164,12 @@ page = f'''<!doctype html>
     h2, h3 {{ break-after: avoid; }}
   }}
 </style></head><body><div class="page">
-<header><img src="data:image/jpeg;base64,{img}" alt="Armes de la famille de Saint Léger : d'azur fretté d'argent, au chef d'or">
-<div><h1>Journal chronologique St Leger</h1>
-<p class="sous-titre">Grove / Tullaghanbrogue · {total} entrées · dernière mise à jour le {derniere}</p></div></header>
+<header><img src="data:image/jpeg;base64,{img}" alt="{L['alt']}">
+<div><h1>{L['titre']}</h1>
+<p class="sous-titre">Grove / Tullaghanbrogue · {total} {L['entrees']} · {L['maj']} {derniere}</p></div></header>
 <ul class="sommaire">{liens}</ul>
 {corps_html}
-<p class="pied">Recherche St Leger · Grove / Tullaghanbrogue, Co. Kilkenny</p>
+<p class="pied">{L['pied']}</p>
 </div></body></html>
 '''
 # Chaque entrée a sa remarque, et le cadre a bien son style.

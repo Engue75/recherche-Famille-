@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>St Leger Research Journal</title>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --encre: #1f1b16; --papier: #f7f2e8; --carte: #fffdf8; --filet: #e3d8c4; --gris: #6f665a;
+    --azur: #16233f; --lien: #1a5fb4;
+    --or-fond: #fbf0d6; --or-bord: #c08a2c; --or-texte: #7a5310;
+    --titre: "IM Fell English", "Iowan Old Style", Palatino, Georgia, serif;
+    --titre-sc: "IM Fell English SC", "Iowan Old Style", Palatino, Georgia, serif;
+    --texte: "Iowan Old Style", Palatino, Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--papier); color: var(--encre); font: 17px/1.55 var(--texte); }
+  .page { max-width: 780px; margin: 0 auto; padding: 40px 16px 80px; }
+  header { display: flex; gap: 22px; align-items: center; margin-bottom: 8px; }
+  header img { width: 88px; height: auto; border-radius: 3px; box-shadow: 0 2px 8px rgba(60,40,10,.2); }
+  h1 { font: 400 2.1em/1.1 var(--titre-sc); color: var(--azur); margin: 0 0 6px; letter-spacing: .5px; }
+  .sous-titre { color: var(--gris); font-size: .95em; margin: 0; }
+  .intro p { margin: 0 0 10px; }
+  .sommaire { list-style: none; padding: 0; margin: 22px 0 34px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .sommaire li { background: var(--carte); border: 1px solid var(--filet); border-radius: 999px; padding: 4px 14px; font-size: .9em; }
+  .sommaire a { color: var(--azur); text-decoration: none; font-weight: 600; }
+  .sommaire span { color: var(--gris); margin-left: 8px; }
+  .jour { position: relative; border-left: 2px solid var(--filet); margin-left: 7px; padding-left: 24px; padding-bottom: 8px; }
+  .jour h2 { position: relative; font: 400 1.45em/1.2 var(--titre-sc); color: var(--azur); margin: 0 0 14px; padding-top: 6px; }
+  .jour h2::first-letter { text-transform: uppercase; }
+  .jour h2::before { content: ""; position: absolute; left: -32px; top: 12px; width: 14px; height: 14px; border-radius: 50%; background: var(--azur); border: 3px solid var(--papier); }
+  .entree { background: var(--carte); border: 1px solid var(--filet); border-radius: 6px; padding: 16px 20px 18px; margin: 0 0 18px; }
+  .entree h3 { font: 400 1.3em/1.25 var(--titre); color: var(--azur); margin: 0 0 8px; }
+  .entree p, .entree ul, .entree ol { margin: 0 0 10px; }
+  .entree ul, .entree ol { padding-left: 20px; }
+  .entree li { margin-bottom: 4px; }
+  a { color: var(--lien); }
+  .meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 8px; font-size: .78em; }
+  .type { font: 600 .92em/1 -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: .4px; text-transform: uppercase; padding: 4px 8px; border-radius: 3px; color: #fff; }
+  .t-decouverte { background: #2f6f4e; } .t-correction { background: #a63a2b; } .t-maj { background: #5a6b80; }
+  .t-document { background: #1a5fb4; } .t-carte { background: #0f766e; } .t-dossier { background: #6b4fa3; } .t-piste { background: #8a5a12; }
+  .fichiers { color: var(--gris); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  .statut { font: 700 .66em/1 -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: .4px; padding: 3px 6px; border-radius: 3px; vertical-align: 2px; white-space: nowrap; }
+  .fait { background: #e3f1e8; color: #22603f; } .verifier { background: #fbe7e3; color: #9a3324; } .hypothese { background: #ece6f6; color: #5b3f8c; }
+  .remarque { background: var(--or-fond); border: 1px solid #ecd9ae; border-left: 5px solid var(--or-bord); border-radius: 4px; padding: 10px 14px 4px; margin: 14px 0 0; color: #3b2e17; font-size: .95em; }
+  .remarque .etiquette { font: 400 .85em/1 var(--titre-sc); letter-spacing: 1.5px; color: var(--or-texte); margin-bottom: 6px; text-transform: uppercase; }
+  .remarque p { margin: 0 0 8px; }
+  .pied { color: var(--gris); font-size: .85em; margin-top: 30px; text-align: center; }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    header img { width: 64px; }
+    h1 { font-size: 1.6em; }
+    .jour { padding-left: 16px; }
+    .jour h2::before { left: -24px; }
+    .entree { padding: 14px 14px 16px; }
+  }
+  @page { size: A4; margin: 14mm 14mm; }
+  @media print {
+    body { background: #fff; font-size: 10pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { max-width: none; padding: 0; }
+    .sommaire, .pied { display: none; }
+    .jour h2::before { border-color: #fff; }
+    .entree { break-inside: avoid-page; }
+    .remarque { break-inside: avoid; }
+    h2, h3 { break-after: avoid; }
+  }
+</style></head><body><div class="page">
+<header><img src="data:image/jpeg;base64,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" alt="Arms of the de Saint Léger family: azure fretty argent, a chief or">
+<div><h1>St Leger Research Journal</h1>
+<p class="sous-titre">Grove / Tullaghanbrogue · 24 entries · last updated 6 October 2026</p></div></header>
+<ul class="sommaire"><li><a href="#j-2026-09-28">28 September 2026</a><span>6 entries</span></li><li><a href="#j-2026-09-29">29 September 2026</a><span>4 entries</span></li><li><a href="#j-2026-09-30">30 September 2026</a><span>1 entry</span></li><li><a href="#j-2026-10-01">1 October 2026</a><span>4 entries</span></li><li><a href="#j-2026-10-02">2 October 2026</a><span>1 entry</span></li><li><a href="#j-2026-10-04">4 October 2026</a><span>4 entries</span></li><li><a href="#j-2026-10-05">5 October 2026</a><span>2 entries</span></li><li><a href="#j-2026-10-06">6 October 2026</a><span>2 entries</span></li></ul>
+<div class="intro"><!--
+Template for an entry (most recent at the bottom, under the heading of its day):
+
+## YYYY-MM-DD
+
+### Short title of the discovery or change
+
+Discovery · Files: HISTOIRE.md §x.y
+
+- <span class="statut fait">FACT</span> What was seen, with the source as a link.
+- <span class="statut verifier">TO BE VERIFIED</span> / <span class="statut hypothese">HYPOTHESIS</span> as appropriate.
+
+> [!NOTE]
+> The remark: a limit, a point of caution or the next lead.
+
+Possible types, separated by a comma: Discovery, Correction, Update, New document, Map, Folder, Lead.
+After any change: ./journal.sh (web page + PDF + copy to the Desktop).
+-->
+
+<p>Research on Grove / Tullaghanbrogue (Co. Kilkenny, Ireland) and the St Leger family. Each discovery, correction or new document is recorded under its date, from oldest to most recent.</p>
+<p>Statuses: <span class="statut fait">FACT</span> seen in the source · <span class="statut verifier">TO BE VERIFIED</span> plausible, not confirmed · <span class="statut hypothese">HYPOTHESIS</span> deduction without a source. The gold frame under each entry is the remark: a limit, a point of caution or the next lead.</p>
+</div><section class="jour" id="j-2026-09-28"><h2>Monday 28 September 2026</h2>
+<article class="entree"><h3>The point sent is a protected monument</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="fichiers">CADRE_LEGAL.md</span></p>
+<ul>
+<li><span class="statut fait">FACT</span> The point sent by Engue&#39;s father (52.600940, -7.328378) falls on the moated site SMR KK023-031004, townland of Grove, parish of Tullaghanbrogue, barony of Shillelogher.</li>
+<li><span class="statut fait">FACT</span> It is the deserted medieval village of Tullaghanbrogue, entered in the Record of Monuments and Places (RMP) of County Kilkenny in 1996 (KK023-030, -031, -032).</li>
+<li><span class="statut fait">FACT</span> Acts of 1987 and 1994 read on <a href="https://www.irishstatutebook.ie/eli/1987/act/17/enacted/en/html">irishstatutebook.ie</a>: on a registered monument, possessing a detector is an offence; elsewhere, searching for archaeological objects requires ministerial consent.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>Consequence for the whole folder: historical and genealogical research only, with no targets and no prospecting advice.</p>
+</aside>
+</article><article class="entree"><h3>The history of the manor and the place names</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="fichiers">HISTOIRE.md, TOPONYMIE.md, data/toponymes.geojson</span></p>
+<ul>
+<li><span class="statut fait">FACT</span> Anglo-Norman manor founded by William de St Leger: charters of St Thomas&#39;s Abbey, 1202-1230.</li>
+<li><span class="statut fait">FACT</span> The St Leger family hold it until the confiscation of 1653. Inquisitions of 1607 and 1626-7 read in the Latin text.</li>
+<li><span class="statut fait">FACT</span> In 1666, the lands are granted to Joseph Cuffe: this is the origin of the Desart estate.</li>
+<li>50 place names recorded (logainm.ie, Carrigan).</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>Main source: Carrigan, <em>History and Antiquities of the Diocese of Ossory</em> (1905), vol. 3, re-read in the <a href="https://archive.org/download/historyantiquiti0003revw/historyantiquiti0003revw_djvu.txt">full text</a>. One date corrected along the way: the charter of the Cistercian grange is of 1221-1229 (confirmed in 1252).</p>
+</aside>
+</article><article class="entree"><h3>43 sources catalogued</h3>
+<p class="meta"><span class="type t-document">New document</span><span class="fichiers">SOURCES.md</span></p>
+<ul>
+<li>43 sources in 9 categories (archaeology, old maps, archives, folklore, etc.), with the address, the access tested and the licence.</li>
+<li><span class="statut fait">FACT</span> The 1996 Kilkenny RMP proves the registration of the Grove complex.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>No open LiDAR survey covers the point (9 Geological Survey indexes checked). Several sites block automated requests: they must be opened in an ordinary browser.</p>
+</aside>
+</article><article class="entree"><h3>The monuments around Grove</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="fichiers">SITES.md, data/monuments.geojson</span></p>
+<ul>
+<li><span class="statut fait">FACT</span> The Grove complex has 10 entries in the archaeological register (SMR): motte, moated site, enclosure, deserted village, church, and the tomb of a St Leger, lord of Tullaghanbrogue (Oliver, in Carrigan&#39;s reading), who died on 5 September 1597, and of Ellen Comerford, his wife.</li>
+<li>134 monuments within a 5 km radius and 5 buildings in the National Inventory of Architectural Heritage (NIAH).</li>
+<li>Folklore collected in 1937-1938 in 3 schools (dúchas.ie).</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>The treasure tales in the folklore are kept as folk-tale motifs, with no location at all.</p>
+</aside>
+</article><article class="entree"><h3>The two St Leger castles and the dispossession</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="type t-correction">Correction</span><span class="fichiers">HISTOIRE.md §4.6</span></p>
+<p>Re-read in Carrigan 1905, vol. 3, pp. 386-389:</p>
+<ul>
+<li><span class="statut fait">FACT</span> In 1607, Edmund St Leger holds two castles: Tullaghanbroge and Lyslonyn, the present Desart.</li>
+<li><span class="statut fait">FACT</span> 1653: confiscation from George and Patrick St Leger, &quot;Irish Papists&quot;. 1654: they are sentenced to transplantation to Connaught.</li>
+<li><span class="statut fait">FACT</span> 20 April 1691: Geoffry St Leger &quot;of Dizart&quot; and Patrick St Leger &quot;of Tullaghene&quot; are outlawed as Jacobites.</li>
+<li><span class="statut fait">FACT</span> Carrigan notes that in Irish the name is pronounced &quot;Sallinger&quot;.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>Section written after the exchange with the family. It does not prove a link between Engue&#39;s family and these St Leger. Correction: Desart Court burned in February 1923 (IRA), not in 1928.</p>
+</aside>
+</article><article class="entree"><h3>A summary to share and an interactive map</h3>
+<p class="meta"><span class="type t-document">New document</span><span class="type t-carte">Map</span><span class="fichiers">SYNTHESE.md, Grove-Tullaghanbrogue-St-Leger.pdf, plan-grove.svg, carte.html, README.md</span></p>
+<ul>
+<li>Summary of 6 A4 pages, with a scale plan of the site.</li>
+<li>Satellite map: 134 monuments in 6 categories, 75 protection zones, 50 place names, 20 NIAH buildings, one sheet per point with a link to the official record.</li>
+<li>An index of the folder (README).</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>The map does not allow adding points or exporting a GPS track, by design.</p>
+</aside>
+</article></section><section class="jour" id="j-2026-09-29"><h2>Tuesday 29 September 2026</h2>
+<article class="entree"><h3>The folder becomes a separate project, the map goes online</h3>
+<p class="meta"><span class="type t-dossier">Folder</span><span class="type t-carte">Map</span><span class="fichiers">deploy.sh, CLAUDE.md, llms.txt</span></p>
+<ul>
+<li>The folder leaves the detection app project for its own private repository.</li>
+<li>The map is published: <a href="https://carte-grove-production.up.railway.app">https://carte-grove-production.up.railway.app</a></li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>Nothing is shared any more with the detection app: no code, no data, no hosting.</p>
+</aside>
+</article><article class="entree"><h3>Down Survey: the St Leger lands in 1641 and their new master</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="type t-correction">Correction</span><span class="fichiers">HISTOIRE.md §5.1, SOURCES.md, TOPONYMIE.md, SYNTHESE.md</span></p>
+<p>Read on <a href="https://www.downsurvey.ie/">downsurvey.ie</a> (map of the barony of Shillelogher, <a href="https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page407.jpg">register of lands, page 407</a>) and in the 1659 census (Pender, Irish Manuscripts Commission):</p>
+<ul>
+<li><span class="statut fait">FACT</span> George St Leger, &quot;Irish papist&quot;: Tullaghane, 876 acres, and Lislonen, 520 acres, given to Joseph Cuffe. Carrigan&#39;s figures are found again to the acre.</li>
+<li><span class="statut fait">FACT</span> Patrick St Leger: Petennytewke (Derrin), same fate.</li>
+<li><span class="statut fait">FACT</span> The map of the barony is dated 1657 by its cartouche (&quot;By Lt Draper Admeasured 1657&quot;), and not 1655-6.</li>
+<li><span class="statut fait">FACT</span> In 1659, Tulleghane has 86 inhabitants and no named notable. A &quot;George St Leger gent&quot; lives at Killfane, in the barony of Gowran.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p><span class="statut verifier">TO BE VERIFIED</span> Is the George of Killfane the same as the one of Tullaghanbrogue? Trap spotted: the &quot;1670&quot; field in the site&#39;s database is wrong for Grove (it repeats the St Leger). Always open the register image.</p>
+</aside>
+</article><article class="entree"><h3>Old maps: links rather than an overlay</h3>
+<p class="meta"><span class="type t-carte">Map</span><span class="fichiers">carte.html</span></p>
+<ul>
+<li>Links to the 1839 Ordnance Survey map, the 1657 Down Survey map and the official monuments map, centred on Grove.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>The National Library of Scotland requires written agreement before its 1839 map is overlaid on a public site; the official Irish version is paid for. If we want the overlay, we must first write to the NLS.</p>
+</aside>
+</article><article class="entree"><h3>The name after 1691: nobody left at Grove, bearers around Inistioge</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="type t-correction">Correction</span><span class="fichiers">HISTOIRE.md §4.6, §6.2 bis, §6.3, §6.3 ter, SOURCES.md, SYNTHESE.md, pdf.sh</span></p>
+<ul>
+<li><span class="statut fait">FACT</span> No St Leger, St Ledger or Sallinger at Grove or in the parish: tithe registers (1820s-1830s), <a href="https://www.failteromhat.com/griffiths/kilkenny/tullaghanbrogue.php">Griffith&#39;s</a> (about 1850), <a href="https://nationalarchives.ie/collections/search-the-census/">1901 and 1911 censuses</a>.</li>
+<li><span class="statut fait">FACT</span> The name lives on in the south-east of the county, around Inistioge, about twenty kilometres away: &quot;Salinger&quot; in 1829, &quot;St. Ledger&quot; about 1850, then 8 &quot;St Leger&quot; and 31 &quot;St Ledger&quot; in 1901-1911.</li>
+<li><span class="statut fait">FACT</span> Grove: 21 lines in Griffith&#39;s (not 18 as written the day before), 6 inhabitants in 1901, 11 in 1911.</li>
+<li>The summary and its PDF are updated.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p><span class="statut hypothese">HYPOTHESIS</span> &quot;Salinger&quot; in 1829, where &quot;St. Ledger&quot; is read twenty years later, illustrates the pronunciation noted by Carrigan. <span class="statut verifier">TO BE VERIFIED</span> No link established between these Inistioge families and the St Leger of Tullaghanbrogue. Archive.org blocked our requests that day: the Inistioge tithe registers remain to be finished.</p>
+</aside>
+</article></section><section class="jour" id="j-2026-09-30"><h2>Wednesday 30 September 2026</h2>
+<article class="entree"><h3>The report &quot;From Cromwell to France (1597-1746)&quot;</h3>
+<p class="meta"><span class="type t-document">New document</span><span class="fichiers">outside the repository, on the Desktop: RECHERCHE ST LEGER / 1 - Les St Leger de Tullaghanbrogue (rapport).pdf</span></p>
+<p>Report of 22 pages in answer to the message from Jean-Christophe de Saint Leger, completed the same evening with his corrections. What it puts forward:</p>
+<ul>
+<li>The family does not leave the region after Cromwell: in 1665, Patrick and George St Leger live in the town of Kilkenny.</li>
+<li>1689: the Cuffes are ousted; three St Leger serve in the army of James II. In 1691, they are outlawed.</li>
+<li>The report classes as fact that a captain St Leger of Rothe&#39;s regiment was killed at Fontenoy on 11 May 1745 (O&#39;Callaghan, 1870, p. 365). According to the family, this is Richard, John&#39;s nephew.</li>
+<li>According to the family: about 1695, Antoine (aged 11) and Mathieu, sons of John, arrive in France and serve in the Irish Brigades; Mathieu dies at Culloden in 1746. The line continues through Jean-Bertin, born at Lille in 1724, then in Paris.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>This report is not in the repository. The France part (Antoine, Mathieu, Fontenoy) is taken up and sourced on 4 October in the exile folder; the rest (1665 at Kilkenny, the ousting of the Cuffes in 1689, the three St Leger of the army of James II) has not yet been cross-checked here. Two discrepancies with the folder: it dates the Down Survey map to 1655 (the cartouche says 1657) and cites a 1 m LiDAR from the Geological Survey, whereas no open LiDAR had been found on the point on 28 September. To be redone source by source.</p>
+</aside>
+</article></section><section class="jour" id="j-2026-10-01"><h2>Thursday 1 October 2026</h2>
+<article class="entree"><h3>The St Leger estate of 1607 drawn on the map</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="type t-carte">Map</span><span class="fichiers">HISTOIRE.md §4.7, data/domaine-1607.geojson, sources/bornage-1607-traduction.md, carte.html</span></p>
+<p>Starting point: the French translation of the boundary description of the Thomastown inquisition (1607), a family typescript sent by Engue&#39;s father. Method: find the set of present-day townlands whose neighbours and junction points are those of the text. Three passes during the day:</p>
+<ol>
+<li>First outline: 17 townlands.</li>
+<li>The south-west fixed on Carrigan&#39;s English text: Foxcover and Greatoak come in; three junction points of the text (Kilbehe, Cowlishill, the Pallagh) are found again on the present boundaries.</li>
+<li>Cross-check with the 1839 map and the civil parishes: Muck, in another barony, leaves the estate.</li>
+</ol>
+<ul>
+<li>Result: 19 townlands, 1,375 ha.</li>
+<li><span class="statut fait">FACT</span> All are in the barony of Shillelogher: parish of Tullaghanbrogue (947 ha, that is Tullaghane and Lislonen) and parish of Killaloe (429 ha, that is Derrin), exactly as in the Down Survey.</li>
+<li><span class="statut fait">FACT</span> The ford where the boundary description begins, &quot;le Maddeduffe&quot;, is the present Black Stick Bridge, 8 m from the eastern boundary.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p><span class="statut hypothese">HYPOTHESIS</span> The outline remains a reconstruction. It exceeds the Down Survey (1,375 ha against 1,206), mainly on the Killaloe side (429 ha against 291): were Greatwood and Deerpark (129 ha, Desart&#39;s wood and park) part of it? No place name from the boundary description (Tobernedoihy, Pallagh, etc.) is written on the 1839 map.</p>
+</aside>
+</article><article class="entree"><h3>The summary is enriched with the 1607 estate</h3>
+<p class="meta"><span class="type t-maj">Update</span><span class="fichiers">SYNTHESE.md, domaine-1607.jpg, Grove-Tullaghanbrogue-St-Leger.pdf</span></p>
+<ul>
+<li>New section on the 1607 estate, with the map of the outline.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>This is the PDF filed as no. 2 in the Desktop folder.</p>
+</aside>
+</article><article class="entree"><h3>The family coat of arms on the cover</h3>
+<p class="meta"><span class="type t-document">New document</span><span class="fichiers">blason.jpg, blason.svg, pdf.sh, README.md, carte.html; on the Desktop: Blason - propositions</span></p>
+<ul>
+<li>Arms &quot;azure fretty argent, a chief or&quot;, drawn in several versions; the one retained is the engraving heightened in period colours.</li>
+<li>Placed on the cover of the PDF, at the head of the folder index and in the header of the map.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>The link between Engue&#39;s family and the St Leger of Tullaghanbrogue rests on the family tradition and papers (the uncles&#39; book: branch of John, sons Antoine and Mathieu in France about 1695). No public archive consulted proves it yet. Lead: the Service historique de la Défense, at Vincennes.</p>
+</aside>
+</article><article class="entree"><h3>The map without internet, and the Desktop folder</h3>
+<p class="meta"><span class="type t-carte">Map</span><span class="type t-dossier">Folder</span><span class="fichiers">hors-ligne/, data/osm-fond.json; on the Desktop: RECHERCHE ST LEGER</span></p>
+<ul>
+<li>Offline map in a single file, with a built-in OpenStreetMap background (roads, paths, hedges, buildings, water, woods): it opens without a connection.</li>
+<li>&quot;RECHERCHE ST LEGER&quot; folder on the Desktop: 1, the report; 2, the summary; 3, the interactive map; 4, the offline map; the shortcut to the online map; the coat of arms proposals.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>No offline satellite view: Esri&#39;s terms forbid it.</p>
+</aside>
+</article></section><section class="jour" id="j-2026-10-02"><h2>Friday 2 October 2026</h2>
+<article class="entree"><h3>A note from the family &quot;Bible&quot;: the 1713 mission</h3>
+<p class="meta"><span class="type t-piste">Lead</span><span class="fichiers">EXIL.md</span></p>
+<ul>
+<li>Note from Engue&#39;s father citing page 340 of the family &quot;Bible&quot;: in 1713, Torcy, minister of Louis XIV, entrusts a mission to &quot;Laurent (Lawrence)&quot;, captain in Sheldon&#39;s regiment.</li>
+<li>Two searches launched in parallel: French sources, then Irish and Jacobite sources.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>The note dated the letter to June and sent the agent to England: both points are corrected on 4 October, on reading the letters themselves.</p>
+</aside>
+</article></section><section class="jour" id="j-2026-10-04"><h2>Sunday 4 October 2026</h2>
+<article class="entree"><h3>The &quot;Sellinger&quot; mission to Hanover (1713) and the French branch</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="type t-correction">Correction</span><span class="type t-document">New document</span><span class="fichiers">EXIL.md, mission-sellinger/, HISTOIRE.md §4.6, SOURCES.md §6.7, README.md</span></p>
+<p>Read in the <em>Calendar of the Stuart Papers</em> (vols. I and VI), each quotation re-read on the page image:</p>
+<ul>
+<li><span class="statut fait">FACT</span> 24 July 1713, Berwick to James III: &quot;I believe M. Tallon will employ M. Sellinger (St. Leger) in Mr. Horne&#39;s (Elector of Hanover&#39;s) country&quot;. Torcy sends a St Leger to the Elector of Hanover (<a href="https://archive.org/details/calendarofstuart01grea/page/n379/mode/2up">pages 270-271</a>).</li>
+<li><span class="statut fait">FACT</span> 31 August 1713: departure planned in four or five days, equipped by Torcy. After September 1713, no letter mentions it any more.</li>
+<li><span class="statut fait">FACT</span> In the key to James III&#39;s cipher, &quot;Selinger&quot; has his own number: S 1.</li>
+<li><span class="statut fait">FACT</span> 28 March 1714: the conversion demanded of James III blocks his restoration. Queen Anne dies on 1 August 1714 and the Elector of Hanover becomes King George I.</li>
+<li><span class="statut verifier">TO BE VERIFIED</span> Laurent de Saint-Léger (1659-1737), according to the family papers and the Pattou genealogy: Tyrconnell&#39;s cavalry, Irish Brigade, wounded at Ramillies in 1706, knight of Saint-Louis in 1729.</li>
+<li><span class="statut fait">FACT</span> In 1905, Carrigan (p. 203) publishes the pedigree handed over by a Jean Maurice de St Leger, of Paris: it has Mathieu born at Kilkenny in 1695 and his son at Lille in 1724, and links itself to the St Leger of Ballyfinnan. Carrigan doubts it and leans towards the branch of Kilkenny town.</li>
+<li>An illustrated page on the mission (letters, portraits, cipher, map): in the folder and on <a href="https://claude.ai/artifact/LU1gnDg8MtCvECm5n5q6h1">claude.ai</a>.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p><span class="statut hypothese">HYPOTHESIS</span> Is Laurent &quot;M. Sellinger&quot;? Very consistent, not proved: no letter gives his first name, rank or regiment. Trap: in these letters, &quot;Laurence&quot; is a code name for the Elector, not Laurent&#39;s first name. <span class="statut verifier">TO BE VERIFIED</span> The link to Tullaghanbrogue carried by tradition remains to be reconciled with Ballyfinnan (1905) and the Kilkenny branch (Carrigan). Next step: Laurent&#39;s papers for 1712-1715, then his burial record at Mézières (1737) and the SHD.</p>
+</aside>
+</article><article class="entree"><h3>Opening of the chronological journal</h3>
+<p class="meta"><span class="type t-dossier">Folder</span><span class="fichiers">Journal Chronologique St Leger/, journal.sh, .githooks/pre-commit</span></p>
+<ul>
+<li>Each discovery, correction, new document or change to the map is now recorded here, dated, with its remark.</li>
+<li>The journal exists as a web page and as a PDF; a copy goes to the Desktop folder at each update.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>The earlier entries were reconstructed on 4 October, from the folder&#39;s change history, the report of 30 September and the exile folder. From here on, each entry is written on the day itself.</p>
+</aside>
+</article><article class="entree"><h3>The family&#39;s service records, and two 1689 rolls that match them</h3>
+<p class="meta"><span class="type t-document">New document</span><span class="type t-decouverte">Discovery</span><span class="type t-correction">Correction</span><span class="fichiers">EXIL.md §2.1, §2.3, §3.0, §3.2-3.4, §5; sources/etats-de-service-famille.md</span></p>
+<ul>
+<li><span class="statut verifier">TO BE VERIFIED</span> Family document &quot;St Leger : Brigades Irlandaises et Legion Irlandaise&quot;, sent by Engue&#39;s father: service records of Laurent, the two Johns, Richard, Antoine, Mathieu, Jean-Bertin, his brothers and his son Louis-Justin, and of the Mayo branch in the Irish Legion.</li>
+<li><span class="statut fait">FACT</span> 1689 roll of Tyrconnell&#39;s cavalry: a &quot;St. Leger&quot; quartermaster, under Lieutenant-Colonel Sheldon. Roll of Richard Butler&#39;s regiment: a lieutenant &quot;St. Leger&quot; in Captain Archer&#39;s company (<em>Jacobite army in Ireland, 1689</em>, pp. 241 and 204; D&#39;Alton, vol. II). The family places Laurent and John there.</li>
+<li><span class="statut fait">FACT</span> Carrigan (vol. 3, p. 46) cites two Anthony St. Leger outlawed at Kilkenny in 1690-96, one of them an &quot;Anthony St. Leger fitz George&quot;, on the same list as some Archers.</li>
+<li><span class="statut hypothese">HYPOTHESIS</span> If John&#39;s father is this Anthony son of George, the chain George of Tullaghanbrogue → Anthony → John → Mathieu (born in 1695) has normal generation gaps, and Carrigan&#39;s objection to the 1905 pedigree falls.</li>
+<li>Settled: the captain killed at Fontenoy is Richard; Mathieu dies at Culloden; Jean-Bertin is a lieutenant on the French list and a captain on the English list.</li>
+<li>Correction: the result &quot;no St Leger in D&#39;Alton&quot; came from an OCR error.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>Two inconsistencies to put to the family: Antoine&#39;s date of birth (1683 according to the document, 1673 according to Pattou, whereas a younger son aged 11 in 1696 was born about 1685), and the order of Mathieu&#39;s sons (Richard, born in 1733, is said to be third; Guillaume, born in 1737, second). Best lead for archive proof: the proofs of nobility of Jean-Bertin and Louis-Justin, made on documents that came from Kilkenny.</p>
+</aside>
+</article><article class="entree"><h3>The 1607 estate: Cowlishill found, Ballykeefe ruled out, and a separate document</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="type t-carte">Map</span><span class="type t-document">New document</span><span class="fichiers">HISTOIRE.md §4.7, SYNTHESE.md, data/domaine-1607.geojson, domaine-1607/</span></p>
+<ul>
+<li><span class="statut fait">FACT</span> Register of confiscations of the barony of Crannagh (BSD, folio 202, <a href="https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/bsd/images/full/QRO_1_1_3_12_Page493.jpg">image 493</a>): the Countess of Ormond holds in 1641 &quot;Ballykeife &amp; Killballykeife, part of Tulloghan parish&quot; (831 acres) and &quot;Cooleshillmore in Killalooe parish&quot; (234 acres). The map of Crannagh sent by Engue&#39;s father writes &quot;Coolechill more&quot;.</li>
+<li><span class="statut hypothese">HYPOTHESIS</span> &quot;Cowlishill&quot; in the boundary description = Cooleshillmore = the present townlands of Cooleeshal and Ballykeefe Bog. Two western boundary points then fall into place on the map, and the &quot;Aghsowllyn&quot; anomaly noted on 1 October disappears.</li>
+<li>[HYPOTHESIS NOT RETAINED] An encroachment of the estate onto Ballykeefe: the present townlands of the Ballykeefe group measure 528 ha, as much as Ormond&#39;s land of 1641 (545 ha), and the 1607 text names Ballikife as a neighbour.</li>
+<li><span class="statut fait">FACT</span> The area gap with the Down Survey (about 258 acres too many on the map) lies almost entirely in Greatwood and Deerpark; the other parts come within 4% or less.</li>
+<li>New document &quot;Domaine St Leger de 1607, carte et méthode&quot; (3 pages), copied into the Desktop folder; online map and offline map updated.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>It remains to be known whether Greatwood and Deerpark, Desart&#39;s wood and park, belonged to the St Leger in 1641. The exact line of the north-west (the Dromyne, the wood of Muck) remains unknown to within a few hundred metres.</p>
+</aside>
+</article></section><section class="jour" id="j-2026-10-05"><h2>Monday 5 October 2026</h2>
+<article class="entree"><h3>The family&#39;s answers, the 1783 confirmation and a pension for the widow of a Culloden officer</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="type t-maj">Update</span><span class="type t-document">New document</span><span class="type t-dossier">Folder</span><span class="fichiers">EXIL.md §3.0, §3.5, §5</span></p>
+<ul>
+<li><span class="statut verifier">TO BE VERIFIED</span> According to the family, George has two sons, Patrick and Anthony, both married to Archers. Anthony is John&#39;s father, John is the father of Antoine and Mathieu: Carrigan&#39;s &quot;Anthony fitz George&quot; is indeed this link. Laurent is a son of Patrick, first cousin of John.</li>
+<li><span class="statut verifier">TO BE VERIFIED</span> &quot;Bible&quot;, pp. 384-387, transcription of the Council&#39;s decree of 21 June 1783 which maintains Jean-Bertin in his nobility: &quot;five degrees of continuous descent&quot; back to &quot;Geoffroi (read George)&quot;, an ancestor who was living in 1641. That makes exactly Jean-Bertin, Mathieu, John, Anthony, George.</li>
+<li><span class="statut fait">FACT</span> SHD document (photo by Philippe Florentin): in 1748, Prince Charles Edward asks for &quot;150 à la veuve du S<sup>r</sup> de S<sup>t</sup> Leger ci-devant lieutenant dans la Brigade de Bulkeley qui a servi 30 ans et est mort des blessures qu&#39;il a reçues à la bataille de Culloden&quot; (150 for the widow of Sieur de St Leger, formerly lieutenant in Bulkeley&#39;s Brigade, who served 30 years and died of the wounds he received at the battle of Culloden). <span class="statut hypothese">STRONG HYPOTHESIS</span> This is Mathieu.</li>
+<li>Settled: Antoine was born in 1683 (his will); Richard (1733) is Mathieu&#39;s second son, Guillaume (1737) the third.</li>
+<li>Shelfmarks to check at the BnF: Chérin 183, file 3664, and Nouveau d&#39;Hozier 206.</li>
+<li>New folder &quot;Pièces jointes&quot; on the Desktop: the attachments of the emails exchanged since September, and the registers and scans consulted during the research.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>The rank does not match: &quot;lieutenant&quot; in the SHD document, &quot;captain of artillery&quot; in the Melfort certificate. The &quot;Bible&quot; transcribes the 1783 decree without reproducing it: the original is to be sought at the Archives nationales. The SHD photo is low resolution, and a better shot would give the date and the shelfmark.</p>
+</aside>
+</article><article class="entree"><h3>The BnF Saint-Léger file: the 1777 documents, read online</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="type t-document">New document</span><span class="fichiers">EXIL.md §3.5, §3.6</span></p>
+<ul>
+<li><span class="statut fait">FACT</span> The shelfmark given by the family is right: BnF, Chérin 183, file 3664, digitised on <a href="https://gallica.bnf.fr/ark:/12148/btv1b10081108f/f183.item">Gallica</a>. Chérin summarises there the six documents of Jean-Bertin: the attestation of the mayor of Kilkenny (24 January 1777), Molloy&#39;s genealogy (27 January 1777), the Melfort certificate (1781), the certificate of the Irish College on Mathieu&#39;s birth (22 May 1695) and two baptism extracts at Saint-Omer.</li>
+<li><span class="statut fait">FACT</span> The 1777 documents make Mathieu descend from Geoffroy St Leger &quot;of Newtown&quot; and Hélène Knaresborough, through Antoine (and Cécile Archer) then Jean (and Honora Leigh). Molloy adds that this Geoffroy lost his property after 1641, given to a Cuffe whose great-grandson was made Baron Desart in 1733.</li>
+<li><span class="statut hypothese">HYPOTHESIS</span> This fate is that of George of Tullaghanbrogue (register of 1653): Molloy would have merged two men under one name. The generations also lean towards George.</li>
+<li><span class="statut fait">FACT</span> Louis-Justin in the Léonore database (LH/2437/64): born on 6 August 1772 at Saint-Omer, godfather his uncle Guillaume-Joseph; member of the Legion of Honour in 1804 as a captain of engineers.</li>
+<li>The second shelfmark (Nouveau d&#39;Hozier 206) contains no Saint-Léger file.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>Neither the 1777 attestation nor the genealogy names George or Tullaghanbrogue: the correction &quot;read George&quot; comes from the &quot;Bible&quot;. Next leads: the decree of 21 June 1783 at the Archives nationales (series E), and Louis-Justin&#39;s pupil file (Archives nationales, fonds of the École royale militaire).</p>
+</aside>
+</article></section><section class="jour" id="j-2026-10-06"><h2>Tuesday 6 October 2026</h2>
+<article class="entree"><h3>St Leger and Sallinger gravestones at Burnchurch (18th century)</h3>
+<p class="meta"><span class="type t-decouverte">Discovery</span><span class="type t-document">New document</span><span class="fichiers">HISTOIRE.md §4.6, EXIL.md §3.6</span></p>
+<ul>
+<li><span class="statut fait">FACT</span> Photos by Bernie Kirwan, Burnchurch graveyard: &quot;Patrick St Leger&quot;, who died on 27 February 17[70] aged 65, and his wife &quot;Mary St Leger alias Nowlan&quot;, who died on 3 June 1826 aged 99, stone erected by their son John; beside it, &quot;Edm[un]d Sallinger&quot;, who died on 2 February 1771 aged 70, stone erected by his nephew Timothy Martin.</li>
+<li><span class="statut fait">NEGATIVE FACT</span> Carrigan (1905) does not record these stones; at Burnchurch, he gives only the tombs of the Fitzgeralds, including that of Anastatia St. Leger, wife of Roland Fitzgerald (16th century).</li>
+<li><span class="statut fait">FACT</span> Carrigan p. 202: a Geoffrey of Newtown is outlawed on 21 April 1691 with his son James, the same day as Geoffrey &quot;of Desart&quot; and Patrick &quot;of Tullaghene&quot; (p. 388). So there are indeed two Geoffreys.</li>
+<li><span class="statut hypothese">HYPOTHESIS</span> Patrick and Edmund, born about 1701-1705, may be brothers. They are St Leger who stayed Catholic and modest beside their former lands; their branch is not established.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>The &quot;Patrick Sallinger&quot; cited by Carrigan about 1908-1911 cannot be the one of 1770. Leads: Catholic registers of Danesfort, Tithe Applotment Books and Griffith&#39;s Valuation for Burnchurch.</p>
+</aside>
+</article><article class="entree"><h3>The research is now also available in English</h3>
+<p class="meta"><span class="type t-document">New document</span><span class="type t-carte">Map</span><span class="type t-dossier">Folder</span><span class="fichiers">en/, journal.sh, pdf.sh, deploy.sh</span></p>
+<ul>
+<li>Translated into English: the report &quot;From Cromwell to France (1597-1746)&quot;, the summary, the document on the 1607 estate (with its map) and this journal. The two diagrams of the report (timeline and tree of the two branches) have been redrawn in English.</li>
+<li>The map exists in English, online (<a href="https://carte-grove-production.up.railway.app/en/">English version</a>) and offline; a button switches between the two languages.</li>
+<li>Everything is on the Desktop, in &quot;English version&quot;.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Note</div><p>Every new finding will need to be recorded in both languages. Quotations from English sources (Carrigan, registers) are given in their original English, not translated back.</p>
+</aside>
+</article></section>
+<p class="pied">St Leger research · Grove / Tullaghanbrogue, Co. Kilkenny</p>
+</div></body></html>
