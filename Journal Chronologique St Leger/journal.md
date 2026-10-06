@@ -301,3 +301,17 @@ Découverte, Nouveau document · Fichiers : EXIL.md §3.5, §3.6
 
 > [!NOTE]
 > Ni l'attestation ni la généalogie de 1777 ne nomment George ou Tullaghanbrogue : la correction « lire George » vient de la « Bible ». Pistes suivantes : l'arrêt du 21 juin 1783 aux Archives nationales (série E), et le dossier d'élève de Louis-Justin (Archives nationales, fonds de l'École royale militaire).
+
+## 2026-10-06
+
+### Des tombes St Leger et Sallinger à Burnchurch (XVIIIe siècle)
+
+Découverte, Nouveau document · Fichiers : HISTOIRE.md §4.6, EXIL.md §3.6
+
+- [FAIT] Photos de Bernie Kirwan, cimetière de Burnchurch : « Patrick St Leger », mort le 27 février 17[70] à 65 ans, et sa femme « Mary St Leger alias Nowlan », morte le 3 juin 1826 à 99 ans, stèle élevée par leur fils John ; à côté, « Edm[un]d Sallinger », mort le 2 février 1771 à 70 ans, stèle élevée par son neveu Timothy Martin.
+- [FAIT négatif] Carrigan (1905) ne relève pas ces stèles ; à Burnchurch, il ne donne que les tombes des Fitzgerald, dont celle d'Anastatia St. Leger, femme de Roland Fitzgerald (XVIe siècle).
+- [FAIT] Carrigan p. 202 : un Geoffrey de Newtown est proscrit le 21 avril 1691 avec son fils James, le même jour que Geoffrey « of Desart » et Patrick « of Tullaghene » (p. 388). Il y a donc bien deux Geoffrey.
+- [HYPOTHÈSE] Patrick et Edmund, nés vers 1701-1705, sont peut-être frères. Ce sont des St Leger restés catholiques et modestes à côté de leurs anciennes terres ; leur branche n'est pas établie.
+
+> [!NOTE]
+> Le « Patrick Sallinger » cité par Carrigan vers 1908-1911 ne peut pas être celui de 1770. Pistes : registres catholiques de Danesfort, Tithe Applotment Books et Griffith's Valuation pour Burnchurch.
