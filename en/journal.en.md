@@ -229,7 +229,7 @@ Read in the *Calendar of the Stuart Papers* (vols. I and VI), each quotation re-
 - [FACT] 31 August 1713: departure planned in four or five days, equipped by Torcy. After September 1713, no letter mentions it any more.
 - [FACT] In the key to James III's cipher, "Selinger" has his own number: S 1.
 - [FACT] 28 March 1714: the conversion demanded of James III blocks his restoration. Queen Anne dies on 1 August 1714 and the Elector of Hanover becomes King George I.
-- [TO BE VERIFIED] Laurent de Saint-Léger (1659-1737), according to the family papers and the Pattou genealogy: Tyrconnell's cavalry, Irish Brigade, wounded at Ramillies in 1706, knight of Saint-Louis in 1729.
+- [TO BE VERIFIED] Laurent de Saint-Leger (1659-1737), according to the family papers and the Pattou genealogy: Tyrconnell's cavalry, Irish Brigade, wounded at Ramillies in 1706, knight of Saint-Louis in 1729.
 - [FACT] In 1905, Carrigan (p. 203) publishes the pedigree handed over by a Jean Maurice de St Leger, of Paris: it has Mathieu born at Kilkenny in 1695 and his son at Lille in 1724, and links itself to the St Leger of Ballyfinnan. Carrigan doubts it and leans towards the branch of Kilkenny town.
 - An illustrated page on the mission (letters, portraits, cipher, map): in the folder and on [claude.ai](https://claude.ai/artifact/LU1gnDg8MtCvECm5n5q6h1).
 
@@ -289,7 +289,7 @@ Discovery, Update, New document, Folder · Files: EXIL.md §3.0, §3.5, §5
 > [!NOTE]
 > The rank does not match: "lieutenant" in the SHD document, "captain of artillery" in the Melfort certificate. The "Bible" transcribes the 1783 decree without reproducing it: the original is to be sought at the Archives nationales. The SHD photo is low resolution, and a better shot would give the date and the shelfmark.
 
-### The BnF Saint-Léger file: the 1777 documents, read online
+### The BnF Saint-Leger file: the 1777 documents, read online
 
 Discovery, New document · Files: EXIL.md §3.5, §3.6
 
@@ -297,7 +297,7 @@ Discovery, New document · Files: EXIL.md §3.5, §3.6
 - [FACT] The 1777 documents make Mathieu descend from Geoffroy St Leger "of Newtown" and Hélène Knaresborough, through Antoine (and Cécile Archer) then Jean (and Honora Leigh). Molloy adds that this Geoffroy lost his property after 1641, given to a Cuffe whose great-grandson was made Baron Desart in 1733.
 - [HYPOTHESIS] This fate is that of George of Tullaghanbrogue (register of 1653): Molloy would have merged two men under one name. The generations also lean towards George.
 - [FACT] Louis-Justin in the Léonore database (LH/2437/64): born on 6 August 1772 at Saint-Omer, godfather his uncle Guillaume-Joseph; member of the Legion of Honour in 1804 as a captain of engineers.
-- The second shelfmark (Nouveau d'Hozier 206) contains no Saint-Léger file.
+- The second shelfmark (Nouveau d'Hozier 206) contains no Saint-Leger file.
 
 > [!NOTE]
 > Neither the 1777 attestation nor the genealogy names George or Tullaghanbrogue: the correction "read George" comes from the "Bible". Next leads: the decree of 21 June 1783 at the Archives nationales (series E), and Louis-Justin's pupil file (Archives nationales, fonds of the École royale militaire).
@@ -363,3 +363,13 @@ Correction, Discovery, Lead · Files: HISTOIRE.md §4.3, §4.6
 
 > [!NOTE]
 > The uncles' description of the castle of Lyslonen ("Bible", p. 304) probably comes from the Down Survey barony map (BnF, "Anglais 1"), the only Petty map known for Shillelogher: a gabled building and a square tower at "Lislonenn". To be compared with the uncles' text.
+
+### Report for Engue's father: "Back to the 1607 inquisition"
+
+New document, Correction · Files: notes/2026-10-07-retour-inquisition-1607.md, notes/Retour-inquisition-1607.pdf, HISTOIRE.md §4.3
+
+- A 5-page report for Engue's father, with extracts from the 1826 page (1607: Edmund, Callan, Patrick; 1626: the trust with William Sweetman), and three questions for him.
+- Correction: in 1626 the manor counts 13½ great-measure acres (the OCR read 131), checked on the image.
+
+> [!NOTE]
+> Desktop copy: "7 - Retour sur l'inquisition de 1607 (7 octobre).pdf" (French only).

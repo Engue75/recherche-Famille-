@@ -229,7 +229,7 @@ Lu dans le *Calendar of the Stuart Papers* (vol. I et VI), chaque citation relue
 - [FAIT] 31 août 1713 : départ prévu sous quatre ou cinq jours, équipé par Torcy. Après septembre 1713, plus aucune lettre n'en parle.
 - [FAIT] Dans la clé du chiffre de Jacques III, « Selinger » a son propre numéro : S 1.
 - [FAIT] 28 mars 1714 : la conversion exigée de Jacques III bloque sa restauration. La reine Anne meurt le 1er août 1714 et l'Électeur de Hanovre devient le roi George Ier.
-- [À VÉRIFIER] Laurent de Saint-Léger (1659-1737), d'après les papiers de famille et la généalogie Pattou : cavalerie de Tyrconnell, Brigade irlandaise, blessé à Ramillies en 1706, chevalier de Saint-Louis en 1729.
+- [À VÉRIFIER] Laurent de Saint-Leger (1659-1737), d'après les papiers de famille et la généalogie Pattou : cavalerie de Tyrconnell, Brigade irlandaise, blessé à Ramillies en 1706, chevalier de Saint-Louis en 1729.
 - [FAIT] En 1905, Carrigan (p. 203) publie le pedigree remis par un Jean Maurice de St Leger, de Paris : il fait naître Mathieu à Kilkenny en 1695 et son fils à Lille en 1724, et se rattache aux St Leger de Ballyfinnan. Carrigan en doute et penche pour la branche de la ville de Kilkenny.
 - Une page illustrée de la mission (lettres, portraits, chiffre, carte) : dans le dossier et sur [claude.ai](https://claude.ai/artifact/LU1gnDg8MtCvECm5n5q6h1).
 
@@ -289,7 +289,7 @@ Découverte, Mise à jour, Nouveau document, Dossier · Fichiers : EXIL.md §3.0
 > [!NOTE]
 > Le grade ne concorde pas : « lieutenant » dans la pièce du SHD, « capitaine d'artillerie » dans le certificat de Melfort. La « Bible » transcrit l'arrêt de 1783 sans le reproduire : l'original est à chercher aux Archives nationales. La photo du SHD est en basse définition, et une meilleure prise de vue préciserait la date et la cote.
 
-### Le dossier Saint-Léger de la BnF : les pièces de 1777, lues en ligne
+### Le dossier Saint-Leger de la BnF : les pièces de 1777, lues en ligne
 
 Découverte, Nouveau document · Fichiers : EXIL.md §3.5, §3.6
 
@@ -297,7 +297,7 @@ Découverte, Nouveau document · Fichiers : EXIL.md §3.5, §3.6
 - [FAIT] Les pièces de 1777 font descendre Mathieu de Geoffroy St Leger « de Newtown » et d'Hélène Knaresborough, par Antoine (et Cécile Archer) puis Jean (et Honora Leigh). Molloy ajoute que ce Geoffroy perdit ses biens après 1641, donnés à un Cuffe dont l'arrière-petit-fils fut fait baron de Desart en 1733.
 - [HYPOTHÈSE] Ce sort est celui de George de Tullaghanbrogue (registre de 1653) : Molloy aurait réuni deux hommes sous un seul nom. Les générations penchent aussi pour George.
 - [FAIT] Louis-Justin dans la base Léonore (LH/2437/64) : né le 6 août 1772 à Saint-Omer, parrain son oncle Guillaume-Joseph ; membre de la Légion d'honneur en 1804 comme capitaine du génie.
-- La seconde cote (Nouveau d'Hozier 206) ne contient pas de dossier Saint-Léger.
+- La seconde cote (Nouveau d'Hozier 206) ne contient pas de dossier Saint-Leger.
 
 > [!NOTE]
 > Ni l'attestation ni la généalogie de 1777 ne nomment George ou Tullaghanbrogue : la correction « lire George » vient de la « Bible ». Pistes suivantes : l'arrêt du 21 juin 1783 aux Archives nationales (série E), et le dossier d'élève de Louis-Justin (Archives nationales, fonds de l'École royale militaire).
@@ -363,3 +363,13 @@ Correction, Découverte, Piste · Fichiers : HISTOIRE.md §4.3, §4.6
 
 > [!NOTE]
 > La description du château de Lyslonen par les oncles (« Bible », p. 304) vient sans doute de la carte de baronnie du Down Survey (BnF, « Anglais 1 »), la seule carte de Petty connue pour Shillelogher : un bâtiment à pignon et une tour carrée à « Lislonenn ». À comparer avec le texte des oncles.
+
+### Rapport au père : « Retour sur l'inquisition de 1607 »
+
+Nouveau document, Correction · Fichiers : notes/2026-10-07-retour-inquisition-1607.md, notes/Retour-inquisition-1607.pdf, HISTOIRE.md §4.3
+
+- Rapport de 5 pages pour le père d'Engue, avec les extraits de la page de 1826 (1607 : Edmund, Callan, Patrick ; 1626 : le fidéicommis avec William Sweetman), et trois questions pour lui.
+- Correction : en 1626, le manoir compte 13½ acres grande mesure (l'OCR lisait 131), relu sur l'image.
+
+> [!NOTE]
+> Copie sur le Bureau : « 7 - Retour sur l'inquisition de 1607 (7 octobre).pdf ».
