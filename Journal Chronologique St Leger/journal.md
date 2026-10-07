@@ -332,7 +332,7 @@ Nouveau document, Carte, Dossier · Fichiers : en/, journal.sh, pdf.sh, deploy.s
 Découverte, Correction · Fichiers : HISTOIRE.md §4.3, §5.2 ; sources/bornage-1607-traduction.md
 
 - [FAIT] L'original de l'inquisition de Thomastown est localisé : *Inquisitionum Repertorium* I (1826), Kilkenny, Jacques Ier, n° 2, « Ib' 5 Sept' an' 5 », [vue 153 du scan](https://archive.org/details/india.history.resource.77918/page/n153/mode/1up). Biens d'Edmund en bas à gauche, bornage latin en haut à droite.
-- [FAIT] La même inquisition cite « Patric' Sentleger de Kilken' », qui tient d'Edmund deux enclos à Kilkenny (« Oliver's croft », « James his croft ») : la branche de la ville, liée au chef de Tullaghanbroge dès 1607.
+- [FAIT] La même inquisition cite « Patric' Sentleger de Kilken' », qui tient d'Edmund deux enclos (lieu laissé en blanc dans l'édition, voir la correction du 7 octobre) (« Oliver's croft », « James his croft ») : la branche de la ville, liée au chef de Tullaghanbroge dès 1607.
 - [FAIT] Article de Turtle Bunbury (2002), copie archivée transmise par le père d'Engue : Joseph Cuffe élu député de Knocktopher en 1665 et invalidé sur pétition ; confirmé en 1678 dans la possession de Castleinch ; 420 acres « in Killaloe » ; Agmondesham maire de Kilkenny de juin à décembre 1687, puis député en 1695-1699 malgré une enquête sur des électeurs fabriqués.
 - Correction : Bunbury inverse les deux noms de la patente de 1666 ; Carrigan donne Tullaghane = Cuffe's grove et Lislonen = Cuffe's Desert.
 
@@ -348,3 +348,18 @@ Mise à jour · Fichiers : en/RAPPORT-1597-1746.en.md, en/SYNTHESE.en.md, en/jou
 
 > [!NOTE]
 > Le rapport français « Les St. Leger de Tullaghanbrogue » (document Claude) garde encore l'ancienne version sur les Cuffe : à aligner sur le rapport anglais.
+
+## 2026-10-07
+
+### Les retours de la famille sur l'inquisition de 1607 : Patrick, Callan et Lyslonen
+
+Correction, Découverte, Piste · Fichiers : HISTOIRE.md §4.3, §4.6
+
+- Correction : l'édition de 1826 laisse **en blanc** le lieu des deux enclos que Patrick St Leger « de Kilken' » tient d'Edmund. La lecture du 6 octobre les plaçait à tort « à Kilkenny » ; les oncles les placent à Callan, ce que la suite du texte rend plausible. [À VÉRIFIER]
+- [À VÉRIFIER] Pour la famille, ce Patrick est un frère de George, riche marchand (10 foyers en 1665), mort sans postérité en 1671, veuve Mary Wading. [HYPOTHÈSE] George étant né vers 1603, le Patrick tenancier de 1607 pourrait plutôt être le « Patrick St. Leger, who died in 1607-8 » de Carrigan, souche de la branche de la ville.
+- [FAIT] Inquisition de 1626 (*Repertorium* I, n° 11, [vue 165](https://archive.org/details/india.history.resource.77918/page/n165/mode/1up)) : biens et rentes d'Edmund, fidéicommis du 20 juillet 1621 (dont « Wil' Sweetman de Castleife »), mort le 10 octobre 1625, George héritier, veuve « Eliz' ». Le résumé imprimé ne cite ni Callan ni château à Callan, qui viennent de la liste de 1641.
+- [FAIT] Un St Leger est dit « of Dizart » en 1691, alors que les Cuffe vivent à Castleinch puis Burnchurch : réponse partielle à la question « qui habite Lyslonen ? ».
+- Piste : « Notes on Kilkenny woods and nurserymen », *Old Kilkenny Review* n° 22 (1970), p. 17-23, sur les bois (Greatwood).
+
+> [!NOTE]
+> La description du château de Lyslonen par les oncles (« Bible », p. 304) vient sans doute de la carte de baronnie du Down Survey (BnF, « Anglais 1 »), la seule carte de Petty connue pour Shillelogher : un bâtiment à pignon et une tour carrée à « Lislonenn ». À comparer avec le texte des oncles.
