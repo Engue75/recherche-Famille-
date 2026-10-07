@@ -373,3 +373,14 @@ Nouveau document, Correction · Fichiers : notes/2026-10-07-retour-inquisition-1
 
 > [!NOTE]
 > Copie sur le Bureau : « 7 - Retour sur l'inquisition de 1607 (7 octobre).pdf ».
+
+### Le journal devient plus simple à lire
+
+Mise à jour · Fichiers : journal.sh
+
+- Sur la page web, chaque entrée tient en une ligne (titre et type) ; un clic l'ouvre. Les plus récentes sont en haut, avec un bouton pour inverser l'ordre.
+- Une barre de recherche (un nom, un lieu, une année) n'affiche que les entrées qui en parlent et surligne le mot ; des boutons filtrent par type (Découverte, Correction, Piste…).
+- Le PDF s'ouvre sur un sommaire d'une page, puis les entrées dans l'ordre chronologique. Les noms de fichiers techniques n'apparaissent plus.
+
+> [!NOTE]
+> Le contenu n'a pas changé, seulement la présentation : chaque entrée garde sa remarque.

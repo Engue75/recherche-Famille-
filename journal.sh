@@ -2,6 +2,8 @@
 # Met en page le journal chronologique : journal.md → page web + PDF, puis copie dans le dossier du Bureau.
 # À relancer après chaque nouvelle entrée de "Journal Chronologique St Leger/journal.md".
 # Version anglaise : LANGUE=en ./journal.sh (source en/journal.en.md, copie dans « English version » sur le Bureau).
+# Page web : entrées repliées (titre + types), plus récentes en haut, recherche et filtre par type.
+# PDF : la même page ouverte avec « ?impression » (tout déplié, ordre chronologique, sommaire en tête).
 set -euo pipefail
 
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -21,9 +23,9 @@ npx --yes marked@12 --gfm -i "$SOURCE" -o "$TMP/corps.html"
 sips -Z 220 "$REPO/blason.jpg" --out "$TMP/blason.jpg" >/dev/null
 
 python3 - "$TMP/corps.html" "$TMP/blason.jpg" "$DOSSIER/$NOM.html" "$LANGUE" <<'PY'
-import base64, datetime, re, sys
+import base64, collections, datetime, json, re, sys
 corps, blason, sortie, langue = sys.argv[1:]
-EN = langue == 'en' 
+EN = langue == 'en'
 t = open(corps, encoding='utf-8').read()
 
 MOIS = 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
@@ -41,62 +43,92 @@ TYPES = {'Découverte': 'decouverte', 'Correction': 'correction', 'Mise à jour'
 if EN:
     TYPES = {'Discovery': 'decouverte', 'Correction': 'correction', 'Update': 'maj',
              'New document': 'document', 'Map': 'carte', 'Folder': 'dossier', 'Lead': 'piste'}
-L = dict(remarque='Note', fichiers='Files:', statuts=(('FACT', 'fait'), ('TO BE VERIFIED', 'verifier'), ('HYPOTHESIS', 'hypothese'), ('STRONG HYPOTHESIS', 'hypothese'), ('NEGATIVE FACT', 'fait')),
-         entree='entry', entrees='entries', titre='St Leger Research Journal', maj='last updated', lang='en',
-         alt="Arms of the de Saint Léger family: azure fretty argent, a chief or", pied='St Leger research · Grove / Tullaghanbrogue, Co. Kilkenny') if EN else \
-    dict(remarque='Remarque', fichiers='Fichiers :', statuts=(('FAIT', 'fait'), ('À VÉRIFIER', 'verifier'), ('HYPOTHÈSE', 'hypothese')),
-         entree='entrée', entrees='entrées', titre='Journal chronologique St Leger', maj='dernière mise à jour le', lang='fr',
-         alt="Armes de la famille de Saint Léger : d'azur fretté d'argent, au chef d'or", pied='Recherche St Leger · Grove / Tullaghanbrogue, Co. Kilkenny')
+L = dict(remarque='Note', fichiers='Files:', entree='entry', entrees='entries', titre='St Leger Research Journal',
+         maj='last updated', lang='en', nouveau='New', sommaire='Contents',
+         alt="Arms of the de Saint Leger family: azure fretty argent, a chief or", pied='St Leger research · Grove / Tullaghanbrogue, Co. Kilkenny',
+         chercher='Search a name, a place, a year…', chercher_aria='Search the journal', filtres_aria='Filter by type', tout='All',
+         legende='<span class="ecran">Click a title to read the entry.</span> <span class="statut fait">FACT</span> seen in the source '
+                 '<span class="statut verifier">TO BE VERIFIED</span> plausible, not confirmed '
+                 '<span class="statut hypothese">HYPOTHESIS</span> deduction without a source '
+                 '<span class="cle">Note</span> the caveat or the next lead',
+         js=dict(recent='Newest first', ancien='Oldest first', ouvrir='Expand all', replier='Collapse all',
+                 rien='No entry matches.', trouve1='1 entry found', trouveN='{n} entries found')) if EN else \
+    dict(remarque='Remarque', fichiers='Fichiers :', entree='entrée', entrees='entrées', titre='Journal chronologique St Leger',
+         maj='dernière mise à jour le', lang='fr', nouveau='Nouveau', sommaire='Sommaire',
+         alt="Armes de la famille de Saint Leger : d'azur fretté d'argent, au chef d'or", pied='Recherche St Leger · Grove / Tullaghanbrogue, Co. Kilkenny',
+         chercher='Chercher un nom, un lieu, une année…', chercher_aria='Chercher dans le journal', filtres_aria='Filtrer par type', tout='Tout',
+         legende='<span class="ecran">Cliquer sur un titre pour lire l\'entrée.</span> <span class="statut fait">FAIT</span> vu dans la source '
+                 '<span class="statut verifier">À VÉRIFIER</span> plausible, non confirmé '
+                 '<span class="statut hypothese">HYPOTHÈSE</span> déduction sans source '
+                 '<span class="cle">Remarque</span> le point d\'attention ou la piste suivante',
+         js=dict(recent='Plus récent en haut', ancien='Plus ancien en haut', ouvrir='Tout déplier', replier='Tout replier',
+                 rien='Aucune entrée ne correspond.', trouve1='1 entrée trouvée', trouveN='{n} entrées trouvées'))
 
 # Cadre « Remarque » : les blocs > [!NOTE] du Markdown.
 t = re.sub(r'<blockquote>\s*<p>\[!NOTE\]\s*(.*?)</blockquote>',
            r'<aside class="remarque"><div class="etiquette">' + L['remarque'] + r'</div><p>\1</aside>', t, flags=re.S)
 
-# Statuts en pastilles.
-for st, cl in sorted(L['statuts'], key=lambda x: -len(x[0])):
-    t = t.replace(f'[{st}]', f'<span class="statut {cl}">{st}</span>')
+# Statuts en pastilles : [FAIT], [À VÉRIFIER], [HYPOTHÈSE] et leurs variantes ([FAIT NÉGATIF], [STRONG HYPOTHESIS]…).
+def statut(m):
+    s = m.group(1)
+    cl = ('verifier' if 'VÉRIFIER' in s or 'VERIFIED' in s else
+          'hypothese' if 'HYPOTH' in s else
+          'fait' if s.startswith(('FAIT', 'FACT')) or 'FACT' in s else None)
+    return f'<span class="statut {cl}">{s}</span>' if cl else m.group(0)
+t = re.sub(r'\[([A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ ]*[A-ZÀ-ÖØ-Þ])\]', statut, t)
 
-# Ligne « Type · Fichiers : … » sous chaque titre d'entrée.
-def meta(m):
-    types = [x.strip() for x in m.group(1).split(',')]
-    if not all(x in TYPES for x in types):
-        return m.group(0)
-    puces = ''.join(f'<span class="type t-{TYPES[x]}">{x}</span>' for x in types)
-    fichiers = f'<span class="fichiers">{m.group(2)}</span>' if m.group(2) else ''
-    return f'<p class="meta">{puces}{fichiers}</p>'
-t = re.sub(r'<p>([^<·]+?)(?: · ' + re.escape(L['fichiers']) + r' (.*?))?</p>', meta, t)
-
-# Jours (h2 = date ISO) et entrées (h3) en sections et cartes, avec sommaire.
-morceaux = re.split(r'(?=<h2>)|(?=<h3>)', t)
-html, sommaire, jour_ouvert, entree_ouverte, compte = [], [], False, False, {}
-for m in morceaux:
-    h2 = re.match(r'<h2>(\d{4}-\d{2}-\d{2})</h2>', m)
-    if h2:
-        if entree_ouverte: html.append('</article>'); entree_ouverte = False
-        if jour_ouvert: html.append('</section>')
-        iso = h2.group(1)
-        sommaire.append(iso); compte[iso] = 0
-        html.append(f'<section class="jour" id="j-{iso}"><h2>{date_fr(iso)}</h2>' + m[h2.end():])
-        jour_ouvert = True
+# Découpage : jours (## AAAA-MM-JJ) et entrées (###). La ligne « Type · Fichiers : … » donne les types ;
+# les noms de fichiers restent dans le Markdown, pas sur la page.
+jours, sans_remarque = {}, []
+for m in re.split(r'(?=<h2>)|(?=<h3>)', t):
+    if m.startswith('<h2>'):
+        h2 = re.match(r'<h2>(\d{4}-\d{2}-\d{2})</h2>', m)
+        if not h2:
+            sys.exit('Titre de jour qui n\'est pas une date AAAA-MM-JJ : ' + re.sub(r'<.*?>', '', m)[:80])
+        if m[h2.end():].strip():
+            sys.exit(f'Texte hors entrée sous le jour {h2.group(1)} : mettre un titre ### avant.')
+        jour = jours.setdefault(h2.group(1), [])
     elif m.startswith('<h3>'):
-        if entree_ouverte: html.append('</article>')
-        compte[sommaire[-1]] += 1
-        html.append(f'<article class="entree">{m}')
-        entree_ouverte = True
-    else:
-        html.append(m)
-if entree_ouverte: html.append('</article>')
-if jour_ouvert: html.append('</section>')
-# Avant le premier jour : le h1 du Markdown (remplacé par l'en-tête) et l'introduction.
-html[0] = '<div class="intro">' + re.sub(r'<h1>.*?</h1>\s*', '', html[0], count=1, flags=re.S) + '</div>'
-corps_html = ''.join(html)
+        if not jours:
+            sys.exit('Entrée avant le premier jour : ' + re.sub(r'<.*?>', '', m)[:80])
+        h3 = re.match(r'<h3>(.*?)</h3>\s*', m, re.S)
+        reste, types = m[h3.end():], []
+        mm = re.match(r'<p>([^<·]+?)(?: · ' + re.escape(L['fichiers']) + r' (.*?))?</p>\s*', reste, re.S)
+        if mm and all(x.strip() in TYPES for x in mm.group(1).split(',')):
+            types, reste = [x.strip() for x in mm.group(1).split(',')], reste[mm.end():]
+        if 'class="remarque"' not in reste:
+            sans_remarque.append(re.sub(r'<.*?>', '', h3.group(1)))
+        jour.append(dict(titre=h3.group(1).strip(), types=types, corps=reste.strip()))
+if sans_remarque:
+    sys.exit('Entrée sans cadre Remarque (> [!NOTE]) : ' + ' ; '.join(sans_remarque))
+jours = sorted((iso, e) for iso, e in jours.items() if e)
 
-liens = ''.join(
-    f'<li><a href="#j-{iso}">{date_fr(iso, False)}</a><span>{compte[iso]} {L["entrees"] if compte[iso] > 1 else L["entree"]}</span></li>'
-    for iso in sommaire)
-total = sum(compte.values())
-derniere = date_fr(sommaire[-1], False) if sommaire else ''
+blocs, sommaire = [], []
+for i, (iso, entrees) in enumerate(jours):
+    dernier = i == len(jours) - 1
+    cartes = []
+    for k, e in enumerate(entrees, 1):
+        eid = f'e-{iso}-{k}'
+        puces = ''.join(f'<span class="type t-{TYPES[x]}">{x}</span>' for x in e['types'])
+        cartes.append(
+            f'<article class="entree" id="{eid}" data-types="{" ".join(TYPES[x] for x in e["types"])}">'
+            f'<h3><button class="tete" type="button" aria-expanded="true" aria-controls="{eid}-c">'
+            f'<span class="titre">{e["titre"]}</span><span class="types">{puces}</span></button></h3>'
+            f'<div class="corps" id="{eid}-c">{e["corps"]}</div></article>')
+    nouveau = f'<span class="nouveau">{L["nouveau"]}</span>' if dernier else ''
+    blocs.append(f'<section class="jour{" dernier" if dernier else ""}" id="j-{iso}">'
+                 f'<h2>{date_fr(iso)[0].upper() + date_fr(iso)[1:]}{nouveau}</h2><div class="entrees">{"".join(cartes)}</div></section>')
+    sommaire.append(f'<li><span class="date">{date_fr(iso, False)}</span><ul>'
+                    + ''.join(f'<li>{e["titre"]}</li>' for e in entrees) + '</ul></li>')
+
+total = sum(len(e) for _, e in jours)
+derniere = date_fr(jours[-1][0], False) if jours else ''
+compte = collections.Counter(TYPES[x] for _, es in jours for e in es for x in e['types'])
+filtres = (f'<button type="button" class="filtre" data-type="" aria-pressed="true">{L["tout"]} <b>{total}</b></button>'
+           + ''.join(f'<button type="button" class="filtre f-{cl}" data-type="{cl}" aria-pressed="false">{nom} <b>{compte[cl]}</b></button>'
+                     for nom, cl in TYPES.items() if compte[cl]))
 img = base64.b64encode(open(blason, 'rb').read()).decode()
+loupe = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236f665a' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m15.5 15.5 5 5'/%3E%3C/svg%3E"
 
 page = f'''<!doctype html>
 <html lang="{L['lang']}"><head><meta charset="utf-8">
@@ -105,60 +137,99 @@ page = f'''<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
 <style>
   :root {{
-    --encre: #1f1b16; --papier: #f7f2e8; --carte: #fffdf8; --filet: #e3d8c4; --gris: #6f665a;
+    --encre: #1f1b16; --papier: #f7f2e8; --carte: #fffdf8; --filet: #e3d8c4; --bord: #cfc3ac; --gris: #6f665a;
     --azur: #16233f; --lien: #1a5fb4;
     --or-fond: #fbf0d6; --or-bord: #c08a2c; --or-texte: #7a5310;
     --titre: "IM Fell English", "Iowan Old Style", Palatino, Georgia, serif;
     --titre-sc: "IM Fell English SC", "Iowan Old Style", Palatino, Georgia, serif;
     --texte: "Iowan Old Style", Palatino, Georgia, serif;
+    --ui: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   }}
   * {{ box-sizing: border-box; }}
-  body {{ margin: 0; background: var(--papier); color: var(--encre); font: 17px/1.55 var(--texte); }}
-  .page {{ max-width: 780px; margin: 0 auto; padding: 40px 16px 80px; }}
-  header {{ display: flex; gap: 22px; align-items: center; margin-bottom: 8px; }}
-  header img {{ width: 88px; height: auto; border-radius: 3px; box-shadow: 0 2px 8px rgba(60,40,10,.2); }}
-  h1 {{ font: 400 2.1em/1.1 var(--titre-sc); color: var(--azur); margin: 0 0 6px; letter-spacing: .5px; }}
+  [hidden] {{ display: none !important; }}
+  body {{ margin: 0; background: var(--papier); color: var(--encre); font: 17px/1.6 var(--texte); }}
+  .page {{ max-width: 760px; margin: 0 auto; padding: 32px 16px 80px; }}
+  header {{ display: flex; gap: 20px; align-items: center; margin-bottom: 18px; }}
+  header img {{ width: 80px; height: auto; border-radius: 3px; box-shadow: 0 2px 8px rgba(60,40,10,.2); }}
+  h1 {{ font: 400 2em/1.1 var(--titre-sc); color: var(--azur); margin: 0 0 6px; letter-spacing: .5px; }}
   .sous-titre {{ color: var(--gris); font-size: .95em; margin: 0; }}
-  .intro p {{ margin: 0 0 10px; }}
-  .sommaire {{ list-style: none; padding: 0; margin: 22px 0 34px; display: flex; flex-wrap: wrap; gap: 8px; }}
-  .sommaire li {{ background: var(--carte); border: 1px solid var(--filet); border-radius: 999px; padding: 4px 14px; font-size: .9em; }}
-  .sommaire a {{ color: var(--azur); text-decoration: none; font-weight: 600; }}
-  .sommaire span {{ color: var(--gris); margin-left: 8px; }}
-  .jour {{ position: relative; border-left: 2px solid var(--filet); margin-left: 7px; padding-left: 24px; padding-bottom: 8px; }}
-  .jour h2 {{ position: relative; font: 400 1.45em/1.2 var(--titre-sc); color: var(--azur); margin: 0 0 14px; padding-top: 6px; }}
-  .jour h2::first-letter {{ text-transform: uppercase; }}
-  .jour h2::before {{ content: ""; position: absolute; left: -32px; top: 12px; width: 14px; height: 14px; border-radius: 50%; background: var(--azur); border: 3px solid var(--papier); }}
-  .entree {{ background: var(--carte); border: 1px solid var(--filet); border-radius: 6px; padding: 16px 20px 18px; margin: 0 0 18px; }}
-  .entree h3 {{ font: 400 1.3em/1.25 var(--titre); color: var(--azur); margin: 0 0 8px; }}
-  .entree p, .entree ul, .entree ol {{ margin: 0 0 10px; }}
-  .entree ul, .entree ol {{ padding-left: 20px; }}
-  .entree li {{ margin-bottom: 4px; }}
   a {{ color: var(--lien); }}
-  .meta {{ display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 8px; font-size: .78em; }}
-  .type {{ font: 600 .92em/1 -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: .4px; text-transform: uppercase; padding: 4px 8px; border-radius: 3px; color: #fff; }}
+
+  .outils {{ position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; background: var(--papier); border-bottom: 1px solid var(--filet); }}
+  .outils input {{ flex: 1 1 240px; min-width: 0; min-height: 42px; font: 1em var(--texte); color: var(--encre); padding: 8px 12px 8px 38px; border: 1px solid var(--bord); border-radius: 8px; background: #fff url("{loupe}") no-repeat 12px center / 17px; }}
+  .outils input:focus {{ outline: 2px solid var(--lien); outline-offset: 1px; }}
+  .bouton {{ min-height: 42px; padding: 0 14px; font: 600 .8em/1 var(--ui); color: var(--azur); background: var(--carte); border: 1px solid var(--bord); border-radius: 8px; cursor: pointer; }}
+  .bouton:hover {{ border-color: var(--azur); background: #fff; }}
+  .bouton:focus-visible, .filtre:focus-visible {{ outline: 2px solid var(--lien); outline-offset: 2px; }}
+  .filtres {{ display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }}
+  .filtre {{ min-height: 32px; padding: 0 11px; font: 600 .72em/1 var(--ui); letter-spacing: .3px; text-transform: uppercase; color: var(--gris); background: var(--carte); border: 1px solid var(--bord); border-radius: 999px; cursor: pointer; }}
+  .filtre b {{ font-weight: 600; opacity: .65; margin-left: 2px; }}
+  .filtre[aria-pressed="true"] {{ color: #fff; background: var(--azur); border-color: var(--azur); }}
+  .f-decouverte[aria-pressed="true"] {{ background: #2f6f4e; border-color: #2f6f4e; }} .f-correction[aria-pressed="true"] {{ background: #a63a2b; border-color: #a63a2b; }}
+  .f-maj[aria-pressed="true"] {{ background: #5a6b80; border-color: #5a6b80; }} .f-document[aria-pressed="true"] {{ background: #1a5fb4; border-color: #1a5fb4; }}
+  .f-carte[aria-pressed="true"] {{ background: #0f766e; border-color: #0f766e; }} .f-dossier[aria-pressed="true"] {{ background: #6b4fa3; border-color: #6b4fa3; }}
+  .f-piste[aria-pressed="true"] {{ background: #8a5a12; border-color: #8a5a12; }}
+  .legende {{ font-size: .82em; line-height: 2.1; color: var(--gris); margin: 6px 0 24px; }}
+  .legende .cle {{ font: 400 1em/1 var(--titre-sc); letter-spacing: 1px; color: var(--or-texte); background: var(--or-fond); border-left: 4px solid var(--or-bord); padding: 3px 8px; }}
+  .resultat {{ flex: 1 1 100%; font: 600 .85em var(--ui); color: var(--azur); margin: 2px 0 0; }}
+  .resultat:empty {{ display: none; }}
+
+  .jour {{ position: relative; border-left: 2px solid var(--filet); margin-left: 7px; padding-left: 24px; padding-bottom: 10px; }}
+  .jour h2 {{ position: relative; display: flex; align-items: center; gap: 10px; font: 400 1.35em/1.2 var(--titre-sc); color: var(--azur); margin: 0 0 12px; padding-top: 6px; }}
+  .jour h2::before {{ content: ""; position: absolute; left: -32px; top: 11px; width: 14px; height: 14px; border-radius: 50%; background: var(--azur); border: 3px solid var(--papier); }}
+  .jour.dernier h2::before {{ background: var(--or-bord); }}
+  .nouveau {{ font: 700 .5em/1 var(--ui); letter-spacing: .6px; text-transform: uppercase; color: #fff; background: var(--or-bord); padding: 4px 8px; border-radius: 999px; }}
+  .entree {{ background: var(--carte); border: 1px solid var(--filet); border-radius: 8px; margin: 0 0 10px; }}
+  .entree h3 {{ margin: 0; font: inherit; }}
+  .tete {{ position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 7px 12px; width: 100%; padding: 13px 46px 13px 18px; font: inherit; color: inherit; text-align: left; background: none; border: 0; border-radius: 8px; cursor: pointer; }}
+  .tete:focus-visible {{ outline: 2px solid var(--lien); outline-offset: -2px; }}
+  .tete::after {{ content: ""; position: absolute; right: 20px; top: 50%; width: 8px; height: 8px; border-right: 2px solid var(--gris); border-bottom: 2px solid var(--gris); transform: translateY(-75%) rotate(45deg); transition: transform .15s; }}
+  .entree.ferme .tete::after {{ transform: translateY(-50%) rotate(-45deg); }}
+  .titre {{ flex: 1 1 100%; font: 400 1.17em/1.3 var(--titre); color: var(--azur); }}
+  .tete:hover .titre {{ text-decoration: underline; text-decoration-color: var(--bord); text-underline-offset: 4px; }}
+  .types {{ display: flex; flex-wrap: wrap; gap: 5px; }}
+  .type {{ font: 600 .64em/1 var(--ui); letter-spacing: .4px; text-transform: uppercase; padding: 4px 7px; border-radius: 3px; color: #fff; white-space: nowrap; }}
   .t-decouverte {{ background: #2f6f4e; }} .t-correction {{ background: #a63a2b; }} .t-maj {{ background: #5a6b80; }}
   .t-document {{ background: #1a5fb4; }} .t-carte {{ background: #0f766e; }} .t-dossier {{ background: #6b4fa3; }} .t-piste {{ background: #8a5a12; }}
-  .fichiers {{ color: var(--gris); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }}
-  .statut {{ font: 700 .66em/1 -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: .4px; padding: 3px 6px; border-radius: 3px; vertical-align: 2px; white-space: nowrap; }}
+  .corps {{ padding: 14px 20px 18px; border-top: 1px solid var(--filet); }}
+  .js .entree.ferme .corps {{ display: none; }}
+  .corps p, .corps ul, .corps ol {{ margin: 0 0 10px; }}
+  .corps ul, .corps ol {{ padding-left: 20px; }}
+  .corps li {{ margin-bottom: 6px; }}
+  .statut {{ font: 700 .66em/1 var(--ui); letter-spacing: .4px; padding: 3px 6px; border-radius: 3px; vertical-align: 2px; white-space: nowrap; }}
   .fait {{ background: #e3f1e8; color: #22603f; }} .verifier {{ background: #fbe7e3; color: #9a3324; }} .hypothese {{ background: #ece6f6; color: #5b3f8c; }}
   .remarque {{ background: var(--or-fond); border: 1px solid #ecd9ae; border-left: 5px solid var(--or-bord); border-radius: 4px; padding: 10px 14px 4px; margin: 14px 0 0; color: #3b2e17; font-size: .95em; }}
   .remarque .etiquette {{ font: 400 .85em/1 var(--titre-sc); letter-spacing: 1.5px; color: var(--or-texte); margin-bottom: 6px; text-transform: uppercase; }}
   .remarque p {{ margin: 0 0 8px; }}
+  mark {{ background: #ffe28a; color: inherit; border-radius: 2px; padding: 0 1px; }}
+  .sommaire-impression {{ display: none; }}
   .pied {{ color: var(--gris); font-size: .85em; margin-top: 30px; text-align: center; }}
   @media (max-width: 560px) {{
     body {{ font-size: 16px; }}
-    header img {{ width: 64px; }}
-    h1 {{ font-size: 1.6em; }}
+    header img {{ width: 60px; }}
+    h1 {{ font-size: 1.55em; }}
     .jour {{ padding-left: 16px; }}
     .jour h2::before {{ left: -24px; }}
-    .entree {{ padding: 14px 14px 16px; }}
+    .tete {{ padding: 12px 40px 12px 14px; }}
+    .tete::after {{ right: 16px; }}
+    .corps {{ padding: 12px 14px 16px; }}
   }}
   @page {{ size: A4; margin: 14mm 14mm; }}
   @media print {{
     body {{ background: #fff; font-size: 10pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
     .page {{ max-width: none; padding: 0; }}
-    .sommaire, .pied {{ display: none; }}
+    .outils, .filtres, .ecran, .nouveau, .pied, .tete::after {{ display: none !important; }}
+    .js .entree.ferme .corps {{ display: block; }}
+    .legende {{ margin-bottom: 10px; }}
+    .sommaire-impression {{ display: block; break-after: page; }}
+    .sommaire-impression h2 {{ font: 400 1.4em var(--titre-sc); color: var(--azur); margin: 10px 0 8px; }}
+    .sommaire-impression > ol {{ list-style: none; padding: 0; margin: 0; }}
+    .sommaire-impression > ol > li {{ display: grid; grid-template-columns: 9.5em 1fr; gap: 10px; padding: 5px 0; border-top: 1px solid var(--filet); break-inside: avoid; }}
+    .sommaire-impression .date {{ font-weight: 600; color: var(--azur); }}
+    .sommaire-impression ul {{ margin: 0; padding-left: 14px; }}
     .jour h2::before {{ border-color: #fff; }}
+    .tete {{ padding: 10px 14px 4px; }}
+    .corps {{ border-top: 0; padding-top: 6px; }}
     .entree {{ break-inside: avoid-page; }}
     .remarque {{ break-inside: avoid; }}
     h2, h3 {{ break-after: avoid; }}
@@ -166,24 +237,142 @@ page = f'''<!doctype html>
 </style></head><body><div class="page">
 <header><img src="data:image/jpeg;base64,{img}" alt="{L['alt']}">
 <div><h1>{L['titre']}</h1>
-<p class="sous-titre">Grove / Tullaghanbrogue · {total} {L['entrees']} · {L['maj']} {derniere}</p></div></header>
-<ul class="sommaire">{liens}</ul>
-{corps_html}
+<p class="sous-titre">Grove / Tullaghanbrogue · {total} {L['entrees'] if total > 1 else L['entree']} · {L['maj']} {derniere}</p></div></header>
+<div class="outils" role="search">
+<input type="search" id="chercher" placeholder="{L['chercher']}" aria-label="{L['chercher_aria']}" autocomplete="off">
+<button type="button" class="bouton" id="ordre" hidden></button>
+<button type="button" class="bouton" id="tout" hidden></button>
+<p class="resultat" id="resultat" aria-live="polite"></p>
+</div>
+<div class="filtres" role="group" aria-label="{L['filtres_aria']}">{filtres}</div>
+<p class="legende">{L['legende']}</p>
+<nav class="sommaire-impression"><h2>{L['sommaire']}</h2><ol>{''.join(sommaire)}</ol></nav>
+<div id="journal">{''.join(blocs)}</div>
 <p class="pied">{L['pied']}</p>
-</div></body></html>
+</div>
+<script>
+(function () {{
+  if (/[?&]impression\\b/.test(location.search)) return;
+  var T = {json.dumps(L['js'], ensure_ascii=False)};
+  document.documentElement.classList.add('js');
+  var journal = document.getElementById('journal');
+  var jours = Array.from(journal.querySelectorAll('.jour'));
+  var entrees = Array.from(journal.querySelectorAll('.entree'));
+  var champ = document.getElementById('chercher'), resultat = document.getElementById('resultat');
+  var bOrdre = document.getElementById('ordre'), bTout = document.getElementById('tout');
+  var filtre = '', avantRecherche = false;
+  var norm = function (s) {{ return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase(); }};
+  jours.forEach(function (j) {{ j._e = Array.from(j.querySelectorAll('.entree')); }});
+  entrees.forEach(function (e) {{
+    e._t = e.querySelector('.titre'); e._c = e.querySelector('.corps');
+    e._ht = e._t.innerHTML; e._hc = e._c.innerHTML; e._n = norm(e.textContent);
+    e.querySelector('.tete').addEventListener('click', function () {{ ouvrir(e, e.classList.contains('ferme')); majTout(); }});
+  }});
+
+  function ouvrir(e, oui) {{
+    e.classList.toggle('ferme', !oui);
+    e.querySelector('.tete').setAttribute('aria-expanded', oui ? 'true' : 'false');
+  }}
+  function visibles() {{ return entrees.filter(function (e) {{ return !e.hidden; }}); }}
+  function majTout() {{
+    bTout.textContent = visibles().some(function (e) {{ return e.classList.contains('ferme'); }}) ? T.ouvrir : T.replier;
+  }}
+  function parDefaut() {{
+    var cible = location.hash && document.getElementById(location.hash.slice(1));
+    entrees.forEach(function (e) {{
+      ouvrir(e, cible ? cible.contains(e) || e === cible : jours[jours.length - 1].contains(e));
+    }});
+    majTout();
+  }}
+
+  var recent = true;
+  try {{ recent = localStorage.getItem('journal-st-leger-ordre') !== 'ancien'; }} catch (err) {{}}
+  function ordonner() {{
+    (recent ? jours.slice().reverse() : jours).forEach(function (j) {{
+      journal.appendChild(j);
+      var boite = j.querySelector('.entrees');
+      (recent ? j._e.slice().reverse() : j._e).forEach(function (e) {{ boite.appendChild(e); }});
+    }});
+    bOrdre.textContent = '\\u2191\\u2193 ' + (recent ? T.recent : T.ancien);
+  }}
+  bOrdre.addEventListener('click', function () {{
+    recent = !recent;
+    try {{ localStorage.setItem('journal-st-leger-ordre', recent ? 'recent' : 'ancien'); }} catch (err) {{}}
+    ordonner();
+  }});
+  bTout.addEventListener('click', function () {{
+    var v = visibles(), fermee = v.some(function (e) {{ return e.classList.contains('ferme'); }});
+    v.forEach(function (e) {{ ouvrir(e, fermee); }});
+    majTout();
+  }});
+
+  function surligner(el, mots) {{
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), noeuds = [];
+    while (w.nextNode()) noeuds.push(w.currentNode);
+    noeuds.forEach(function (n) {{
+      var s = n.nodeValue, ns = '', plages = [], fus = [];
+      for (var i = 0; i < s.length; i++) {{ var c = norm(s[i]); ns += c.length === 1 ? c : s[i]; }}
+      mots.forEach(function (m) {{
+        for (var k = ns.indexOf(m); k !== -1; k = ns.indexOf(m, k + m.length)) plages.push([k, k + m.length]);
+      }});
+      if (!plages.length) return;
+      plages.sort(function (a, b) {{ return a[0] - b[0]; }}).forEach(function (p) {{
+        var d = fus[fus.length - 1];
+        if (d && p[0] <= d[1]) d[1] = Math.max(d[1], p[1]); else fus.push(p.slice());
+      }});
+      var frag = document.createDocumentFragment(), pos = 0;
+      fus.forEach(function (p) {{
+        if (p[0] > pos) frag.appendChild(document.createTextNode(s.slice(pos, p[0])));
+        var mk = document.createElement('mark'); mk.textContent = s.slice(p[0], p[1]); frag.appendChild(mk);
+        pos = p[1];
+      }});
+      if (pos < s.length) frag.appendChild(document.createTextNode(s.slice(pos)));
+      n.parentNode.replaceChild(frag, n);
+    }});
+  }}
+  function appliquer() {{
+    var mots = norm(champ.value).split(/\\s+/).filter(Boolean), n = 0;
+    entrees.forEach(function (e) {{
+      e._t.innerHTML = e._ht; e._c.innerHTML = e._hc;
+      var ok = (!filtre || e.dataset.types.split(' ').indexOf(filtre) !== -1)
+        && mots.every(function (m) {{ return e._n.indexOf(m) !== -1; }});
+      e.hidden = !ok;
+      if (ok) {{ n++; if (mots.length) {{ surligner(e._t, mots); surligner(e._c, mots); ouvrir(e, true); }} }}
+    }});
+    jours.forEach(function (j) {{ j.hidden = !j._e.some(function (e) {{ return !e.hidden; }}); }});
+    if (!mots.length && avantRecherche) parDefaut();
+    avantRecherche = mots.length > 0;
+    var haut = document.querySelector('.filtres').offsetTop - 70;
+    if (window.scrollY > haut) window.scrollTo(0, haut);
+    resultat.textContent = !(mots.length || filtre) ? '' : n === 0 ? T.rien : n === 1 ? T.trouve1 : T.trouveN.replace('{{n}}', n);
+    majTout();
+  }}
+  champ.addEventListener('input', appliquer);
+  Array.from(document.querySelectorAll('.filtre')).forEach(function (b) {{
+    b.addEventListener('click', function () {{
+      filtre = b.dataset.type === filtre ? '' : b.dataset.type;
+      Array.from(document.querySelectorAll('.filtre')).forEach(function (x) {{
+        x.setAttribute('aria-pressed', String(x.dataset.type === filtre));
+      }});
+      appliquer();
+    }});
+  }});
+
+  bOrdre.hidden = bTout.hidden = false;
+  ordonner();
+  parDefaut();
+  if (location.hash && document.getElementById(location.hash.slice(1))) document.getElementById(location.hash.slice(1)).scrollIntoView();
+}})();
+</script>
+</body></html>
 '''
-# Chaque entrée a sa remarque, et le cadre a bien son style.
-sans_remarque = [re.sub(r'<.*?>', '', e.split('</h3>')[0]) for e in corps_html.split('<article class="entree">')[1:]
-                 if 'class="remarque"' not in e.split('</article>')[0]]
-if sans_remarque:
-    sys.exit('Entrée sans cadre Remarque (> [!NOTE]) : ' + ' ; '.join(sans_remarque))
 if '.remarque {' not in page:
     sys.exit('Style du cadre Remarque introuvable dans la page.')
 open(sortie, 'w', encoding='utf-8').write(page)
 PY
 
 "$CHROME" --headless=new --disable-gpu --no-pdf-header-footer --allow-file-access-from-files --virtual-time-budget=8000 \
-  --print-to-pdf="$DOSSIER/$NOM.pdf" "file://$DOSSIER/$NOM.html" 2>/dev/null
+  --print-to-pdf="$DOSSIER/$NOM.pdf" "file://$DOSSIER/$NOM.html?impression" 2>/dev/null
 
 if [ -d "$(dirname "$BUREAU")" ]; then
   mkdir -p "$BUREAU"

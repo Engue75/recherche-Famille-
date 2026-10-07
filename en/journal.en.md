@@ -373,3 +373,14 @@ New document, Correction · Files: notes/2026-10-07-retour-inquisition-1607.md, 
 
 > [!NOTE]
 > Desktop copy: "7 - Retour sur l'inquisition de 1607 (7 octobre).pdf" (French only).
+
+### The journal becomes easier to read
+
+Update · Files: journal.sh
+
+- On the web page, each entry fits on one line (title and type); a click opens it. The most recent entries are at the top, with a button to reverse the order.
+- A search bar (a name, a place, a year) shows only the entries that mention it and highlights the word; buttons filter by type (Discovery, Correction, Lead…).
+- The PDF opens with a one-page table of contents, then the entries in chronological order. Technical file names no longer appear.
+
+> [!NOTE]
+> The content has not changed, only the presentation: each entry keeps its note.
