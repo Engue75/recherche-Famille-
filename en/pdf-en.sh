@@ -5,7 +5,7 @@ set -euo pipefail
 REPO="$(git rev-parse --show-toplevel)"
 BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/English version"
 mkdir -p "$BUREAU"
-export LANGUE=en BASE="$REPO/en" BANDEAU="ST LEGER RESEARCH · OCTOBER 2026" ALT="Arms of the de Saint Léger family: azure fretty argent, a chief or"
+export LANGUE=en BASE="$REPO/en" BANDEAU="ST LEGER RESEARCH · OCTOBER 2026" ALT="Arms of the de Saint Leger family: azure fretty argent, a chief or"
 SRC="$REPO/en/RAPPORT-1597-1746.en.md" OUT="$REPO/en/The-St-Legers-of-Tullaghanbrogue-1597-1746.en.pdf" \
   TITRE="The St. Legers of Tullaghanbrogue" SOUS_TITRE="From Cromwell to France, 1597–1746" "$REPO/pdf.sh"
 SRC="$REPO/en/SYNTHESE.en.md" OUT="$REPO/en/Grove-Tullaghanbrogue-St-Leger.en.pdf" \

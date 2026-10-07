@@ -384,3 +384,15 @@ Update · Files: journal.sh
 
 > [!NOTE]
 > The content has not changed, only the presentation: each entry keeps its note.
+
+## 2026-10-07
+
+### The name is spelt Saint Leger, without an accent
+
+Correction · Files: blason.svg, blason.jpg, carte.html, EXIL.md, README.md, mission-sellinger/index.html
+
+- The family name is spelt "Saint Leger" or "de Saint Leger", without an accent, at Engue's request. Corrected on the coat of arms ("DE SAINT LEGER"), on the covers of the PDFs, on the maps, in both journals and in the texts of the research, in French and in English.
+- Titles of sources and archive references stay as they are written, with the accent where there is one: Pattou, "Famille(s) de Saint-Léger", and the transcriptions of the family's service record document.
+
+> [!NOTE]
+> Eighteenth-century French archives write the name in several ways ("St Leger", "Saint-Léger"). When searching catalogues, try both spellings.

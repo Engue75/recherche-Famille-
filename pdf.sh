@@ -15,7 +15,7 @@ LANGUE="${LANGUE:-fr}"
 TITRE="${TITRE:-Grove / Tullaghanbrogue}"
 SOUS_TITRE="${SOUS_TITRE:-Le manoir des St Leger et le domaine de 1607}"
 BANDEAU="${BANDEAU:-RECHERCHE ST LEGER · OCTOBRE 2026}"
-ALT_FR="Armes de la famille de Saint Léger : d'azur fretté d'argent, au chef d'or"
+ALT_FR="Armes de la famille de Saint Leger : d'azur fretté d'argent, au chef d'or"
 ALT="${ALT:-$ALT_FR}"
 BASE="${BASE:-$REPO}"
 

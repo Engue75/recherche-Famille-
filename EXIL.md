@@ -67,7 +67,7 @@ Les lettres disent qui l'envoie, pas pourquoi. Deux lectures, qui ne s'excluent 
 
 ---
 
-## 2. Laurent de Saint-Léger (1659-1737)
+## 2. Laurent de Saint-Leger (1659-1737)
 
 ### 2.1 Selon les papiers de famille
 
@@ -217,7 +217,7 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 
 ### 3.6 Le dossier de la BnF : Chérin 183, dossier 3664 (lu le 2026-10-05)
 
-**[FAIT] La cote donnée par la famille est juste, et le dossier est en ligne.** BnF, Manuscrits, Français 31745 (Chérin 183), dossier 3664 « Saint-Léger », [Gallica, vues 182 à 185](https://gallica.bnf.fr/ark:/12148/btv1b10081108f/f183.item) ([notice du catalogue](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc54515g/cd0e1155)). C'est le mémoire de Chérin sur la demande de Jean-Bertin, écrit vers 1781, avec un résumé de chacune des six pièces produites. Lecture à l'écran, sur les images en pleine résolution ; quelques mots sont incertains. **[FAIT] La seconde cote ne correspond pas** : le Nouveau d'Hozier 206 (Français 31431) couvre « Lavalette-Legge », sans dossier Saint-Léger. Les « Saint- » sont plus loin dans la série, vers le volume 298 **[À VÉRIFIER]**.
+**[FAIT] La cote donnée par la famille est juste, et le dossier est en ligne.** BnF, Manuscrits, Français 31745 (Chérin 183), dossier 3664 « Saint-Leger », [Gallica, vues 182 à 185](https://gallica.bnf.fr/ark:/12148/btv1b10081108f/f183.item) ([notice du catalogue](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc54515g/cd0e1155)). C'est le mémoire de Chérin sur la demande de Jean-Bertin, écrit vers 1781, avec un résumé de chacune des six pièces produites. Lecture à l'écran, sur les images en pleine résolution ; quelques mots sont incertains. **[FAIT] La seconde cote ne correspond pas** : le Nouveau d'Hozier 206 (Français 31431) couvre « Lavalette-Legge », sans dossier Saint-Leger. Les « Saint- » sont plus loin dans la série, vers le volume 298 **[À VÉRIFIER]**.
 
 **Les six pièces, selon Chérin.**
 1. L'attestation en anglais de « Patrice Welch, écuyer, maire de la ville de Kilkenny », donnée le **24 janvier 1777** à la demande de Jean-Bertin : scellée du sceau du royaume d'Irlande et de celui de la ville, signée par 38 seigneurs ou gentilshommes, légalisée le lendemain par le notaire William Watters, signée aussi par 20 principaux habitants, puis à Paris par le baron d'Arcy, Betagh, Cullen, O'Toole, Ryan et le comte de Clonard.
@@ -238,7 +238,7 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 
 **[FAIT] Mathieu : lieutenant ou capitaine ?** « Capitaine de cavalerie » chez Melfort (1781), « capitaine d'artillerie » dans l'arrêt de 1783 selon la « Bible », « lieutenant dans la Brigade de Bulkeley » dans la pièce du SHD (1748, §3.5). Melfort parle d'un grade tenu en Écosse en 1745-1746 ; la pièce du SHD donne peut-être son grade dans son régiment d'origine **[HYPOTHÈSE]**.
 
-**[FAIT] Louis-Justin dans la base Léonore.** Dossier [LH/2437/64](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/335432), 8 vues : extrait de naissance (né le 6 août 1772, baptisé le lendemain à Sainte-Aldegonde de Saint-Omer, parrain son oncle paternel Guillaume-Joseph St Leger, marraine Louise Courtin, grand-tante maternelle) ; lettre du 26 prairial an XII (15 juin 1804) au « capitaine du génie » Saint-Léger, nommé membre de la Légion d'honneur ; brevet de chevalier signé à Paris en 1817.
+**[FAIT] Louis-Justin dans la base Léonore.** Dossier [LH/2437/64](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/335432), 8 vues : extrait de naissance (né le 6 août 1772, baptisé le lendemain à Sainte-Aldegonde de Saint-Omer, parrain son oncle paternel Guillaume-Joseph St Leger, marraine Louise Courtin, grand-tante maternelle) ; lettre du 26 prairial an XII (15 juin 1804) au « capitaine du génie » Saint-Leger, nommé membre de la Légion d'honneur ; brevet de chevalier signé à Paris en 1817.
 
 **[À VÉRIFIER] Où chercher son dossier d'élève (nommé le 31 décembre 1780).** Archives nationales, fonds de l'École royale militaire (M 251-257A, MM 656-683, dossiers d'élèves avec extrait baptistaire et certificat de noblesse) ; SHD Vincennes, sous-série Ya (listes d'élèves, 1751-1793) ; BnF, « Procès-verbaux des preuves de la noblesse des élèves de l'École royale militaire » de d'Hozier de Sérigny, un volume par an, numérisés sur Gallica pour 1778 et 1781 (le volume de 1780 ou 1781 est à ouvrir). L'arrêt du 21 juin 1783 est à chercher aux Archives nationales, série E (minutes des arrêts du Conseil d'État).
 
@@ -278,20 +278,20 @@ Classé de la piste la plus rentable à la plus lourde.
 
 1. **Les papiers de Laurent pour 1712-1715** (famille) : états de service, brevets, correspondance.
 2. **Son acte de sépulture**, Mézières, mars 1737 : registres paroissiaux, Archives départementales des Ardennes. L'acte d'un officier chevalier de Saint-Louis donne souvent grade et régiment.
-3. **Service historique de la Défense, Vincennes** : GR Yb 806-810, enregistrement des brevets et commissions par régiment (GR Yb 809 = 1713-1715, chercher « Nugent ») ; GR 1 Ye, dossiers individuels d'officiers (« Saint-Léger ») ; registres de l'ordre de Saint-Louis (1729) ; contrôles de troupes de la cavalerie irlandaise. Répertoire : [GR Yb](https://ia800104.us.archive.org/21/items/GRYbRpertoireMthodiqueISADG/).
+3. **Service historique de la Défense, Vincennes** : GR Yb 806-810, enregistrement des brevets et commissions par régiment (GR Yb 809 = 1713-1715, chercher « Nugent ») ; GR 1 Ye, dossiers individuels d'officiers (« Saint-Leger ») ; registres de l'ordre de Saint-Louis (1729) ; contrôles de troupes de la cavalerie irlandaise. Répertoire : [GR Yb](https://ia800104.us.archive.org/21/items/GRYbRpertoireMthodiqueISADG/).
 4. **Deux chercheurs** sur ce sujet précis, à qui écrire en citant les trois lettres de Berwick : Émilien Schirm (Nantes Université, relations France-Hanovre 1680-1763) ; Camille Rocher (Bordeaux, renseignement et réseaux jacobites, [theses.fr](https://theses.fr/s395192)).
 5. **Les originaux à Windsor** : Royal Archives, Stuart Papers, numérisés dans Gale *State Papers Online: The Stuart and Cumberland Papers* (abonnement ; gratuit aux National Archives de Kew), [Royal Collection Trust](https://www.rct.uk/collection/royal-archives/royal-archives-online/stuart-cumberland-and-melbourne-papers). Vérifier l'orthographe exacte du nom et chercher un rapport de mission.
 6. **Les archives de Torcy**, Archives diplomatiques (La Courneuve) : Correspondance politique « Brunswick-Hanovre » et « Hanovre supplément » (1710-1714), « Angleterre » 1713 ; Mémoires et documents Angleterre, 7MD/75, qui contient un mémoire de Le Dran (1716) sur la correspondance entre Jacques III et Torcy de 1688 à 1715 ([répertoire 7MD](https://archivesdiplomatiques.diplomatie.gouv.fr/media/b8079867-f312-41e5-bc2b-f555b0257810.pdf)). Numéros de volumes à demander sur place.
 
 7. **Les preuves de noblesse** : la maintenue de noblesse de Jean-Bertin et les preuves d'entrée de Louis-Justin à l'École royale militaire (avant juin 1783) reposent sur les pièces d'Irlande. Cotes données par la famille (2026-10-05) : BnF, Manuscrits, Cabinet des titres, **Chérin 183, dossier 3664, f. 3**, et **Nouveau d'Hozier 206** **[À VÉRIFIER dans le catalogue BnF Archives et manuscrits]**. L'arrêt du Conseil du 21 juin 1783 doit être aux Archives nationales (arrêts du Conseil d'État, série E) ; le dossier d'élève de Louis-Justin (nommé le 31 décembre 1780) est à chercher dans les preuves pour l'École royale militaire. C'est la meilleure chance d'une preuve d'archive pour la filiation irlandaise.
-8. **Base Léonore** (Légion d'honneur, en ligne) : le dossier de Louis-Justin-Joseph de Saint-Léger (1772-1851) contient en principe son acte de naissance.
+8. **Base Léonore** (Légion d'honneur, en ligne) : le dossier de Louis-Justin-Joseph de Saint-Leger (1772-1851) contient en principe son acte de naissance.
 9. **Les listes de l'Écosse (1745-1746)** : la liste des officiers prisonniers du marquis d'Eguilles ; Seton et Arnot, *The Prisoners of the '45* (Scottish History Society, 1928-1929), non trouvé en ligne ; les papiers de Lord Louis Drummond pour la mort de Mathieu.
 10. **Archives nationales** : la requête de Jean-Bertin à Marie-Antoinette (19 avril 1792) ; **SHD** : la lettre de cachet de 1739 mutant Mathieu à Saint-Omer, les contrôles du régiment de Lee (cadets de 1696 et 1707-1708).
 11. **Stephen McGarry**, *Irish Brigades Abroad* (2013), et Nick Dunne-Lynch, pour la branche de Mayo dans la Légion irlandaise.
 
 **Correction (2026-10-04)** : D'Alton porte bien un lieutenant St. Leger dans le régiment de Richard Butler (§3.3) ; le résultat négatif ci-dessous venait d'une erreur de l'OCR.
 
-**Résultats négatifs** (OCR archive.org, donc à risque d'erreur de lecture) : aucun Saint-Léger, St Leger ni Sellinger dans le *Journal* de Dangeau (t. XIV-XV), les *Mémoires* de Berwick (t. II) et de Torcy (t. I-III), Macpherson, *Original Papers*, les *Lockhart Papers*, Ruvigny, *The Jacobite Peerage* (1904), ni les extraits jacobites des registres de Saint-Germain-en-Laye (Lart, 1910-1912). ~~Aucun officier St Leger dans les rôles de 1689 de D'Alton~~ : faux, voir la correction ci-dessus.
+**Résultats négatifs** (OCR archive.org, donc à risque d'erreur de lecture) : aucun Saint-Leger, St Leger ni Sellinger dans le *Journal* de Dangeau (t. XIV-XV), les *Mémoires* de Berwick (t. II) et de Torcy (t. I-III), Macpherson, *Original Papers*, les *Lockhart Papers*, Ruvigny, *The Jacobite Peerage* (1904), ni les extraits jacobites des registres de Saint-Germain-en-Laye (Lart, 1910-1912). ~~Aucun officier St Leger dans les rôles de 1689 de D'Alton~~ : faux, voir la correction ci-dessus.
 
 ---
 
@@ -304,7 +304,7 @@ Détail des accès et licences : [`SOURCES.md`](SOURCES.md) §6.7.
 - W. Carrigan, *The History and Antiquities of the Diocese of Ossory*, 1905, vol. 3, p. 202-203 et 388-389 : [archive.org](https://archive.org/details/historyantiquiti0003revw).
 - Pattou, « Famille(s) de Saint-Léger », 2023 : [PDF](http://racineshistoire.free.fr/LGN/PDF/Saint-Leger.pdf).
 - *A New English Dictionary on Historical Principles*, partie S-Sh (1914), s.v. *Sellenger's round*.
-- Papiers de la famille de Saint Léger (« Bible » familiale), cités d'après les messages du père d'Engue des 2 et 4 octobre 2026.
+- Papiers de la famille de Saint Leger (« Bible » familiale), cités d'après les messages du père d'Engue des 2 et 4 octobre 2026.
 - « St Leger : Brigades Irlandaises et Legion Irlandaise », document familial du 2026-10-04 : [`sources/etats-de-service-famille.md`](sources/etats-de-service-famille.md).
 - J. D'Alton, *Illustrations, Historical and Genealogical, of King James's Irish Army List (1689)*, vol. II : [archive.org](https://archive.org/details/illustrationshi01dalgoog) (l'OCR manque les noms des rôles en petits caractères).
 - *Jacobite army in Ireland, 1689*, p. 204 et 241, sur HathiTrust (captures du père d'Engue ; référence complète à relever).

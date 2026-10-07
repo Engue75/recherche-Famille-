@@ -384,3 +384,15 @@ Mise à jour · Fichiers : journal.sh
 
 > [!NOTE]
 > Le contenu n'a pas changé, seulement la présentation : chaque entrée garde sa remarque.
+
+## 2026-10-07
+
+### Le nom s'écrit Saint Leger, sans accent
+
+Correction · Fichiers : blason.svg, blason.jpg, carte.html, EXIL.md, README.md, mission-sellinger/index.html
+
+- Le nom de la famille s'écrit « Saint Leger » ou « de Saint Leger », sans accent, à la demande d'Engue. Corrigé sur le blason (« DE SAINT LEGER »), sur la couverture des PDF, sur les cartes, dans les deux journaux et dans les textes du dossier, en français et en anglais.
+- Les titres et les cotes de sources restent tels qu'ils sont écrits, avec l'accent quand il y en a un : Pattou, « Famille(s) de Saint-Léger », et les transcriptions du document familial des états de service.
+
+> [!NOTE]
+> Les archives françaises du XVIIIe siècle écrivent le nom de plusieurs façons (« St Leger », « Saint-Léger »). Pour chercher dans les catalogues, essayer les deux graphies.
