@@ -385,7 +385,6 @@ Update · Files: journal.sh
 > [!NOTE]
 > The content has not changed, only the presentation: each entry keeps its note.
 
-## 2026-10-07
 
 ### The name is spelt Saint Leger, without an accent
 

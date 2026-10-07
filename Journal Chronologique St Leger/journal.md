@@ -385,7 +385,6 @@ Mise à jour · Fichiers : journal.sh
 > [!NOTE]
 > Le contenu n'a pas changé, seulement la présentation : chaque entrée garde sa remarque.
 
-## 2026-10-07
 
 ### Le nom s'écrit Saint Leger, sans accent
 
