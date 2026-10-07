@@ -395,3 +395,19 @@ Correction · Files: blason.svg, blason.jpg, carte.html, EXIL.md, README.md, mis
 
 > [!NOTE]
 > Eighteenth-century French archives write the name in several ways ("St Leger", "Saint-Léger"). When searching catalogues, try both spellings.
+
+### The open leads, taken one by one: Patrick, the Sweetmans, 1691, Seton, the Petty map
+
+Discovery, Correction, Lead · Files: HISTOIRE.md §4.3, §4.6; EXIL.md §3.3, §5; sources/petty-1657/
+
+- [FACT] Patrick St Leger, clerk of the Crown for the county, son of James of Ballyfinnan, died on 21 February 1608, husband of Margaret Shee (Carrigan, vol. 3, p. 202). [HYPOTHESIS, strong] He is the "Patric' Sentleger de Kilken'" holding from Edmund in 1607, not a brother of George.
+- [FACT] Kilkenny hearth roll, 1665 (Fewer, OKR 2001, read): George (4 hearths, Hightowne Ward), Patrick (10, North Ward), Anthony (2, The Butts), William (1, Kilcreen). No will and no Mary Wading in Carrigan, Vicars or Phillimore.
+- [FACT] The William Sweetman of 1621 is the one of Castle Eve, near Callan. On the slab of John Sweetman of Castle Eve (d. 1605), the impaled shield bears "the fretty of the St. Legers" (Carrigan, vol. 3, p. 328): a sign of an alliance, still to interpret.
+- [FACT] Full list of the 1690-1696 outlaws (Carrigan, vol. 4, app. V, p. 403): Geoffry "of Dizart", Patrick "of Tullaghene", Anthony of the city, Geoffry and James of Newtown (21 April 1691), Anthony fitz George (6 November 1696).
+- [FACT] Jean-Bertin in Seton and Arnot, *The Prisoners of the '45* (vol. III, no. 2954): captain in the Royal Scots, Inverness then the Marshalsea, discharged.
+- [FACT] Petty map (1657) at full resolution: at Lislonenn, a gabled house and a crenellated tower; at Tullohaue, a church and a rectangular building without battlements.
+- [FACT] Eileen McCracken's article on the woods (OKR 1970) read: the Desart oak wood in the 18th century, nothing on the St Legers.
+- Negative: no "Desart" collection at the NLI; the Cuffe papers (Grattan Bellew, MS 49,674) have no detailed lease before 1701.
+
+> [!NOTE]
+> Still offline: the 1783 decree and Louis-Justin's proofs (Archives nationales, Geoffray's repertory), the list of French officers of 1746 (British Library, Add. MS 29674), Carrigan's extracts (St Kieran's College) for Patrick and Mary Wading, and the date of 20 or 21 April 1691 (Harleian MS 7545).

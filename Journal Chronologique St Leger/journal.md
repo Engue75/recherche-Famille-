@@ -395,3 +395,19 @@ Correction · Fichiers : blason.svg, blason.jpg, carte.html, EXIL.md, README.md,
 
 > [!NOTE]
 > Les archives françaises du XVIIIe siècle écrivent le nom de plusieurs façons (« St Leger », « Saint-Léger »). Pour chercher dans les catalogues, essayer les deux graphies.
+
+### Les pistes ouvertes, reprises une à une : Patrick, les Sweetman, 1691, Seton, la carte de Petty
+
+Découverte, Correction, Piste · Fichiers : HISTOIRE.md §4.3, §4.6 ; EXIL.md §3.3, §5 ; sources/petty-1657/
+
+- [FAIT] Patrick St Leger, greffier de la Couronne du comté, fils de James de Ballyfinnan, meurt le 21 février 1608, époux de Margaret Shee (Carrigan, vol. 3, p. 202). [HYPOTHÈSE forte] C'est le « Patric' Sentleger de Kilken' » tenancier d'Edmund en 1607, et non un frère de George.
+- [FAIT] Rôle des foyers de Kilkenny, 1665 (Fewer, OKR 2001, lu) : George (4 foyers, Hightowne Ward), Patrick (10, North Ward), Anthony (2, The Butts), William (1, Kilcreen). Aucun testament ni Mary Wading dans Carrigan, Vicars ou Phillimore.
+- [FAIT] Le William Sweetman de 1621 est celui de Castle Eve, près de Callan. Sur la dalle de John Sweetman de Castle Eve (mort en 1605), l'écu parti porte « the fretty of the St. Legers » (Carrigan, vol. 3, p. 328) : indice d'une alliance, à interpréter.
+- [FAIT] Liste complète des proscrits de 1690-1696 (Carrigan, vol. 4, app. V, p. 403) : Geoffry « of Dizart », Patrick « of Tullaghene », Anthony de la ville, Geoffry et James de Newtown (21 avril 1691), Anthony fitz George (6 novembre 1696).
+- [FAIT] Jean-Bertin dans Seton et Arnot, *The Prisoners of the '45* (vol. III, n° 2954) : capitaine au Royal-Écossais, Inverness puis Marshalsea, libéré.
+- [FAIT] Carte de Petty (1657) en pleine résolution : à Lislonenn, maison à pignon et tour crénelée ; à Tullohaue, église et bâtiment rectangulaire sans créneaux.
+- [FAIT] Article d'Eileen McCracken sur les bois (OKR 1970) lu : chênaie de Desart au XVIIIe siècle, rien sur les St Leger.
+- Négatif : pas de fonds « Desart » à la NLI ; les papiers Cuffe (Grattan Bellew, MS 49,674) n'ont pas de bail détaillé avant 1701.
+
+> [!NOTE]
+> Restent hors ligne : l'arrêt de 1783 et les preuves de Louis-Justin (Archives nationales, répertoire Geoffray), la liste des officiers français de 1746 (British Library, Add. MS 29674), les extraits de Carrigan (St Kieran's College) pour Patrick et Mary Wading, et la date du 20 ou 21 avril 1691 (Harleian MS 7545).
