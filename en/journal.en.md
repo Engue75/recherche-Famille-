@@ -435,3 +435,12 @@ New document · Files: notes/2026-10-09-pistes-reprises.md, notes/Pistes-reprise
 
 > [!NOTE]
 > Desktop copy: "8 - Les pistes reprises une à une (9 octobre).pdf" (French only). The 1611, Kilseline and 1639 points will get a separate answer.
+
+### The second report completed with the Lodge deeds
+
+Update · Files: notes/2026-10-09-pistes-reprises.md, HISTOIRE.md §4.3
+
+- [FACT] Patent of 17 December 1607 (Lodge/2/205): "13 A. & ½ of great Country measure", a second confirmation of the 13½ acres. Deed of 20 July 1621: an enfeoffment to uses, not a will (Lodge/18/2769). "House & Castle on the south side of Callan" in the grant of 29 March 1639 (Lodge/6/268). Found by the "Journal Chronologique" session.
+
+> [!NOTE]
+> Report no. 8 on the Desktop is replaced by this completed version.

@@ -2,7 +2,7 @@ Padre, voici la suite du rapport du 7 octobre. Ta lettre « Mon Retour n°3 » m
 
 ## Les 13½ acres « grande mesure »
 
-Tu tiens « 131 acres » pour Tullaghanbroge. J'ai relu l'image du texte imprimé de 1826 (Repertorium), pour 1607 comme pour 1626, et elle porte « 13½ acr' magn' mensur' », c'est-à-dire treize acres et demie grande mesure. [FAIT] Le « 131 » ou le « 134 » vient d'une mauvaise lecture du « ½ » dans les copies numérisées de Carrigan et du Repertorium.
+Tu tiens « 131 acres » pour Tullaghanbroge. J'ai relu l'image du texte imprimé de 1826 (Repertorium), pour 1607 comme pour 1626, et elle porte « 13½ acr' magn' mensur' », c'est-à-dire treize acres et demie grande mesure. [FAIT] Le « 131 » ou le « 134 » vient d'une mauvaise lecture du « ½ » dans les copies numérisées de Carrigan et du Repertorium. Une seconde source, indépendante, le confirme : la lettre patente du 17 décembre 1607 qui renouvelle les titres d'Edmund (manuscrits de John Lodge, National Archives of Ireland, Lodge/2/205) écrit « 20 Mess. & 13 A. & ½ of great Country measure ». C'est sans doute la patente que tu dates de 1608. [FAIT]
 
 Cette lecture s'accorde avec les oncles. Ils comptent 90 à 120 acres ordinaires par acre grande mesure (Carrigan III, 387-388). Avec cette échelle, 13½ acres grande mesure font environ 1 200 à 1 600 acres pour Tullaghanbroge. Les 30 acres grande mesure d'Edmund en 1607 (13½ à Tullaghanbroge, 7½ à Lyslonyn, 6 à Derrin, 3 à Ballinemony) font alors environ 2 700 à 3 600 acres. Le Down Survey compte 1 839 acres pour les terres confisquées en 1653. [HYPOTHÈSE pour la conversion, qui dépend de la valeur de l'acre grande mesure]
 
@@ -28,9 +28,13 @@ Ma question : as-tu une copie ou une cote de la lettre de Carrigan de 1906 et de
 
 ## Le testament d'Edmund (20 juillet 1621)
 
-L'inquisition de 1626 (Repertorium, Kilkenny, Charles Ier n° 11) résume un acte du 20 juillet 1621. Par cet acte, Edmund remet ses biens à quatre fidéicommissaires : Michael Cowley de Rathestowne, William Sweetman de Castle Eve, Peter Roth de Rathely et Patrick Den de Ballycosust. Elle ne cite pas le texte de l'acte. [FAIT]
+L'inquisition de 1626 (Repertorium, Kilkenny, Charles Ier n° 11) résume un acte du 20 juillet 1621. Par cet acte, Edmund remet ses biens à quatre fidéicommissaires : Michael Cowley de Rathestowne, William Sweetman de Castle Eve, Peter Roth de Rathely et Patrick Den de Ballycosust. Elle ne cite pas le texte de l'acte. [FAIT] Les manuscrits de Lodge (Lodge/18/2769) précisent qu'il ne s'agit pas d'un testament : Edmund « enfeoffed Michael Cowley of Rathstone near Kilkenny Esqr & others in the Manor of Tullaghanbroge […] to certain Uses », c'est-à-dire qu'il a confié ses terres à des hommes de confiance pour qu'ils les gardent selon ses volontés. George paie ensuite une amende pour régulariser l'acte (vers 1627). [FAIT]
 
 Les originaux du Public Record Office de Dublin ont brûlé en 1922. La copie de 1907 que tu cites (John O'Hart Dewine) et la référence « 40 RC 5/4 p. 335-343 » désignent sans doute des transcriptions des Record Commissioners, conservées aux National Archives of Ireland. C'est là qu'il faut les demander. [À VÉRIFIER]
+
+## Le château de Callan
+
+Tu demandais d'où vient le « château et une maison à Callan ». [FAIT] En 1607, la patente ne donne à Edmund qu'« A House & Croft called Lectenhey in Callan, in ye South Street ». Le château apparaît dans l'acte royal accordé à George le 29 mars 1639 (Lodge/6/268) : « A House & Castle on the south side of Callan » et « A Croft in Callan, called Lectankey ». Ce même acte érige Tullaghanbroge en manoir, avec droit de tenir cour. C'est sans doute de là que vient la mention de 1641. La session de recherche t'en enverra la transcription complète, avec l'accord de 1611 avec le comte d'Ormond.
 
 ## Les Sweetman de Castle Eve
 
@@ -87,7 +91,7 @@ Jean-Bertin figure dans Seton et Arnot, *The Prisoners of the '45* (1929), vol. 
 2. Quelle est la source des oncles pour le nom Sweetman d'Élisabeth ?
 3. Quel est le texte exact de la p. 304 sur le château de Cill Feichin, et de quelle carte de Petty parlent-ils (cote BnF, feuillet) ?
 
-La session de recherche traite en parallèle tes points sur l'accord de 1611 avec le comte d'Ormond, sur « Kilseline » et sur l'acte de 1639 (château de Callan), et tu auras un retour séparé.
+La session de recherche traite en parallèle tes points sur l'accord de 1611 avec le comte d'Ormond et sur « Kilseline », avec la transcription complète de l'acte de 1639 : tu auras un retour séparé.
 
 ## Sources
 

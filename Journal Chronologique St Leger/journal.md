@@ -435,3 +435,12 @@ Nouveau document · Fichiers : notes/2026-10-09-pistes-reprises.md, notes/Pistes
 
 > [!NOTE]
 > Copie sur le Bureau : « 8 - Les pistes reprises une à une (9 octobre).pdf ». Les points 1611, Kilseline et 1639 feront l'objet d'un retour séparé.
+
+### Le second rapport complété par les actes de Lodge
+
+Mise à jour · Fichiers : notes/2026-10-09-pistes-reprises.md, HISTOIRE.md §4.3
+
+- [FAIT] Patente du 17 décembre 1607 (Lodge/2/205) : « 13 A. & ½ of great Country measure », seconde confirmation des 13½ acres. Acte du 20 juillet 1621 : inféodation à usages, pas un testament (Lodge/18/2769). « House & Castle on the south side of Callan » dans l'acte du 29 mars 1639 (Lodge/6/268). Relevés par la session « Journal Chronologique ».
+
+> [!NOTE]
+> Le rapport n° 8 sur le Bureau est remplacé par cette version complétée.
