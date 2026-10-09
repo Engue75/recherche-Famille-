@@ -444,3 +444,16 @@ Update · Files: notes/2026-10-09-pistes-reprises.md, HISTOIRE.md §4.3
 
 > [!NOTE]
 > Report no. 8 on the Desktop is replaced by this completed version.
+
+### The royal grants of 1607 and 1639, and the 1611 exchange with Ormond
+
+Discovery, Correction, Lead · Files: sources/lodge-patentes-1607-1639.md, HISTOIRE.md §4.7, SOURCES.md
+
+- [FACT] Grant to George of 29 March 1639 (NAI, John Lodge manuscripts, Lodge/6/268), found by Engue's father and read in full resolution on the [Virtual Record Treasury](https://virtualtreasury.ie/item/NAI-Lodge-6-268): the manor of Tullaghanbroge is created with its courts and free warren, "A House & Castle on the south side of Callan", and Killtullaghmaine appears. Date corrected: "10 April 1639" closes the previous entry.
+- [FACT] Grant to Edmund of 17 December 1607 (Lodge/2/205), after he surrendered his lands on the 9th: the full bounds in English, 30 acres great measure, and rents and grazing rights outside the estate, including Pontraght (Coontraght), "parcell of Ballimacka". This is the "1608 patent" of the family papers.
+- [FACT] 1611: two fines between Edmund and the Earl of Ormond, on 14 April, held at the NLI ([D. 3487](https://catalogue.nli.ie/Record/MS_UR_054404), Carlow; [D. 3488](https://catalogue.nli.ie/Record/MS_UR_054405), "Derrynestocke, etc."), not digitised.
+- [FACT] The Down Survey database gives George 16 townlands in 1641, including Coontraght, Ballybur and Muck Meadows, outside our outline.
+- "Kilseline": it is "Kibshelane" (Kilsheelan, Tipperary), in the next entry, a grant to Richard Butler.
+
+> [!NOTE]
+> [HYPOTHESIS] One acre great measure is worth about 40 ha (99 English acres), from the 30 acres of 1607 and the 1,840 acres of the Down Survey. Cowlishill still belongs to Ormond in 1641: the map does not change. To know what the 1611 fines transferred, a copy must be ordered from the NLI.

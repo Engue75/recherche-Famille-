@@ -444,3 +444,16 @@ Mise à jour · Fichiers : notes/2026-10-09-pistes-reprises.md, HISTOIRE.md §4.
 
 > [!NOTE]
 > Le rapport n° 8 sur le Bureau est remplacé par cette version complétée.
+
+### Les actes royaux de 1607 et 1639, et l'échange de 1611 avec Ormond
+
+Découverte, Correction, Piste · Fichiers : sources/lodge-patentes-1607-1639.md, HISTOIRE.md §4.7, SOURCES.md
+
+- [FAIT] Concession à George du 29 mars 1639 (NAI, manuscrits de John Lodge, Lodge/6/268), trouvée par le père d'Engue et lue en pleine résolution sur le [Virtual Record Treasury](https://virtualtreasury.ie/item/NAI-Lodge-6-268) : le manoir de Tullaghanbroge est érigé avec ses cours et sa garenne, « A House & Castle on the south side of Callan », et Killtullaghmaine apparaît. Correction de date : le « 10 April 1639 » ferme l'acte précédent.
+- [FAIT] Concession à Edmund du 17 décembre 1607 (Lodge/2/205), après la remise de ses terres le 9 : le bornage complet en anglais, 30 acres grande mesure, et des rentes et droits de pâture hors du domaine, dont Pontraght (Coontraght), « parcell of Ballimacka ». C'est la « patente de 1608 » des papiers de famille.
+- [FAIT] 1611 : deux fines entre Edmund et le comte d'Ormond, le 14 avril, conservées à la NLI ([D. 3487](https://catalogue.nli.ie/Record/MS_UR_054404), Carlow ; [D. 3488](https://catalogue.nli.ie/Record/MS_UR_054405), « Derrynestocke, etc. »), non numérisées.
+- [FAIT] La base du Down Survey donne 16 townlands à George en 1641, dont Coontraght, Ballybur et Muck Meadows, hors de notre tracé.
+- « Kilseline » : c'est « Kibshelane » (Kilsheelan, Tipperary), dans l'acte suivant, à Richard Butler.
+
+> [!NOTE]
+> [HYPOTHÈSE] Une acre grande mesure vaut environ 40 ha (99 acres anglaises), d'après les 30 acres de 1607 et les 1 840 acres du Down Survey. Cowlishill appartient encore à Ormond en 1641 : la carte ne change pas. Pour savoir ce que les fines de 1611 transfèrent, il faut en commander une copie à la NLI.
