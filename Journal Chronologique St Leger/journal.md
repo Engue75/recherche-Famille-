@@ -457,3 +457,13 @@ Découverte, Correction, Piste · Fichiers : sources/lodge-patentes-1607-1639.md
 
 > [!NOTE]
 > [HYPOTHÈSE] Une acre grande mesure vaut environ 40 ha (99 acres anglaises), d'après les 30 acres de 1607 et les 1 840 acres du Down Survey. Cowlishill appartient encore à Ormond en 1641 : la carte ne change pas. Pour savoir ce que les fines de 1611 transfèrent, il faut en commander une copie à la NLI.
+
+### Rapport au père : « Les actes de 1607, 1611 et 1639 »
+
+Nouveau document · Fichiers : notes/2026-10-09-actes-1607-1611-1639.md, notes/Actes-1607-1611-1639.pdf, notes/img/
+
+- Retour séparé de 6 pages sur ses mails du 9 octobre : l'acte de 1639 lu en entier (date corrigée au 29 mars), la patente d'Edmund de 1607 (bornage, Cowlishill voisin, rente sur Pontraght), les fines de 1611 à la NLI, « Kilseline » (Kibshelane, Tipperary) et les surfaces de sa carte (1 594 + 246 acres, environ 40 ha par acre grande mesure). Trois questions pour lui.
+- Pièces jointes de ses trois mails rangées dans « Pièces jointes / Mails avec Papa / 2026-10-09 … » ; pages complètes des actes de Lodge dans « Sources consultées pour la recherche ».
+
+> [!NOTE]
+> Copie sur le Bureau : « 9 - Les actes de 1607, 1611 et 1639 (9 octobre).pdf ». Brouillon de réponse préparé dans Gmail avec les rapports n° 8 et n° 9 ; il n'est pas envoyé, Engue décide.

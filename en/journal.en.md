@@ -457,3 +457,13 @@ Discovery, Correction, Lead · Files: sources/lodge-patentes-1607-1639.md, HISTO
 
 > [!NOTE]
 > [HYPOTHESIS] One acre great measure is worth about 40 ha (99 English acres), from the 30 acres of 1607 and the 1,840 acres of the Down Survey. Cowlishill still belongs to Ormond in 1641: the map does not change. To know what the 1611 fines transferred, a copy must be ordered from the NLI.
+
+### Report to the father: "The deeds of 1607, 1611 and 1639"
+
+New document · Files: notes/2026-10-09-actes-1607-1611-1639.md, notes/Actes-1607-1611-1639.pdf, notes/img/
+
+- A separate 6-page reply to his emails of 9 October: the 1639 grant read in full (date corrected to 29 March), Edmund's 1607 patent (bounds, Cowlishill a neighbour, rent from Pontraght), the 1611 fines at the NLI, "Kilseline" (Kibshelane, Tipperary) and the areas from his map (1,594 + 246 acres, about 40 ha per acre great measure). Three questions for him.
+- Attachments from his three emails filed in "Pièces jointes / Mails avec Papa / 2026-10-09 …"; full pages of the Lodge deeds in "Sources consultées pour la recherche".
+
+> [!NOTE]
+> Desktop copy: "9 - Les actes de 1607, 1611 et 1639 (9 octobre).pdf" (French only). Draft reply prepared in Gmail with reports no. 8 and no. 9; not sent, Engue decides.
