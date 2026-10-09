@@ -411,3 +411,18 @@ Discovery, Correction, Lead · Files: HISTOIRE.md §4.3, §4.6; EXIL.md §3.3, �
 
 > [!NOTE]
 > Still offline: the 1783 decree and Louis-Justin's proofs (Archives nationales, Geoffray's repertory), the list of French officers of 1746 (British Library, Add. MS 29674), Carrigan's extracts (St Kieran's College) for Patrick and Mary Wading, and the date of 20 or 21 April 1691 (Harleian MS 7545).
+
+## 2026-10-09
+
+### Second wave of research: the Sweetmans, the Tudor fiants, Glasgow, Kilkenny 1660-1700
+
+Discovery, Correction · Files: HISTOIRE.md §4.3, §4.6; EXIL.md §3.3
+
+- [FACT] Deed of 20 April 1604 (1638 inquisition on John Sweetman, baron of Erley): he conveys Erley and Castle Eve to "Edm' St. Leager" and three others. In 1621 William Sweetman is in turn a trustee for Edmund: the trust runs both ways.
+- Correction: the Newtown Erley slab is that of John Sweetman and Ellen Fanning; the St Leger fretty is in the wife's half, itself divided. [HYPOTHESIS] It comes through the Fanning family, not a direct Sweetman–St Leger marriage.
+- [FACT] Tudor fiants: Patrick St Leger of Tullaghanbroge pardoned in 1549, his wife Johanna Grace (1553), Edmund fitz Patrick (c. 1574), Oliver (1584), his sons Edmund, Thomas and Robert (1602), William "of Dirintoake" (1602-1603).
+- [FACT] Glasgow Jacobite officers database: "ST LEGER, Mathieu. Captain, Artillery, Picquets. K, Culloden" (source: *No Quarter Given*, 2001). The first public source, outside the family papers, for Mathieu's death at Culloden.
+- [FACT] Carrigan's appendix V re-read: Patrick "of Tullaghene" outlawed on 21 April 1691. Will of Lewis Bryan (proved 1671): "John St. Leger and Luke Archer" his nephews. "Michael St. Leger" admitted under the Articles of Limerick (Simms).
+
+> [!NOTE]
+> The father's answers ("Retour no. 3", 1611, 1639) are handled in parallel by the "Journal Chronologique" session. Point to explain to him: the printed edition does read 13½ great-measure acres (not 131), i.e. about 1,200 to 1,600 ordinary acres for Tullaghanbroge.

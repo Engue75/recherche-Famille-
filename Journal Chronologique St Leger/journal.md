@@ -411,3 +411,18 @@ Découverte, Correction, Piste · Fichiers : HISTOIRE.md §4.3, §4.6 ; EXIL.md 
 
 > [!NOTE]
 > Restent hors ligne : l'arrêt de 1783 et les preuves de Louis-Justin (Archives nationales, répertoire Geoffray), la liste des officiers français de 1746 (British Library, Add. MS 29674), les extraits de Carrigan (St Kieran's College) pour Patrick et Mary Wading, et la date du 20 ou 21 avril 1691 (Harleian MS 7545).
+
+## 2026-10-09
+
+### Deuxième vague de recherches : les Sweetman, les fiants Tudor, Glasgow, Kilkenny 1660-1700
+
+Découverte, Correction · Fichiers : HISTOIRE.md §4.3, §4.6 ; EXIL.md §3.3
+
+- [FAIT] Acte du 20 avril 1604 (inquisition de 1638 sur John Sweetman, baron d'Erley) : il remet Erley et Castle Eve à « Edm' St. Leager » et trois autres. En 1621, William Sweetman est à son tour fidéicommissaire d'Edmund : la confiance est réciproque.
+- Correction : la dalle de Newtown Erley est celle de John Sweetman et d'Ellen Fanning ; le fretté St Leger est dans la moitié de l'épouse, elle-même partagée. [HYPOTHÈSE] Il vient de la famille Fanning, pas d'un mariage Sweetman–St Leger direct.
+- [FAIT] Fiants Tudor : Patrick St Leger de Tullaghanbroge pardonné en 1549, sa femme Johanna Grace (1553), Edmund fitz Patrick (vers 1574), Oliver (1584), ses fils Edmund, Thomas et Robert (1602), William « of Dirintoake » (1602-1603).
+- [FAIT] Base des officiers jacobites de Glasgow : « ST LEGER, Mathieu. Captain, Artillery, Picquets. K, Culloden » (source : *No Quarter Given*, 2001). Première source publique, hors papiers de famille, sur la mort de Mathieu à Culloden.
+- [FAIT] Appendice V de Carrigan relu : Patrick « of Tullaghene » est proscrit le 21 avril 1691. Testament de Lewis Bryan (prouvé en 1671) : « John St. Leger and Luke Archer » ses neveux. « Michael St. Leger » admis aux articles de Limerick (Simms).
+
+> [!NOTE]
+> Les réponses du père (« Retour n° 3 », 1611, 1639) sont traitées en parallèle par la session « Journal Chronologique ». Point à lui expliquer : l'édition imprimée porte bien 13½ acres grande mesure (et non 131), ce qui donne environ 1 200 à 1 600 acres ordinaires pour Tullaghanbroge.
