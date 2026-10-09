@@ -466,4 +466,4 @@ New document · Files: notes/2026-10-09-actes-1607-1611-1639.md, notes/Actes-160
 - Attachments from his three emails filed in "Pièces jointes / Mails avec Papa / 2026-10-09 …"; full pages of the Lodge deeds in "Sources consultées pour la recherche".
 
 > [!NOTE]
-> Desktop copy: "9 - Les actes de 1607, 1611 et 1639 (9 octobre).pdf" (French only). Draft reply prepared in Gmail with reports no. 8 and no. 9; not sent, Engue decides.
+> Desktop copy: "9 - Les actes de 1607, 1611 et 1639 (9 octobre).pdf" (French only). Reply sent to the father on 9 October at 6:18 pm, with reports no. 8 and no. 9 attached, with Engue's approval.

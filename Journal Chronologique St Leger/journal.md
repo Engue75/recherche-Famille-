@@ -466,4 +466,4 @@ Nouveau document · Fichiers : notes/2026-10-09-actes-1607-1611-1639.md, notes/A
 - Pièces jointes de ses trois mails rangées dans « Pièces jointes / Mails avec Papa / 2026-10-09 … » ; pages complètes des actes de Lodge dans « Sources consultées pour la recherche ».
 
 > [!NOTE]
-> Copie sur le Bureau : « 9 - Les actes de 1607, 1611 et 1639 (9 octobre).pdf ». Brouillon de réponse préparé dans Gmail avec les rapports n° 8 et n° 9 ; il n'est pas envoyé, Engue décide.
+> Copie sur le Bureau : « 9 - Les actes de 1607, 1611 et 1639 (9 octobre).pdf ». Réponse envoyée au père le 9 octobre à 18 h 18, avec les rapports n° 8 et n° 9 en pièces jointes, sur l'accord d'Engue.
