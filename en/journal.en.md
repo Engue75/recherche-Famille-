@@ -426,3 +426,12 @@ Discovery, Correction · Files: HISTOIRE.md §4.3, §4.6; EXIL.md §3.3
 
 > [!NOTE]
 > The father's answers ("Retour no. 3", 1611, 1639) are handled in parallel by the "Journal Chronologique" session. Point to explain to him: the printed edition does read 13½ great-measure acres (not 131), i.e. about 1,200 to 1,600 ordinary acres for Tullaghanbroge.
+
+### Report for Engue's father: "The leads taken one by one"
+
+New document · Files: notes/2026-10-09-pistes-reprises.md, notes/Pistes-reprises-9-octobre.pdf
+
+- A 6-page report answering "Retour no. 3": the 13½ acres (1626 extract), Patrick of 1607, Patrick and Anthony in 1665, the 1621 deed, the Sweetmans (1604, slab corrected), the Petty map, Mathieu at Culloden (Glasgow, Seton), and three questions.
+
+> [!NOTE]
+> Desktop copy: "8 - Les pistes reprises une à une (9 octobre).pdf" (French only). The 1611, Kilseline and 1639 points will get a separate answer.

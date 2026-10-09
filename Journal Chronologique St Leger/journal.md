@@ -426,3 +426,12 @@ Découverte, Correction · Fichiers : HISTOIRE.md §4.3, §4.6 ; EXIL.md §3.3
 
 > [!NOTE]
 > Les réponses du père (« Retour n° 3 », 1611, 1639) sont traitées en parallèle par la session « Journal Chronologique ». Point à lui expliquer : l'édition imprimée porte bien 13½ acres grande mesure (et non 131), ce qui donne environ 1 200 à 1 600 acres ordinaires pour Tullaghanbroge.
+
+### Rapport au père : « Les pistes reprises une à une »
+
+Nouveau document · Fichiers : notes/2026-10-09-pistes-reprises.md, notes/Pistes-reprises-9-octobre.pdf
+
+- Rapport de 6 pages en réponse au « Retour n° 3 » : les 13½ acres (extrait de 1626), Patrick de 1607, Patrick et Anthony en 1665, l'acte de 1621, les Sweetman (1604, dalle corrigée), la carte de Petty, Mathieu à Culloden (Glasgow, Seton), et trois questions.
+
+> [!NOTE]
+> Copie sur le Bureau : « 8 - Les pistes reprises une à une (9 octobre).pdf ». Les points 1611, Kilseline et 1639 feront l'objet d'un retour séparé.
