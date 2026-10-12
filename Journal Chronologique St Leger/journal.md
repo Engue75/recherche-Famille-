@@ -528,3 +528,14 @@ Piste · Fichiers : SOURCES.md §6.7, §6.8, EXIL.md §5
 
 > [!NOTE]
 > Rien de ce qui compte n'est en ligne : les articles de 1970-1972, les carnets de Carrigan et le volume de juin 1783 passent par des demandes écrites (rapport n° 10).
+
+### Rapport au père : « Terriers, Mooretown, Ossory et 1783 », et six demandes de copies
+
+Nouveau document · Fichiers : notes/2026-10-12-rapport-10.md, notes/Rapport-10-Terriers-Mooretown-Ossory-1783.pdf, notes/2026-10-12-demandes-copies.md, notes/pdf.sh
+
+- Rapport n° 10, 8 pages, illustré d'extraits du terrier et de la carte de Ballicallan : les « Terriers » et leurs symboles, les deux accords de 1611, Mooretown, Boly et le second Patrick, Sweetman et l'acte de 1621, les bonds d'Ossory, l'arrêt de 1783, la tombe St Leger–Comerford de Grove. Trois questions au père : les photos de l'acte de 1621 en grand, la source du retour des St Leger à Killaloe, l'étendue de la commande à la British Library (f. 17-22, ou seulement 17 et 20 à 22).
+- Six demandes rédigées, en anglais pour l'Irlande et Londres, en français pour Paris : NLI (fines D. 3487 et D. 3488, avec la remarque sur Loughill), British Library (Add MS 72872, f. 17-22), St Kieran's College par Bernie Kirwan (carnets de Carrigan), IGRS (*The Irish Genealogist*, 1970-1972), Archives nationales d'Irlande (index des bonds d'Ossory, transcription « 40 RC 5/4 » de l'acte de 1621), Archives nationales à Paris (MC/ET/LII/913, et le volume de janvier-juin 1783).
+- Nouveau script `notes/pdf.sh` : met en page un rapport au père, sur le Mac comme en session cloud.
+
+> [!NOTE]
+> Rien n'est envoyé : ni le rapport, ni les demandes, qui attendent l'accord d'Engue (la demande à la NLI est déjà approuvée par le père). Adresses marquées [À VÉRIFIER] à confirmer avant l'envoi. Sur le Mac : copier le rapport sur le Bureau sous « 10 - Terriers, Mooretown, Ossory et 1783 (12 octobre).pdf » et relancer ./journal.sh pour le PDF du journal.

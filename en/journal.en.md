@@ -528,3 +528,14 @@ Lead · Files: SOURCES.md §6.7, §6.8, EXIL.md §5
 
 > [!NOTE]
 > Nothing that matters is online: the 1970-1972 articles, Carrigan's notebooks and the June 1783 volume all go through written requests (report no. 10).
+
+### Report to the father: "Terriers, Mooretown, Ossory and 1783", and six copy requests
+
+New document · Files: notes/2026-10-12-rapport-10.md, notes/Rapport-10-Terriers-Mooretown-Ossory-1783.pdf, notes/2026-10-12-demandes-copies.md, notes/pdf.sh
+
+- Report no. 10, 8 pages, illustrated with extracts from the Ballicallan terrier and map: the "Terriers" and their symbols, the two 1611 fines, Mooretown, Boly and the second Patrick, Sweetman and the 1621 deed, the Ossory bonds, the 1783 decree, the St Leger–Comerford tomb at Grove. Three questions for the father: full-size photos of the 1621 deed, the source for the St Legers' return to Killaloe, the scope of the British Library order (ff. 17-22, or only 17 and 20 to 22).
+- Six requests drafted, in English for Ireland and London, in French for Paris: NLI (fines D. 3487 and D. 3488, with the note on Loughill), British Library (Add MS 72872, ff. 17-22), St Kieran's College through Bernie Kirwan (Carrigan's notebooks), IGRS (*The Irish Genealogist*, 1970-1972), National Archives of Ireland (Ossory bonds index, the "40 RC 5/4" transcript of the 1621 deed), Archives nationales in Paris (MC/ET/LII/913, and the January-June 1783 volume).
+- New script `notes/pdf.sh`: lays out a report to the father, on the Mac and in a cloud session alike.
+
+> [!NOTE]
+> Nothing has been sent: neither the report nor the requests, which await Engue's approval (the NLI request is already approved by the father). Addresses marked [TO BE VERIFIED] to be confirmed before sending. On the Mac: copy the report to the Desktop as "10 - Terriers, Mooretown, Ossory et 1783 (12 octobre).pdf" (French only) and rerun ./journal.sh for the journal PDF.
