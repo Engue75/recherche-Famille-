@@ -533,9 +533,21 @@ Lead · Files: SOURCES.md §6.7, §6.8, EXIL.md §5
 
 New document · Files: notes/2026-10-12-rapport-10.md, notes/Rapport-10-Terriers-Mooretown-Ossory-1783.pdf, notes/2026-10-12-demandes-copies.md, notes/pdf.sh
 
-- Report no. 10, 8 pages, illustrated with extracts from the Ballicallan terrier and map: the "Terriers" and their symbols, the two 1611 fines, Mooretown, Boly and the second Patrick, Sweetman and the 1621 deed, the Ossory bonds, the 1783 decree, the St Leger–Comerford tomb at Grove. Three questions for the father: full-size photos of the 1621 deed, the source for the St Legers' return to Killaloe, the scope of the British Library order (ff. 17-22, or only 17 and 20 to 22).
+- Report no. 10, illustrated with extracts from the Ballicallan terrier and map: the "Terriers" and their symbols, the two 1611 fines, Mooretown, Boly and the second Patrick, Sweetman and the 1621 deed, the Ossory bonds, the 1783 decree, the St Leger–Comerford tomb at Grove. Three questions for the father: full-size photos of the 1621 deed, the source for the St Legers' return to Killaloe, the scope of the British Library order (ff. 17-22, or only 17 and 20 to 22).
 - Six requests drafted, in English for Ireland and London, in French for Paris: NLI (fines D. 3487 and D. 3488, with the note on Loughill), British Library (Add MS 72872, ff. 17-22), St Kieran's College through Bernie Kirwan (Carrigan's notebooks), IGRS (*The Irish Genealogist*, 1970-1972), National Archives of Ireland (Ossory bonds index, the "40 RC 5/4" transcript of the 1621 deed), Archives nationales in Paris (MC/ET/LII/913, and the January-June 1783 volume).
 - New script `notes/pdf.sh`: lays out a report to the father, on the Mac and in a cloud session alike.
 
 > [!NOTE]
 > Nothing has been sent: neither the report nor the requests, which await Engue's approval (the NLI request is already approved by the father). Addresses marked [TO BE VERIFIED] to be confirmed before sending. On the Mac: copy the report to the Desktop as "10 - Terriers, Mooretown, Ossory et 1783 (12 octobre).pdf" (French only) and rerun ./journal.sh for the journal PDF.
+
+### Oliver's tomb at Grove, restored by a "Baron St Leger of Tallaghan" around 1968; the 1623 inquisition re-read
+
+Discovery · Files: HISTOIRE.md §4.3, §4.5, SITES.md (KK023-030003), EXIL.md §4, SOURCES.md §6.8, sources/inquisition-burnchurch-1623-repertorium-p162.jpg, notes/2026-10-12-rapport-10.md
+
+- [FACT] Margaret M. Phelan, "St. Leger-Comerford Tomb at Grove, near Grange, Co. Kilkenny", *Old Kilkenny Review* no. 21 (1969), pp. 86-88 ([PDF](https://kilkennyarchaeologicalsociety.ie/wp-content/uploads/2021/05/OKR1969-87-Margaret-M-Phelan-St-Leger-Comerford-Tomb-at-Grove-near-Grange-Co-Kilkenny.pdf)): the tomb of Oliver St Leger and Ellen Comerford (1597; the print says "1957") bears the Passion on its south side and the St Leger fretty on its west side (drawings by Mai McElroy, 1968).
+- [FACT] It "was recently restored and cleaned by the Baron St Leger of Tallaghan who is now the representative of the family living in Paris, and a member of the Kilkenny Archaeological Society". [HYPOTHESIS] A member of Engue's family: question put to the father.
+- [FACT] Other tombs cited: Anastatia St Leger and Rowland FitzGerald at Burnchurch (1544); Richard Comerford and Joanna St Leger at Kilree (1622). [TO BE VERIFIED] The article then reverses the names (Ballintee cross, Carrigan vol. 4, p. 40).
+- [FACT] Inquisition of 18 August 1623 re-read on the image ([view 162](https://archive.org/details/india.history.resource.77918/page/n162/mode/1up)): Patrick St Leger is jointly seised with the baron of Burnchurch of a castle, two mills and lands including "Bwolye al' Liffirgill"; all is conveyed by a fine to Michael Cowley and Peter Roth, Edmund's trustees in 1621.
+
+> [!NOTE]
+> Report no. 10 is completed accordingly (9 pages, four questions for the father). The 1623 inquisition does not date the seisin: Patrick is named in 1623, he may have acted earlier.

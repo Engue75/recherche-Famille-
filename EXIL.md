@@ -276,6 +276,8 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 
 Format : une page par photo, bien éclairée, ou des PDF, dans un dossier Google Drive partagé avec Engue (lisible depuis une session Claude) ou directement dans la conversation. L'écriture du XVIII<sup>e</sup> siècle se lit, mais pas parfaitement : chaque mot incertain sera signalé, et une transcription tapée reste plus sûre pour les pièces difficiles.
 
+**[FAIT] La famille et la tombe de Grove en 1968-1969 (ajout du 2026-10-12).** M. M. Phelan, *Old Kilkenny Review* n° 21 (1969), p. 88 ([PDF](https://kilkennyarchaeologicalsociety.ie/wp-content/uploads/2021/05/OKR1969-87-Margaret-M-Phelan-St-Leger-Comerford-Tomb-at-Grove-near-Grange-Co-Kilkenny.pdf)) : la tombe d'Oliver St Leger et d'Ellen Comerford à Grove « was recently restored and cleaned by the Baron St Leger of Tallaghan who is now the representative of the family living in Paris, and a member of the Kilkenny Archaeological Society » (travaux de Joseph Gargan). **[HYPOTHÈSE]** C'est un membre de la famille d'Engue, qui portait alors le titre « de Tallaghan » : question posée au père (rapport n° 10). C'est le second témoin publié, après le pedigree de 1905 chez Carrigan (§3.2), d'un St Leger de Paris qui se dit représentant de la famille.
+
 **Projet du père d'Engue** : un récit chronologique de la filiation de 1600 à 1790, plus lisible que la « Bible », limité aux branches du comté de Kilkenny (la branche aînée et trois cadettes), replacé dans son contexte, et qui donne leur place aux femmes. Les alliances avec les familles catholiques de Kilkenny (Rothe, Shee, Archer, Sweetman, Comerford, Langton…) sont un fil possible : voir déjà [`HISTOIRE.md`](HISTOIRE.md) §4.5 pour les Comerford.
 
 ---
