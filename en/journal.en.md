@@ -467,3 +467,64 @@ New document · Files: notes/2026-10-09-actes-1607-1611-1639.md, notes/Actes-160
 
 > [!NOTE]
 > Desktop copy: "9 - Les actes de 1607, 1611 et 1639 (9 octobre).pdf" (French only). Reply sent to the father on 9 October at 6:18 pm, with reports no. 8 and no. 9 attached, with Engue's approval.
+
+## 2026-10-12
+
+### The father's replies of 11 and 12 October: the 1611 fines, Mooretown, Boly, the 1621 deed
+
+Lead · Files: HISTOIRE.md §4.7, EXIL.md §3.0, sources/lodge-patentes-1607-1639.md §5
+
+- [FACT] The uncles' transcription ("Bible", pp. 305-306) of the two fines of 14 April 1611: it is an exchange. Edmund gives up to the Earl of Ormond and his trustees Loghill, Ballyosker, Castellmarrig and Rosseconnell (6,300 acres); the Earl gives up to him his rights over 360 acres "at Dyrrintoicke, the two Ballynemonies and Mooretown". Each party pays a hundred marks.
+- [TO BE VERIFIED] The uncles' notes: Mooretown would be Cooleshill; the land left blank in 1607 for Patrick's crofts would be Boly ("Patrick Saint Leger of Boly", 1617); Elizabeth, Edmund's wife, would be a daughter of George Sweetman, executed in 1583 (after O'Hart).
+- [TO BE VERIFIED] According to the father, the deed of 20 July 1621 is George's marriage settlement with "Megge" (Margaret) Rothe, and Kilseline appears in it. Jean-Bertin reached Scotland as a lieutenant and Charles Edward made him a captain on the spot.
+- The father approves the copy request to the NLI (11 October), drops the parcel overlay and asks for four searches: Petty's "Terriers", Mooretown and Kilseline, the "Ossory Administration Bonds", the 1783 decree.
+
+> [!NOTE]
+> Attachments from his emails (annotated reports no. 8 and no. 9, the Crannagh map, photos of the Bible) to be filed on the Mac in "Pièces jointes / Mails avec Papa". The photos of the 1621 deed arrived only as thumbnails: full-size copies requested.
+
+### The Ballicallan and Tullohan terrier, and the symbols on Petty's maps
+
+Discovery, Correction · Files: HISTOIRE.md §5.1, §7.3, SOURCES.md §2.1, notes/img/
+
+- [FACT] The Down Survey server still holds, outside its menu, the parish maps and terriers (1786 copies, NLI). For Crannagh: "The Parrish of Ballicallan part of Tullohan and part of Killalooe Parrishes lyeing together", surveyed in 1655 ([terrier](https://www.downsurvey.ie/down-survey-of-ireland-data-prep/data/output/maps/04-Terrier/Kilkenny/Cranagh/Ballicallan%20and%20Tullohan%20t/ImageProperties.xml)).
+- [FACT] Rows E and F: the Countess of Ormond holds "Ballikeife and Kilballikeife" (831 acres) and "Cooleshilmoore in the Parrish of Killaloe" (234 acres), as in the BSD (folio 202). "A very Spacious House at Ballykeife": on the map, a crenellated tower inside a large hatched enclosure (a *bawn*).
+- [FACT] Nine Crannagh maps compared with their terriers: a cross on a gable marks a church, a crenellated tower a castle, a small gabled rectangle a house. No castle is called "ruinous". [HYPOTHESIS] The drawing does not show a building's condition: the unbattlemented rectangle at Tullohane does not mean "in ruins".
+- Correction: the file said "no terrier for Shillelogher". [FACT] (from the catalogue entry) It exists but is not online: Draper's terrier (1657), with "Tullahane" and "Killalow", British Library, Add MS 72872, ff. 17-22, not digitised.
+
+> [!NOTE]
+> The parcel overlay is dropped, at the father's request. Caveat: the Crannagh maps are by the Greenes and Dalton, the Shillelogher map by Draper; their conventions may differ.
+
+### Mooretown and Kilseline not found; Kilsheelan withdrawn
+
+Correction · Files: HISTOIRE.md §4.7, sources/lodge-patentes-1607-1639.md §4
+
+- [NEGATIVE FACT] No Mooretown in Co. Kilkenny: not among the 3,072 townlands, nor the county's 1,535 townlands in the Down Survey database, nor in the 1826 *Repertorium*. Cooleshillmore (today Cooleeshal) belongs to the Ormonds in 1641 and 1670; Cooleshillbeg, 14 km to the north (Odagh parish), is a namesake.
+- [HYPOTHESIS] Mooretown comes from a reading of "Coolechill more", or from the "magna mora" of the 1607 bounds (Ballykeefe Bog), or stands for Killtullaghmaine, which holds the same place in the 1639 list.
+- Correction of the 9 October entry: "Kilseline" is not "Kibshelane" (Kilsheelan, Tipperary). According to the father, it appears in the 1621 deed. [NEGATIVE FACT] No Kilseline, Kilsellan or Kilshelan in Co. Kilkenny (townlands, Down Survey, *Repertorium*, Carrigan).
+
+> [!NOTE]
+> logainm.ie (CAPTCHA) was not consulted. Only the copy of fine D. 3488 and the text of the 1621 deed will settle it.
+
+### The Odogh lands (1317-1550) and a second Patrick, in the NLI "Sources" database
+
+Discovery, Lead · Files: HISTOIRE.md §4.3, §4.5, §4.7, SOURCES.md §6.8
+
+- [FACT] The four manors given up in 1611 are St Leger lands in Odogh, in the north of the county: Rosconyll in 1317, "Leauvghyll, Balyesk, Castellemarge" in 1333, "the manor of Lewghill, Ballioskill" in 1428, leases from 1500 to 1537, a lawsuit of 1550 with Sir Bryan FitzPatrick "as to lands in Rosconell, Lawghyll and Ballyosker, Co. Kilkenny" ([search "Sentleger"](https://sources.nli.ie/Search/Results?lookfor=Sentleger&type=AllFields)).
+- [STRONG HYPOTHESIS] The "Leawghill, Hackettstown, Co. Carlow" of fine D. 3487 is a catalogue error: it is this Loughill in Kilkenny.
+- [FACT] A Patrick St Leger takes an oath as an officer of Ormond on 13 August 1608; a "P. St. Leger" receives a fine from Ormond on 20 November 1615; on 18 August 1623 (*Repertorium*, Kilkenny, James I, no. 41), a Patrick St Leger is a trustee of the baron of Burnchurch for lands including "Bwolye" (Booley). [HYPOTHESIS] Since Patrick the clerk of the Crown died on 21 February 1608 (Carrigan), this is a second Patrick, an adult by 1608.
+- [FACT] (from the catalogue entry) Lead: "St. Leger - Comerford tomb at Grove, near Grange, Co. Kilkenny", *Old Kilkenny Review* no. 21 (1969), pp. 86-88.
+
+> [!NOTE]
+> The database's detailed records are protected against robots: their text was read in the results pages. The 1623 entry needs re-reading on the *Repertorium* image. The 1969 article remains to be read (Kilkenny Archaeological Society website down that day).
+
+### The "Ossory Administration Bonds" and the decree of 21 June 1783
+
+Lead · Files: SOURCES.md §6.7, §6.8, EXIL.md §5
+
+- [FACT] The Ossory bonds burned in 1922; the 1660-1857 index survived (microfilm at the NLI and NAI). Partial transcription: Hilary Walsh, "Ossory and Leighlin Administration Bonds", *The Irish Genealogist*, vol. 4, no. 5 (1972), pp. 477-489. [HYPOTHESIS] This is the uncles' source.
+- [NEGATIVE FACT] (limited to what is online) Neither Anthony († 1667), nor Patrick († 1671), nor Lucia Langton, nor Mary Wading. Carrigan saw the bonds before 1922; his notebooks are at St Kieran's College.
+- [FACT] At the Archives nationales, the War department's decrees for 1783 are described only for July-December (E 2597). Louis-Justin's probate inventory (28 April 1851) is in the Minutier central, MC/ET/LII/913.
+- Correction: Geoffray's index (1894) is online on [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k104830s), blocked from a cloud session. [HYPOTHESIS] The "Saint-Léger (Saint-Omer), 1787" of La Roque and Barthélemy (1867) is Maurice.
+
+> [!NOTE]
+> Nothing that matters is online: the 1970-1972 articles, Carrigan's notebooks and the June 1783 volume all go through written requests (report no. 10).

@@ -76,9 +76,11 @@ L'entrée suivante (licence à Robert Fanyng de Ballyhogan pour Edward Denn) est
 - Par rapport à 1607 : la maison de Callan devient « House & Castle » ; **Killtullaghmaine** apparaît (absent en 1607 ; une rente de 21 s. « sur Kiltullaghmaine » en 1626 d'après le *Repertorium*) ; le manoir reçoit ses cours (« Courts Baron & Leet ») et la garenne.
 - « Lislougon » et « Coolefocke » sont sans doute des fautes de copie de Lodge pour Lislonyn et Cowloppoge.
 
-## 4. « Kibshelane » (Kilseline ?) : l'entrée suivante, même page
+## 4. « Kibshelane » : l'entrée suivante, même page (sans rapport avec Kilseline)
 
 Entrée suivant celle de George (Lodge, vol. VI, p. 227), « A Grant (in virtue of the said Commission, & for the Fine of 6. 19. 6.) to Richard Butler, Gent, of The Manor, Castle, Town Lands, & Court Baron of Ballibo[…] », baronnie d'Iffa & Offa, comté de Tipperary : « Two Acres of the great Country Measure in Kibshelane ». **[HYPOTHÈSE]** Kilsheelan, village de la baronnie d'Iffa and Offa East (Tipperary). Sans rapport avec les terres St Leger.
+
+**Correction du 2026-10-12.** Le rapprochement avec le « Kilseline » des papiers de famille est retiré : d'après le père d'Engue, Kilseline figure dans l'acte d'Edmund du 20 juillet 1621 (« Bible »), pas dans cette entrée. **[FAIT négatif]** Aucun Kilseline, Kilsellan ni Kilshelan dans le comté de Kilkenny (townlands, base du Down Survey, *Repertorium* de 1826, Carrigan). Il faut le texte de l'acte de 1621 : photos de la Bible en grand, et la transcription citée par les oncles, « 40 RC 5/4 p. 335-343 » (Archives nationales d'Irlande, demande n° 5 de `notes/2026-10-12-demandes-copies.md`).
 
 ## 5. Les deux fines du 14 avril 1611 (National Library of Ireland)
 
@@ -88,6 +90,8 @@ Notices du catalogue, citées mot pour mot (fonds Ormond, non numérisés, salle
 - **D. 3488** : « Fine levied between Edmond St. Leger and the Earl of Ormonde concerning the lands of Derrynestocke, etc. Co. Kilkenny, April 14, 1611. » ([notice](https://catalogue.nli.ie/Record/MS_UR_054405))
 
 Un *fine* (accord final) est un procès fictif qui sert à transférer ou confirmer un titre. Deux fines le même jour entre les mêmes parties ressemblent à un échange. **[À VÉRIFIER]** Ce que dit le texte : les notices ne donnent ni les surfaces ni le sens de la cession. Selon les oncles (« Bible », p. 305-306, cité par le père d'Engue le 2026-10-07), Edmund cède à Ormond des terres à Rosconnel et Ormond lui cède 360 acres « à Dyrrintoicke, aux deux Ballynemonies et ainsi qu'à Mooretown » ; le catalogue dit Carlow, pas Rosconnel.
+
+**Mise à jour du 2026-10-12** (transcription complète envoyée par le père le 11 octobre). Première fine : Edmund abandonne au comte et à ses hommes de confiance (John Evrard, Robert Rothe, Henry Shee, Richard Comerford) Loghill, Ballyosker alias Ballioskill, Castellmarrig alias Marketcastell et Rosseconnell, 6 300 acres, contre cent marcs. Seconde fine : le comte abandonne à Edmund ses droits et rentes sur les 360 acres, contre cent marcs. **[HYPOTHÈSE forte]** Le « Leawghill » de D. 3487 est le Loughill du pays d'Odogh (Kilkenny), voisin de Rosconnell et de Ballyouskill dans les actes St Leger de 1333 à 1550 (base « Sources » de la NLI), et non Hacketstown (Carlow). Détail : HISTOIRE.md §4.7.
 
 ## 6. Base du Down Survey : les terres attribuées à George et Patrick en 1641
 
