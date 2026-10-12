@@ -6,7 +6,12 @@
 # PDF : la même page ouverte avec « ?impression » (tout déplié, ordre chronologique, sommaire en tête).
 set -euo pipefail
 
-CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+# Mac : Google Chrome. Session cloud : Chromium de /opt/pw-browsers, pour la page web (exigée par le hook).
+# Le PDF y sort avec des polices de repli (IM Fell non chargée) : ne pas le committer, il se refait sur le Mac.
+if [ -n "${CHROME:-}" ]; then :
+elif [ -x "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" ]; then CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+else CHROME="$(ls -d /opt/pw-browsers/chromium-*/chrome-linux/chrome 2>/dev/null | head -1)"; fi
+[ -x "$CHROME" ] || { echo "Chrome introuvable (définir CHROME=…)" >&2; exit 1; }
 REPO="$(git rev-parse --show-toplevel)"
 LANGUE="${LANGUE:-fr}"
 if [ "$LANGUE" = en ]; then
@@ -20,7 +25,8 @@ TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
 npx --yes marked@12 --gfm -i "$SOURCE" -o "$TMP/corps.html"
-sips -Z 220 "$REPO/blason.jpg" --out "$TMP/blason.jpg" >/dev/null
+if command -v sips >/dev/null; then sips -Z 220 "$REPO/blason.jpg" --out "$TMP/blason.jpg" >/dev/null
+else python3 -c 'import sys; from PIL import Image; i=Image.open(sys.argv[1]); i.thumbnail((220,220)); i.save(sys.argv[2], quality=90)' "$REPO/blason.jpg" "$TMP/blason.jpg"; fi
 
 python3 - "$TMP/corps.html" "$TMP/blason.jpg" "$DOSSIER/$NOM.html" "$LANGUE" <<'PY'
 import base64, collections, datetime, json, re, sys
@@ -371,7 +377,7 @@ if '.remarque {' not in page:
 open(sortie, 'w', encoding='utf-8').write(page)
 PY
 
-"$CHROME" --headless=new --disable-gpu --no-pdf-header-footer --allow-file-access-from-files --virtual-time-budget=8000 \
+"$CHROME" --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer --allow-file-access-from-files --virtual-time-budget=8000 \
   --print-to-pdf="$DOSSIER/$NOM.pdf" "file://$DOSSIER/$NOM.html?impression" 2>/dev/null
 
 if [ -d "$(dirname "$BUREAU")" ]; then
