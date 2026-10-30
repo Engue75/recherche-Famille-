@@ -551,3 +551,18 @@ Découverte · Fichiers : HISTOIRE.md §4.3, §4.5, SITES.md (KK023-030003), EXI
 
 > [!NOTE]
 > Le rapport n° 10 est complété en conséquence (9 pages, quatre questions au père). L'enquête de 1623 ne date pas la saisine : Patrick est nommé en 1623, il a pu agir plus tôt.
+
+## 2026-10-30
+
+### La carte ouvre directement la carte de Petty, et la carte de paroisse de Ballicallan
+
+Carte, Correction · Fichiers : carte.html, en/carte-ui-en.json, en/carte-en.html, hors-ligne/carte-hors-ligne.html, en/carte-offline-en.html, HISTOIRE.md §5.1, SOURCES.md §2.1, CLAUDE.md
+
+- Demande du père (message du 30 octobre) : le lien vers la carte de Petty menait à l'accueil du Down Survey, et il fallait chercher longtemps la bonne carte.
+- [FAIT] Le site accepte un lien direct : `?c=Kilkenny&bm=Sheelogher` ouvre la carte de la baronnie de Shillelogher sans aucun clic (vérifié dans un navigateur). Dans « Cartes anciennes », le lien s'appelle désormais « Carte de Petty (Down Survey), 1657 » et y mène directement.
+- Nouveau lien juste dessous : la carte de paroisse de Ballicallan et Tullohan (1655, copie de 1786), avec son terrier, où Ballykeefe et Cooleshill sont à la comtesse d'Ormond en 1641.
+- Correction de l'entrée du 12 octobre : les cartes de paroisse et les terriers ne sont pas hors du menu du site ; ils s'ouvrent en choisissant la paroisse dans la liste « Parish ».
+- Versions anglaise et hors ligne refaites. Le père demande aussi les documents en anglais pour Leslie : ils existent depuis le 6 octobre (en/), et sont envoyés à Engue.
+
+> [!NOTE]
+> La mise en ligne se fait depuis le Mac (./deploy.sh) : la session cloud n'a pas Railway. Recopier ensuite les cartes hors ligne sur le Bureau (« Cartes » et « English version »).

@@ -551,3 +551,18 @@ Discovery · Files: HISTOIRE.md §4.3, §4.5, SITES.md (KK023-030003), EXIL.md �
 
 > [!NOTE]
 > Report no. 10 is completed accordingly (9 pages, four questions for the father). The 1623 inquisition does not date the seisin: Patrick is named in 1623, he may have acted earlier.
+
+## 2026-10-30
+
+### The map opens Petty's map directly, and the Ballicallan parish map
+
+Map, Correction · Files: carte.html, en/carte-ui-en.json, en/carte-en.html, hors-ligne/carte-hors-ligne.html, en/carte-offline-en.html, HISTOIRE.md §5.1, SOURCES.md §2.1, CLAUDE.md
+
+- The father's request (message of 30 October): the link to Petty's map led to the Down Survey home page, and finding the right map took a long time.
+- [FACT] The site accepts a direct link: `?c=Kilkenny&bm=Sheelogher` opens the map of the barony of Shillelogher without a single click (checked in a browser). Under "Old maps", the link is now called "Petty's map (Down Survey), 1657" and goes straight there.
+- New link just below: the parish map of Ballicallan and Tullohan (1655, 1786 copy), with its terrier, where Ballykeefe and Cooleshill belong to the Countess of Ormond in 1641.
+- Correction of the 12 October entry: the parish maps and terriers are not missing from the site's menu; they open when the parish is chosen in the "Parish" list.
+- English and offline versions rebuilt. The father also asks for the documents in English for Leslie: they have existed since 6 October (en/), and are sent to Engue.
+
+> [!NOTE]
+> Publishing is done from the Mac (./deploy.sh): the cloud session has no Railway. Then copy the offline maps to the Desktop again ("Cartes" and "English version").
