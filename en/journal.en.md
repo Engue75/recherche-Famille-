@@ -616,3 +616,15 @@ Discovery, Correction · Files: EXIL.md §3.7, SOURCES.md §6.9, notes/2026-11-1
 
 > [!NOTE]
 > No St Leger widow claims a jointure in 1700: nothing dates the deaths of 1691 to 1695. Report no. 11 completed (9 pages, five questions for the father). Next online lead: the 1703 book of sales, to find who bought Newtown.
+
+### The 1702-1703 sales: Newtown was not sold
+
+Discovery, Lead · Files: EXIL.md §3.7, SOURCES.md §6.9, notes/2026-11-13-rapport-11.md, notes/Rapport-11-Proscrits-rapparees-1691-1696.pdf
+
+- The 1703 book of sales (*Book of Postings and Sale*) is not digitised. Its enrolled sales are abstracted in the fifteenth report of the Irish Record Commission (1825), pp. 348-396, on archive.org.
+- [NEGATIVE FACT] No sale of Ballyfennow, Kilnebole, Fennerstown or of any estate of Geoffrey St Leger.
+- [FACT] The Archers sold: Coniger (Henry Archer) to Marmaduke Coghill, 9 June 1703; a house of William Archer, son of the late Luke Archer, to Stephen Sweet, 23 June 1703.
+- [HYPOTHESIS] Newtown remained unsold or was recovered by the family, which would explain Robert St Leger at Fennerstown in 1729.
+
+> [!NOTE]
+> The abstracts, drawn from Lodge's manuscripts, cover enrolled sales only. To learn how the family got Newtown back: the papers of the trustees of the forfeited estates, still to be located.

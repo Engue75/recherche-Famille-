@@ -616,3 +616,15 @@ Découverte, Correction · Fichiers : EXIL.md §3.7, SOURCES.md §6.9, notes/202
 
 > [!NOTE]
 > Aucune veuve St Leger ne réclame de douaire en 1700 : rien ne date les morts de 1691 à 1695. Rapport n° 11 complété (9 pages, cinq questions au père). Prochaine piste en ligne : le registre des ventes de 1703, pour savoir à qui Newtown a été vendue.
+
+### Les ventes de 1702-1703 : Newtown n'est pas vendue
+
+Découverte, Piste · Fichiers : EXIL.md §3.7, SOURCES.md §6.9, notes/2026-11-13-rapport-11.md, notes/Rapport-11-Proscrits-rapparees-1691-1696.pdf
+
+- Le registre des ventes de 1703 (*Book of Postings and Sale*) n'est pas numérisé. Ses ventes enregistrées sont résumées dans le quinzième rapport de la commission des archives irlandaises (1825), p. 348-396, sur archive.org.
+- [FAIT NÉGATIF] Aucune vente de Ballyfennow, Kilnebole, Fennerstown ou d'un bien de Geoffrey St Leger.
+- [FAIT] Les Archer vendus : Coniger (Henry Archer) à Marmaduke Coghill, 9 juin 1703 ; une maison de William Archer, fils de feu Luke Archer, à Stephen Sweet, 23 juin 1703.
+- [HYPOTHÈSE] Newtown est restée invendue ou a été récupérée par la famille, ce qui expliquerait Robert St Leger à Fennerstown en 1729.
+
+> [!NOTE]
+> Les résumés, tirés des manuscrits de Lodge, ne couvrent que les ventes enregistrées. Pour savoir comment la famille a retrouvé Newtown : les papiers des administrateurs des biens confisqués, à localiser.
