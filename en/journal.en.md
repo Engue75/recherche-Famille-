@@ -581,3 +581,12 @@ Discovery, Correction, Lead · Files: EXIL.md §3.7, SOURCES.md §6.9, notes/img
 
 > [!NOTE]
 > The family's hypothesis is not refuted, but nothing supports it: archival silence is expected for dispossessed Catholics. Leads: *Analecta Hibernica* no. 22 (Simms's lists, 1960), the original list at Kew (SP 63/355), the Chichester House claims, Murtagh 2026, and the family sources for the 1691 and 1695 dates.
+
+### Report to the father: "Outlaws, rapparees and disappearances"
+
+New document · Files: notes/2026-11-13-rapport-11.md, notes/Rapport-11-Proscrits-rapparees-1691-1696.pdf, notes/img/
+
+- Report no. 11, 6 pages: Simms's document (it is chapter 12 of *War and Politics in Ireland*), person by person from James to John, what the sources say about rapparees and the 1695 act, where proof could be found, how to read Simms's book (no free copy online; Google Books, inter-library loan), Cosgrave's book. Four questions for the father about his sources for the 1691 to 1695 dates.
+
+> [!NOTE]
+> Nothing has been sent. On the Mac: copy the report to the Desktop as "11 - Proscrits, rapparees et disparitions (13 novembre).pdf" (French only) and rerun ./journal.sh for the journal PDF.

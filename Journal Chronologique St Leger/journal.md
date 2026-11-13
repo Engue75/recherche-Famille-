@@ -581,3 +581,12 @@ Découverte, Correction, Piste · Fichiers : EXIL.md §3.7, SOURCES.md §6.9, no
 
 > [!NOTE]
 > L'hypothèse de la famille n'est pas réfutée, mais rien ne la soutient : le silence des archives est attendu pour des catholiques dépossédés. Pistes : *Analecta Hibernica* n° 22 (listes de Simms, 1960), l'original de la liste à Kew (SP 63/355), les réclamations de Chichester House, Murtagh 2026, et les sources familiales des dates de 1691 et 1695.
+
+### Rapport au père : « Proscrits, rapparees et disparitions »
+
+Nouveau document · Fichiers : notes/2026-11-13-rapport-11.md, notes/Rapport-11-Proscrits-rapparees-1691-1696.pdf, notes/img/
+
+- Rapport n° 11, 6 pages : le document de Simms (c'est le chapitre 12 de *War and Politics in Ireland*), personne par personne de James à John, ce que disent les sources sur les rapparees et la loi de 1695, où une preuve pourrait se trouver, comment lire le livre de Simms (pas de copie gratuite en ligne ; Google Books, prêt entre bibliothèques), le livre de Cosgrave. Quatre questions au père sur ses sources des dates de 1691 à 1695.
+
+> [!NOTE]
+> Rien n'est envoyé. Sur le Mac : copier le rapport sur le Bureau sous « 11 - Proscrits, rapparees et disparitions (13 novembre).pdf » et relancer ./journal.sh pour le PDF du journal.
