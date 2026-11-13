@@ -590,3 +590,16 @@ Nouveau document · Fichiers : notes/2026-11-13-rapport-11.md, notes/Rapport-11-
 
 > [!NOTE]
 > Rien n'est envoyé. Sur le Mac : copier le rapport sur le Bureau sous « 11 - Proscrits, rapparees et disparitions (13 novembre).pdf » et relancer ./journal.sh pour le PDF du journal.
+
+### Seconde recherche sur 1689-1703 : la charte de 1687, Robert de Newtown en 1729, et le livre de Murtagh reporté à 2027
+
+Découverte, Mise à jour, Piste · Fichiers : EXIL.md §3.7, SOURCES.md §6.9, notes/2026-11-13-rapport-11.md, notes/Rapport-11-Proscrits-rapparees-1691-1696.pdf, notes/2026-11-13-demande-murtagh.md
+
+- À la demande d'Engue, seconde recherche plus large : confiscations williamites, registres jacobites de Saint-Germain-en-Laye, papiers Stuart, *London Gazette*, livres et papiers du Trésor, catalogues de Kew et du Virtual Record Treasury, registre irlandais des actes.
+- [FAIT] Charte de Jacques II pour Kilkenny (1687) : « James St. Leger, merch. » et « Geoffry St. Leger, gent. » parmi les bourgeois du conseil catholique, avec des Knaresborough, des Ley et des Archer (Vallancey, 1786).
+- [FAIT] Sydney compte 4 000 proscrits en Irlande en octobre 1692, la plupart très pauvres ; 5 373 en 1699 : la proscription est une procédure de masse.
+- [FAIT] Le 30 mars 1729, Robert St Leger de Fennerstown (Newtown) épouse Elinor Ryan, de Cashel (registre des actes, mémoire n° 44049) : la branche de Newtown vit après 1695.
+- [FAIT NÉGATIF] Aucun St Leger de Kilkenny dans les autres sources fouillées. Le livre de Murtagh, attendu pour 2026, est annoncé pour mai 2027 ; un message à l'auteur est prêt.
+
+> [!NOTE]
+> Le rapport n° 11 est complété (7 pages). Deux sources en ligne restent bloquées depuis le cloud et sont à ouvrir dans un navigateur : les réclamations de Chichester House (1701) et le journal des communes d'Irlande, vol. 2 (Google Books). Rien n'est envoyé.

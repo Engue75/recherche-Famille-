@@ -590,3 +590,16 @@ New document · Files: notes/2026-11-13-rapport-11.md, notes/Rapport-11-Proscrit
 
 > [!NOTE]
 > Nothing has been sent. On the Mac: copy the report to the Desktop as "11 - Proscrits, rapparees et disparitions (13 novembre).pdf" (French only) and rerun ./journal.sh for the journal PDF.
+
+### Second search on 1689-1703: the 1687 charter, Robert of Newtown in 1729, and Murtagh's book postponed to 2027
+
+Discovery, Update, Lead · Files: EXIL.md §3.7, SOURCES.md §6.9, notes/2026-11-13-rapport-11.md, notes/Rapport-11-Proscrits-rapparees-1691-1696.pdf, notes/2026-11-13-demande-murtagh.md
+
+- At Engue's request, a second, wider search: Williamite forfeitures, the Jacobite registers of Saint-Germain-en-Laye, the Stuart Papers, the *London Gazette*, the Treasury books and papers, the catalogues of Kew and the Virtual Record Treasury, the Irish Registry of Deeds.
+- [FACT] James II's charter for Kilkenny (1687): "James St. Leger, merch." and "Geoffry St. Leger, gent." among the burgesses of the Catholic corporation, with Knaresboroughs, Leys and Archers (Vallancey, 1786).
+- [FACT] Sydney counts 4,000 outlaws in Ireland in October 1692, most of them very poor; 5,373 by 1699: outlawry was a mass procedure.
+- [FACT] On 30 March 1729, Robert St Leger of Fennerstown (Newtown) marries Elinor Ryan, of Cashel (Registry of Deeds, memorial no. 44049): the Newtown branch lives on after 1695.
+- [NEGATIVE FACT] No Kilkenny St Leger in the other sources searched. Murtagh's book, expected in 2026, is now announced for May 2027; a message to the author is ready.
+
+> [!NOTE]
+> Report no. 11 is completed (7 pages). Two online sources remain blocked from the cloud and must be opened in a browser: the Chichester House claims (1701) and the Irish Commons Journals, vol. 2 (Google Books). Nothing has been sent.

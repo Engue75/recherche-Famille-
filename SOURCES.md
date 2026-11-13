@@ -417,6 +417,13 @@ Résultats : EXIL.md §3.7 ; rapport `notes/2026-11-13-rapport-11.md`.
 | J. G. Simms, *War and Politics in Ireland 1649-1730* (1986 ; rééd. 2003, ISBN 9780826436092) | Ch. 12 = l'article de 1961 ; ch. 15-16 sur la paix et le traité de Limerick | archive.org `warpoliticsinire0000simm` réservé aux lecteurs handicapés ; Google Books en aperçu (`J_mhTDua9-kC`) ; 95 à 240 £ d'occasion | [FAIT] accès |
 | J. G. Simms, « Irish Jacobites », *Analecta Hibernica* n° 22 (1960) | Listes de proscrits avec dates et tribunaux | JSTOR (défi anti-robot) ; non vendu en ligne par l'IMC | non lu |
 | J. Cosgrave, *A Genuine History … of the Most Notorious Irish Highwaymen, Tories and Rapparees* (1747) | Aucun St Leger | archive.org `bim_eighteenth-century_a-genuine-history-of-the_cosgrave-j_1747` | [FAIT NÉGATIF] |
+| C. Vallancey, *Collectanea de rebus hibernicis*, vol. 2 (1786), p. 435-437 | Charte de Kilkenny de 1687 : James et Geoffry St Leger bourgeois, Knaresborough, Ley, Archer | archive.org `b28770481_0002` | [FAIT] |
+| *Calendar of Treasury Papers* 1557-1696 et 1697-1702 ; *Calendar of Treasury Books* vol. 9-12 | Nombre de proscrits (4 000 en 1692, 5 373 en 1699) ; les Brennan de Kilkenny ; aucun St Leger de Kilkenny | archive.org `calendaroftreasu0000vari_v0n8` ; [British History Online](https://www.british-history.ac.uk/cal-treasury-books/vol9), libre | [FAIT] |
+| Registry of Deeds Index Project (memorials depuis 1708) | Mémoire n° 44049 (1729), Robert St Leger de Fennerstown | [irishdeedsindex.net](https://irishdeedsindex.net/search/index.php), formulaire public | [FAIT] |
+| Virtual Record Treasury (API de recherche du site) | SP 63/355/7/A (liste de 1692, sans noms dans la notice) ; SP 63/345/159 (1663, Geoffrey de Newtown) | `by2022-prod.adaptcentre.ie/IR_REST_V2/webapi/doc_search` | [FAIT] |
+| Lart, *Parochial Registers of Saint Germain-en-Laye* (1910-1912) ; *Calendar of the Stuart Papers*, vol. 1 | Aucun St Leger avant 1713 ; « Miss Archer » (1702-1703) | archive.org `parochialregiste01sainuoft`, `02sainuoft`, `calendarofstuart01greauoft` | [FAIT] |
+| *A List of the Claims … Chichester-House* (1701) ; *Journals of the House of Commons of Ireland*, vol. 2 | Réclamations sur les biens confisqués ; pétitions 1692-1713 | Google Books `4GhZAAAAYAAJ` et `LMpOAQAAMAAJ`, consultables en entier mais bloqués par CAPTCHA depuis une session cloud : à ouvrir dans un navigateur | non lu |
+| H. Murtagh, *Regimental lineages and officer lists of the Irish Jacobite army* (Four Courts Press, ISBN 978-1-80151-173-5) | Environ 4 500 officiers, indexés | Annoncé pour mai 2027 (page de l'éditeur relue le 2026-11-13), 45 € | à paraître |
 
 ---
 
