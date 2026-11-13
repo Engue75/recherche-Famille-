@@ -566,3 +566,18 @@ Carte, Correction · Fichiers : carte.html, en/carte-ui-en.json, en/carte-en.htm
 
 > [!NOTE]
 > La mise en ligne se fait depuis le Mac (./deploy.sh) : la session cloud n'a pas Railway. Recopier ensuite les cartes hors ligne sur le Bureau (« Cartes » et « English version »).
+
+## 2026-11-13
+
+### 1691-1696 : aucune trace d'un St Leger rapparee, mais un enseigne St Leger arrêté à Kilkenny en 1692
+
+Découverte, Correction, Piste · Fichiers : EXIL.md §3.7, SOURCES.md §6.9, notes/img/2026-11-13-cspd-1693-kilkenny.jpg
+
+- Question du père (mail et messages du 12 novembre) : James et Michael de Newtown, Patrick et Geoffrey, Anthony et John disparaissent entre 1691 et 1695. Étaient-ils des rapparees, tués sans jugement ? Il envoie l'article de Simms (1961), une réponse de l'IA de Google et le livre de Cosgrave (1747).
+- [FAIT] La lettre du vicomte Sydney du 23 janvier 1693 (*Calendar of State Papers Domestic*, 1693, p. 15-17) ne nomme ni Patrick ni Geoffrey : pour Kilkenny, elle cite un « Ensign St. Leger » parmi sept officiers catholiques arrêtés en décembre 1692 par crainte d'un débarquement français, puis relâchés sous caution.
+- [FAIT] Anthony de la ville de Kilkenny a deux entrées de proscription (21 avril 1691, 6 novembre 1696), pas cinq ; Michael et John ne sont pas proscrits. Michael est admis au bénéfice du traité de Limerick (Simms, p. 19).
+- [FAIT NÉGATIF] Aucun St Leger rapparee, proclamé tory, tué ou exécuté dans les papiers d'État de 1689 à 1697, les manuscrits Ormonde, Carrigan, l'*Old Kilkenny Review* (1947-2016), le catalogue des proclamations de Steele ou Cosgrave.
+- [FAIT] La loi irlandaise de 1695 contre les tories et rapparees : condamnation pour haute trahison du tory proclamé qui ne se rend pas, jusqu'à 20 livres pour qui le prend ou le tue. Un « Antony St. Leger », bandit de grand chemin à Londres en 1690, est un homonyme sans lien.
+
+> [!NOTE]
+> L'hypothèse de la famille n'est pas réfutée, mais rien ne la soutient : le silence des archives est attendu pour des catholiques dépossédés. Pistes : *Analecta Hibernica* n° 22 (listes de Simms, 1960), l'original de la liste à Kew (SP 63/355), les réclamations de Chichester House, Murtagh 2026, et les sources familiales des dates de 1691 et 1695.

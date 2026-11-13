@@ -402,6 +402,22 @@ Accès testés le 2026-10-12 depuis une session cloud. Résultats : HISTOIRE.md 
 | M. M. Phelan, *Old Kilkenny Review* n° 21 (1969), p. 86-88 | « St. Leger-Comerford Tomb at Grove » : tombe d'Oliver et d'Ellen Comerford, fretté, restauration par « the Baron St Leger of Tallaghan » (notice NLI PS_UR_022825) | [PDF](https://kilkennyarchaeologicalsociety.ie/wp-content/uploads/2021/05/OKR1969-87-Margaret-M-Phelan-St-Leger-Comerford-Tomb-at-Grove-near-Grange-Co-Kilkenny.pdf) ; le site de la Kilkenny Archaeological Society répondait 500/508 le matin, 200 l'après-midi. Liste des PDF d'une année : `kilkennyarchaeologicalsociety.ie/old-kilkenny-review-AAAA/` | [FAIT] lu |
 | logainm.ie | Noms de lieux (Mooretown, Kilseline) | Défi Altcha (CAPTCHA) depuis une session cloud : non contourné | — |
 
+#### 6.9 Les sources de 1689-1697 du rapport n° 11 (ajout du 2026-11-13)
+
+Résultats : EXIL.md §3.7 ; rapport `notes/2026-11-13-rapport-11.md`.
+
+| Source | Contenu utile | Accès | Statut |
+|---|---|---|---|
+| *Calendar of State Papers Domestic*, William and Mary (1689-1697), 8 volumes | Lettre de Sydney du 23 janvier 1693 (« Ensign St. Leger », Kilkenny) ; rapparees pendus ou exécutés ; homonyme londonien | archive.org : `calendarofstatep01grea_2`, `02grea_1`, `03grea`, `04grea_0`, `05grea_0`, `01grea_3`, `02grea_2`, `03grea_0` ; recherche plein texte `inside.php` (donne la vue) | [FAIT] |
+| HMC, *Ormonde Manuscripts*, nouvelle série, vol. 6-8 | Rien sur les St Leger de Kilkenny ni sur des rapparees du comté dans les années 1690 | archive.org `calendarofmanusc06greauoft` à `08` | [FAIT NÉGATIF] |
+| G. Story, *Impartial History of the Wars of Ireland* (1691-1693) | Définition des rapparees ; pendaisons (Clonmel) | archive.org `impartialhistory00stor` | [FAIT] |
+| *Statutes at Large … Ireland*, vol. 3 (1786) | Loi de 1695 contre les tories et rapparees (7 Guillaume III, chap. 21) | archive.org `bim_eighteenth-century_public-general-acts-131_ireland_1786_3` (OCR médiocre) | [FAIT] |
+| R. Steele, *Tudor and Stuart Proclamations* (1910), vol. 1 (Angleterre) et 2 (Irlande) | Tories proclamés (aucun St Leger) ; n° 4054, bandits de grand chemin à Londres (1690) | archive.org `b24872763_0001`, `b24872763_0002` | [FAIT] |
+| J. G. Simms, « Kilkenny in the Jacobite War, 1689-91 », *Old Kilkenny Review* n° 13 (1961) | Proscriptions de 1691, « Michael St. Leger » admis au traité de Limerick | [PDF de la Kilkenny Archaeological Society](http://kilkennyarchaeologicalsociety.ie/wp-content/uploads/2021/02/OKR-1961-10-J-G-Simms-Kilkenny-in-the-Jacobite-War.pdf) ; les 800 PDF de l'*Old Kilkenny Review* (1947-2016) se téléchargent page par année | [FAIT] |
+| J. G. Simms, *War and Politics in Ireland 1649-1730* (1986 ; rééd. 2003, ISBN 9780826436092) | Ch. 12 = l'article de 1961 ; ch. 15-16 sur la paix et le traité de Limerick | archive.org `warpoliticsinire0000simm` réservé aux lecteurs handicapés ; Google Books en aperçu (`J_mhTDua9-kC`) ; 95 à 240 £ d'occasion | [FAIT] accès |
+| J. G. Simms, « Irish Jacobites », *Analecta Hibernica* n° 22 (1960) | Listes de proscrits avec dates et tribunaux | JSTOR (défi anti-robot) ; non vendu en ligne par l'IMC | non lu |
+| J. Cosgrave, *A Genuine History … of the Most Notorious Irish Highwaymen, Tories and Rapparees* (1747) | Aucun St Leger | archive.org `bim_eighteenth-century_a-genuine-history-of-the_cosgrave-j_1747` | [FAIT NÉGATIF] |
+
 ---
 
 ### 7. Folklore

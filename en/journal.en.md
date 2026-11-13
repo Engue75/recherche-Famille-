@@ -566,3 +566,18 @@ Map, Correction · Files: carte.html, en/carte-ui-en.json, en/carte-en.html, hor
 
 > [!NOTE]
 > Publishing is done from the Mac (./deploy.sh): the cloud session has no Railway. Then copy the offline maps to the Desktop again ("Cartes" and "English version").
+
+## 2026-11-13
+
+### 1691-1696: no trace of a St Leger rapparee, but an Ensign St Leger arrested in Kilkenny in 1692
+
+Discovery, Correction, Lead · Files: EXIL.md §3.7, SOURCES.md §6.9, notes/img/2026-11-13-cspd-1693-kilkenny.jpg
+
+- The father's question (email and messages of 12 November): James and Michael of Newtown, Patrick and Geoffrey, Anthony and John vanish between 1691 and 1695. Were they rapparees, killed without trial? He sends Simms's article (1961), a Google AI answer and Cosgrave's book (1747).
+- [FACT] Viscount Sydney's letter of 23 January 1693 (*Calendar of State Papers Domestic*, 1693, pp. 15-17) names neither Patrick nor Geoffrey: for Kilkenny it lists an "Ensign St. Leger" among seven Catholic officers arrested in December 1692 for fear of a French landing, then released on security.
+- [FACT] Anthony of the city of Kilkenny has two outlawry entries (21 April 1691, 6 November 1696), not five; Michael and John are not outlawed. Michael is admitted to the benefit of the Treaty of Limerick (Simms, p. 19).
+- [NEGATIVE FACT] No St Leger rapparee, proclaimed tory, killed or executed in the State Papers of 1689 to 1697, the Ormonde manuscripts, Carrigan, the *Old Kilkenny Review* (1947-2016), Steele's catalogue of proclamations or Cosgrave.
+- [FACT] The Irish act of 1695 against tories and rapparees: a proclaimed tory who does not surrender is convicted of high treason, and up to £20 goes to whoever takes or kills him. An "Antony St. Leger", a London highwayman in 1690, is an unrelated namesake.
+
+> [!NOTE]
+> The family's hypothesis is not refuted, but nothing supports it: archival silence is expected for dispossessed Catholics. Leads: *Analecta Hibernica* no. 22 (Simms's lists, 1960), the original list at Kew (SP 63/355), the Chichester House claims, Murtagh 2026, and the family sources for the 1691 and 1695 dates.
