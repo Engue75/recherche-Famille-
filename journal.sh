@@ -10,7 +10,7 @@ set -euo pipefail
 # Le PDF y sort avec des polices de repli (IM Fell non chargée) : ne pas le committer, il se refait sur le Mac.
 if [ -n "${CHROME:-}" ]; then :
 elif [ -x "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" ]; then CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-else CHROME="$(ls -d /opt/pw-browsers/chromium-*/chrome-linux/chrome 2>/dev/null | head -1)"; fi
+else CHROME="$(ls -d /opt/pw-browsers/chromium-*/chrome-linux*/chrome 2>/dev/null | head -1)"; fi
 [ -x "$CHROME" ] || { echo "Chrome introuvable (définir CHROME=…)" >&2; exit 1; }
 REPO="$(git rev-parse --show-toplevel)"
 LANGUE="${LANGUE:-fr}"
@@ -26,6 +26,7 @@ trap 'rm -rf "$TMP"' EXIT
 
 npx --yes marked@12 --gfm -i "$SOURCE" -o "$TMP/corps.html"
 if command -v sips >/dev/null; then sips -Z 220 "$REPO/blason.jpg" --out "$TMP/blason.jpg" >/dev/null
+elif command -v convert >/dev/null; then convert "$REPO/blason.jpg" -resize 220x220 "$TMP/blason.jpg"
 else python3 -c 'import sys; from PIL import Image; i=Image.open(sys.argv[1]); i.thumbnail((220,220)); i.save(sys.argv[2], quality=90)' "$REPO/blason.jpg" "$TMP/blason.jpg"; fi
 
 python3 - "$TMP/corps.html" "$TMP/blason.jpg" "$DOSSIER/$NOM.html" "$LANGUE" <<'PY'
