@@ -603,3 +603,16 @@ Discovery, Update, Lead · Files: EXIL.md §3.7, SOURCES.md §6.9, notes/2026-11
 
 > [!NOTE]
 > Report no. 11 is completed (7 pages). Two online sources remain blocked from the cloud and must be opened in a browser: the Chichester House claims (1701) and the Irish Commons Journals, vol. 2 (Google Books). Nothing has been sent.
+
+### The 1700 claims: Newtown forfeited from Geoffrey, and St Legers as witnesses in Kilkenny from 1660 to 1689
+
+Discovery, Correction · Files: EXIL.md §3.7, SOURCES.md §6.9, notes/2026-11-13-rapport-11.md, notes/Rapport-11-Proscrits-rapparees-1691-1696.pdf, notes/img/2026-11-13-chichester-*.jpg
+
+- Engue opens in his browser the list of claims at Chichester House (Dublin, 1701), blocked from the cloud, and searches "Leger", "Archer" and "Newtown". The ten "Leger" hits are re-read on his screenshots.
+- [FACT] P. 354: "Martin St. Leger" (deed of 4 April 1683) and "Ellen St. Leger, Wife of Geoffery St. Leger" (a third of the lands for her life, 24 April 1683) claim on "Ballyfennow, Kilnebole" (Newtown), late proprietor "Geoffery St. Leger"; witness "Law. St. Leger"; both claims dismissed.
+- [FACT] St Leger witnesses to Kilkenny deeds: George (1660, 1671/2, with John Knaresborough), Patrick (1672, with Peter Archer), Laurence (January 1684), Anthony (1685, 20 December 1689); John an arbitrator with James Bryan for Luke Archer's widow (November 1684).
+- Correction: Michael did not save Newtown, which was forfeited from his father; the family got it back before 1729 by unknown means.
+- [HYPOTHESIS] Ellen is the "Helena Knaresborough" of the 1777 pedigree; Geoffrey may still be alive in 1700 ("Wife", not "Widow"); Lawrence is Laurent, in Kilkenny in 1683-1684.
+
+> [!NOTE]
+> No St Leger widow claims a jointure in 1700: nothing dates the deaths of 1691 to 1695. Report no. 11 completed (9 pages, five questions for the father). Next online lead: the 1703 book of sales, to find who bought Newtown.

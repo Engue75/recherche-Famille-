@@ -603,3 +603,16 @@ Découverte, Mise à jour, Piste · Fichiers : EXIL.md §3.7, SOURCES.md §6.9, 
 
 > [!NOTE]
 > Le rapport n° 11 est complété (7 pages). Deux sources en ligne restent bloquées depuis le cloud et sont à ouvrir dans un navigateur : les réclamations de Chichester House (1701) et le journal des communes d'Irlande, vol. 2 (Google Books). Rien n'est envoyé.
+
+### Les réclamations de 1700 : Newtown confisquée sur Geoffrey, et les St Leger témoins à Kilkenny de 1660 à 1689
+
+Découverte, Correction · Fichiers : EXIL.md §3.7, SOURCES.md §6.9, notes/2026-11-13-rapport-11.md, notes/Rapport-11-Proscrits-rapparees-1691-1696.pdf, notes/img/2026-11-13-chichester-*.jpg
+
+- Engue ouvre dans son navigateur la liste des réclamations de Chichester House (Dublin, 1701), bloquée depuis le cloud, et cherche « Leger », « Archer » et « Newtown ». Les dix résultats « Leger » sont relus sur ses captures.
+- [FAIT] P. 354 : « Martin St. Leger » (acte du 4 avril 1683) et « Ellen St. Leger, Wife of Geoffery St. Leger » (un tiers des terres pour sa vie, 24 avril 1683) réclament sur « Ballyfennow, Kilnebole » (Newtown), ancien propriétaire « Geoffery St. Leger » ; témoin « Law. St. Leger » ; réclamations rejetées.
+- [FAIT] Témoins St Leger d'actes de Kilkenny : George (1660, 1671/2, avec John Knaresborough), Patrick (1672, avec Peter Archer), Laurence (janvier 1684), Anthony (1685, 20 décembre 1689) ; John arbitre avec James Bryan pour la veuve de Luke Archer (novembre 1684).
+- Correction : Michael n'a pas sauvé Newtown, confisquée sur son père ; la famille la retrouve avant 1729 par un moyen inconnu.
+- [HYPOTHÈSE] Ellen est l'« Helena Knaresborough » de la généalogie de 1777 ; Geoffrey vit peut-être encore en 1700 (« Wife », pas « Widow ») ; Lawrence est Laurent, à Kilkenny en 1683-1684.
+
+> [!NOTE]
+> Aucune veuve St Leger ne réclame de douaire en 1700 : rien ne date les morts de 1691 à 1695. Rapport n° 11 complété (9 pages, cinq questions au père). Prochaine piste en ligne : le registre des ventes de 1703, pour savoir à qui Newtown a été vendue.
