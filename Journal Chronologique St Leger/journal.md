@@ -642,3 +642,14 @@ Dossier · Fichiers : kit-recherche-familiale/, README.md, CLAUDE.md
 
 > [!NOTE]
 > Le passage en public se fait par Engue dans les réglages GitHub du dépôt (Settings → General → Danger Zone → Change visibility) : une session cloud de Claude n'a pas le droit de modifier ces réglages. Une fois public, des copies peuvent subsister même si le dépôt redevient privé.
+
+### La synthèse pointe sur le dépôt public
+
+Mise à jour · Fichiers : SYNTHESE.md, Grove-Tullaghanbrogue-St-Leger.pdf, en/SYNTHESE.en.md, en/Grove-Tullaghanbrogue-St-Leger.en.pdf, pdf.sh
+
+- La synthèse (française et anglaise) renvoie au dépôt public `Engue75/recherche-Famille-` au lieu de l'ancien dépôt privé « accès sur demande ». Les deux PDF sont régénérés.
+- `pdf.sh` marche maintenant aussi en session cloud (Chromium de `/opt/pw-browsers`).
+
+> [!NOTE]
+> Fabriqués dans le cloud, les PDF utilisent d'autres polices que sur le Mac et font 9 pages au lieu de 8. Relancer `./pdf.sh` et `en/pdf-en.sh` sur le Mac redonne la mise en page habituelle et met à jour les copies du Bureau.
+

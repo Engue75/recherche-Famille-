@@ -4,7 +4,9 @@
 # Réutilisable pour d'autres documents (versions anglaises : en/pdf-en.sh) : SRC, OUT, LANGUE, TITRE, SOUS_TITRE, BANDEAU, ALT.
 set -euo pipefail
 
-CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+CHROME="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
+# Session cloud : Chromium de /opt/pw-browsers (polices du Mac remplacées : Helvetica Neue → Liberation Sans).
+[ -x "$CHROME" ] || CHROME="$(ls -d /opt/pw-browsers/chromium-*/chrome-linux*/chrome 2>/dev/null | head -1)"
 REPO="$(git rev-parse --show-toplevel)"
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
@@ -69,6 +71,6 @@ EOF
 cat "$TMP/corps.html" >> "$TMP/synthese.html"
 echo '</body></html>' >> "$TMP/synthese.html"
 
-"$CHROME" --headless=new --disable-gpu --no-pdf-header-footer --allow-file-access-from-files --virtual-time-budget=8000 \
+"$CHROME" --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer --allow-file-access-from-files --virtual-time-budget=8000 \
   --print-to-pdf="$OUT" "file://$TMP/synthese.html" 2>/dev/null
 echo "PDF régénéré : $OUT"

@@ -189,4 +189,4 @@ Sites entered in the 1996 RMP are protected in the same way as Grove. Elsewhere,
 
 **To open in a browser (not consulted).** Landlords, areas and values in [Griffith's Valuation](https://www.askaboutireland.ie/griffith-valuation/) · OS Letters for Kilkenny (1839) · *Calendar of Ormond Deeds* · *Irish Fiants* · O'Kelly, *The place-names of County Kilkenny* (1969) · [Barry, *The Medieval Moated Sites of South-Eastern Ireland* (1977)](https://www.fulcrum.org/concern/monographs/gt54kp717).
 
-**Interactive map** of the monuments and place-names: [carte-grove-production.up.railway.app](https://carte-grove-production.up.railway.app). **Full file** (documents and data files): GitHub repository [Engue75/grove-tullaghanbrogue](https://github.com/Engue75/grove-tullaghanbrogue), private, access on request.
+**Interactive map** of the monuments and place-names: [carte-grove-production.up.railway.app](https://carte-grove-production.up.railway.app). **Full file** (documents and data files): public GitHub repository [Engue75/recherche-Famille-](https://github.com/Engue75/recherche-Famille-).

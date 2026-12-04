@@ -642,3 +642,14 @@ Folder · Files: kit-recherche-familiale/, README.md, CLAUDE.md
 
 > [!NOTE]
 > Engue makes the repository public in its GitHub settings (Settings → General → Danger Zone → Change visibility): a Claude cloud session is not allowed to change these settings. Once public, copies may remain even if the repository is made private again.
+
+### The summary points to the public repository
+
+Update · Files: SYNTHESE.md, Grove-Tullaghanbrogue-St-Leger.pdf, en/SYNTHESE.en.md, en/Grove-Tullaghanbrogue-St-Leger.en.pdf, pdf.sh
+
+- The summary (French and English) now links to the public repository `Engue75/recherche-Famille-` instead of the former private repository "access on request". Both PDFs are rebuilt.
+- `pdf.sh` now also works in a cloud session (Chromium from `/opt/pw-browsers`).
+
+> [!NOTE]
+> Built in the cloud, the PDFs use different fonts from the Mac and run to 9 pages instead of 8. Running `./pdf.sh` and `en/pdf-en.sh` on the Mac restores the usual layout and updates the Desktop copies.
+
