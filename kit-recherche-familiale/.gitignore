@@ -1,0 +1,7 @@
+# Fichiers de travail
+.DS_Store
+*.tmp
+__pycache__/
+# Téléchargements bruts et gros fichiers : à garder hors du dépôt
+telechargements/
+*.zip

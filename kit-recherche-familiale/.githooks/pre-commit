@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Toute découverte, correction ou nouveau document doit être consigné dans le journal (journal/journal.md).
+# Les fichiers du kit (guides, outils, agents, modèles) sont exemptés. Autre exception : SANS_JOURNAL=1 git commit …
+# À activer une fois par machine : git config core.hooksPath .githooks
+[ -n "${SANS_JOURNAL:-}" ] && exit 0
+
+staged=$(git diff --cached --name-only)
+recherche=$(printf '%s\n' "$staged" | grep -vE '^(README\.md|CLAUDE\.md|GUIDE\.md|METHODE\.md|SOURCES-ET-API\.md|famille\.conf|\.gitignore|\.claude/|\.githooks/|outils/|prompts/|modeles/|journal/)' | grep -v '^$' || true)
+
+if [ -n "$recherche" ] && ! printf '%s\n' "$staged" | grep -qx "journal/journal.md"; then
+  echo "Journal : ces changements n'y sont pas consignés :" >&2
+  printf '%s\n' "$recherche" | sed 's/^/  /' >&2
+  echo "Ajouter une entrée datée dans journal/journal.md, lancer outils/journal.sh, puis tout indexer." >&2
+  exit 1
+fi
+
+if printf '%s\n' "$staged" | grep -qx "journal/journal.md" && ! printf '%s\n' "$staged" | grep -qx "journal/journal.html"; then
+  echo "journal/journal.md a changé mais la page n'est pas régénérée : lancer outils/journal.sh et indexer journal/." >&2
+  exit 1
+fi

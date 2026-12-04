@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal de recherche Dupont</title>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --encre: #1f1b16; --papier: #f7f2e8; --carte: #fffdf8; --filet: #e3d8c4; --bord: #cfc3ac; --gris: #6f665a;
+    --azur: #16233f; --lien: #1a5fb4;
+    --or-fond: #fbf0d6; --or-bord: #c08a2c; --or-texte: #7a5310;
+    --titre: "IM Fell English", "Iowan Old Style", Palatino, Georgia, serif;
+    --titre-sc: "IM Fell English SC", "Iowan Old Style", Palatino, Georgia, serif;
+    --texte: "Iowan Old Style", Palatino, Georgia, serif;
+    --ui: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--papier); color: var(--encre); font: 17px/1.6 var(--texte); }
+  .page { max-width: 760px; margin: 0 auto; padding: 32px 16px 80px; }
+  header { display: flex; gap: 20px; align-items: center; margin-bottom: 18px; }
+  header img { width: 80px; height: auto; border-radius: 3px; box-shadow: 0 2px 8px rgba(60,40,10,.2); }
+  h1 { font: 400 2em/1.1 var(--titre-sc); color: var(--azur); margin: 0 0 6px; letter-spacing: .5px; }
+  .sous-titre { color: var(--gris); font-size: .95em; margin: 0; }
+  a { color: var(--lien); }
+
+  .outils { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; background: var(--papier); border-bottom: 1px solid var(--filet); }
+  .outils input { flex: 1 1 240px; min-width: 0; min-height: 42px; font: 1em var(--texte); color: var(--encre); padding: 8px 12px 8px 38px; border: 1px solid var(--bord); border-radius: 8px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236f665a' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m15.5 15.5 5 5'/%3E%3C/svg%3E") no-repeat 12px center / 17px; }
+  .outils input:focus { outline: 2px solid var(--lien); outline-offset: 1px; }
+  .bouton { min-height: 42px; padding: 0 14px; font: 600 .8em/1 var(--ui); color: var(--azur); background: var(--carte); border: 1px solid var(--bord); border-radius: 8px; cursor: pointer; }
+  .bouton:hover { border-color: var(--azur); background: #fff; }
+  .bouton:focus-visible, .filtre:focus-visible { outline: 2px solid var(--lien); outline-offset: 2px; }
+  .filtres { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
+  .filtre { min-height: 32px; padding: 0 11px; font: 600 .72em/1 var(--ui); letter-spacing: .3px; text-transform: uppercase; color: var(--gris); background: var(--carte); border: 1px solid var(--bord); border-radius: 999px; cursor: pointer; }
+  .filtre b { font-weight: 600; opacity: .65; margin-left: 2px; }
+  .filtre[aria-pressed="true"] { color: #fff; background: var(--azur); border-color: var(--azur); }
+  .f-decouverte[aria-pressed="true"] { background: #2f6f4e; border-color: #2f6f4e; } .f-correction[aria-pressed="true"] { background: #a63a2b; border-color: #a63a2b; }
+  .f-maj[aria-pressed="true"] { background: #5a6b80; border-color: #5a6b80; } .f-document[aria-pressed="true"] { background: #1a5fb4; border-color: #1a5fb4; }
+  .f-carte[aria-pressed="true"] { background: #0f766e; border-color: #0f766e; } .f-dossier[aria-pressed="true"] { background: #6b4fa3; border-color: #6b4fa3; }
+  .f-piste[aria-pressed="true"] { background: #8a5a12; border-color: #8a5a12; }
+  .legende { font-size: .82em; line-height: 2.1; color: var(--gris); margin: 6px 0 24px; }
+  .legende .cle { font: 400 1em/1 var(--titre-sc); letter-spacing: 1px; color: var(--or-texte); background: var(--or-fond); border-left: 4px solid var(--or-bord); padding: 3px 8px; }
+  .resultat { flex: 1 1 100%; font: 600 .85em var(--ui); color: var(--azur); margin: 2px 0 0; }
+  .resultat:empty { display: none; }
+
+  .jour { position: relative; border-left: 2px solid var(--filet); margin-left: 7px; padding-left: 24px; padding-bottom: 10px; }
+  .jour h2 { position: relative; display: flex; align-items: center; gap: 10px; font: 400 1.35em/1.2 var(--titre-sc); color: var(--azur); margin: 0 0 12px; padding-top: 6px; }
+  .jour h2::before { content: ""; position: absolute; left: -32px; top: 11px; width: 14px; height: 14px; border-radius: 50%; background: var(--azur); border: 3px solid var(--papier); }
+  .jour.dernier h2::before { background: var(--or-bord); }
+  .nouveau { font: 700 .5em/1 var(--ui); letter-spacing: .6px; text-transform: uppercase; color: #fff; background: var(--or-bord); padding: 4px 8px; border-radius: 999px; }
+  .entree { background: var(--carte); border: 1px solid var(--filet); border-radius: 8px; margin: 0 0 10px; }
+  .entree h3 { margin: 0; font: inherit; }
+  .tete { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 7px 12px; width: 100%; padding: 13px 46px 13px 18px; font: inherit; color: inherit; text-align: left; background: none; border: 0; border-radius: 8px; cursor: pointer; }
+  .tete:focus-visible { outline: 2px solid var(--lien); outline-offset: -2px; }
+  .tete::after { content: ""; position: absolute; right: 20px; top: 50%; width: 8px; height: 8px; border-right: 2px solid var(--gris); border-bottom: 2px solid var(--gris); transform: translateY(-75%) rotate(45deg); transition: transform .15s; }
+  .entree.ferme .tete::after { transform: translateY(-50%) rotate(-45deg); }
+  .titre { flex: 1 1 100%; font: 400 1.17em/1.3 var(--titre); color: var(--azur); }
+  .tete:hover .titre { text-decoration: underline; text-decoration-color: var(--bord); text-underline-offset: 4px; }
+  .types { display: flex; flex-wrap: wrap; gap: 5px; }
+  .type { font: 600 .64em/1 var(--ui); letter-spacing: .4px; text-transform: uppercase; padding: 4px 7px; border-radius: 3px; color: #fff; white-space: nowrap; }
+  .t-decouverte { background: #2f6f4e; } .t-correction { background: #a63a2b; } .t-maj { background: #5a6b80; }
+  .t-document { background: #1a5fb4; } .t-carte { background: #0f766e; } .t-dossier { background: #6b4fa3; } .t-piste { background: #8a5a12; }
+  .corps { padding: 14px 20px 18px; border-top: 1px solid var(--filet); }
+  .js .entree.ferme .corps { display: none; }
+  .corps p, .corps ul, .corps ol { margin: 0 0 10px; }
+  .corps ul, .corps ol { padding-left: 20px; }
+  .corps li { margin-bottom: 6px; }
+  .statut { font: 700 .66em/1 var(--ui); letter-spacing: .4px; padding: 3px 6px; border-radius: 3px; vertical-align: 2px; white-space: nowrap; }
+  .fait { background: #e3f1e8; color: #22603f; } .verifier { background: #fbe7e3; color: #9a3324; } .hypothese { background: #ece6f6; color: #5b3f8c; }
+  .remarque { background: var(--or-fond); border: 1px solid #ecd9ae; border-left: 5px solid var(--or-bord); border-radius: 4px; padding: 10px 14px 4px; margin: 14px 0 0; color: #3b2e17; font-size: .95em; }
+  .remarque .etiquette { font: 400 .85em/1 var(--titre-sc); letter-spacing: 1.5px; color: var(--or-texte); margin-bottom: 6px; text-transform: uppercase; }
+  .remarque p { margin: 0 0 8px; }
+  mark { background: #ffe28a; color: inherit; border-radius: 2px; padding: 0 1px; }
+  .sommaire-impression { display: none; }
+  .pied { color: var(--gris); font-size: .85em; margin-top: 30px; text-align: center; }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    header img { width: 60px; }
+    h1 { font-size: 1.55em; }
+    .jour { padding-left: 16px; }
+    .jour h2::before { left: -24px; }
+    .tete { padding: 12px 40px 12px 14px; }
+    .tete::after { right: 16px; }
+    .corps { padding: 12px 14px 16px; }
+  }
+  @page { size: A4; margin: 14mm 14mm; }
+  @media print {
+    body { background: #fff; font-size: 10pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { max-width: none; padding: 0; }
+    .outils, .filtres, .ecran, .nouveau, .pied, .tete::after { display: none !important; }
+    .js .entree.ferme .corps { display: block; }
+    .legende { margin-bottom: 10px; }
+    .sommaire-impression { display: block; break-after: page; }
+    .sommaire-impression h2 { font: 400 1.4em var(--titre-sc); color: var(--azur); margin: 10px 0 8px; }
+    .sommaire-impression > ol { list-style: none; padding: 0; margin: 0; }
+    .sommaire-impression > ol > li { display: grid; grid-template-columns: 9.5em 1fr; gap: 10px; padding: 5px 0; border-top: 1px solid var(--filet); break-inside: avoid; }
+    .sommaire-impression .date { font-weight: 600; color: var(--azur); }
+    .sommaire-impression ul { margin: 0; padding-left: 14px; }
+    .jour h2::before { border-color: #fff; }
+    .tete { padding: 10px 14px 4px; }
+    .corps { border-top: 0; padding-top: 6px; }
+    .entree { break-inside: avoid-page; }
+    .remarque { break-inside: avoid; }
+    h2, h3 { break-after: avoid; }
+  }
+</style></head><body><div class="page">
+<header>
+<div><h1>Journal de recherche Dupont</h1>
+<p class="sous-titre">Nom du lieu d'origine · période étudiée · 1 entrée · dernière mise à jour le 18 novembre 2026</p></div></header>
+<div class="outils" role="search">
+<input type="search" id="chercher" placeholder="Chercher un nom, un lieu, une année…" aria-label="Chercher dans le journal" autocomplete="off">
+<button type="button" class="bouton" id="ordre" hidden></button>
+<button type="button" class="bouton" id="tout" hidden></button>
+<p class="resultat" id="resultat" aria-live="polite"></p>
+</div>
+<div class="filtres" role="group" aria-label="Filtrer par type"><button type="button" class="filtre" data-type="" aria-pressed="true">Tout <b>1</b></button><button type="button" class="filtre f-dossier" data-type="dossier" aria-pressed="false">Dossier <b>1</b></button></div>
+<p class="legende"><span class="ecran">Cliquer sur un titre pour lire l'entrée.</span> <span class="statut fait">FAIT</span> vu dans la source <span class="statut verifier">À VÉRIFIER</span> plausible, non confirmé <span class="statut hypothese">HYPOTHÈSE</span> déduction sans source <span class="cle">Remarque</span> le point d'attention ou la piste suivante</p>
+<nav class="sommaire-impression"><h2>Sommaire</h2><ol><li><span class="date">18 novembre 2026</span><ul><li>Ouverture du dossier de recherche</li></ul></li></ol></nav>
+<div id="journal"><section class="jour dernier" id="j-2026-11-18"><h2>Mercredi 18 novembre 2026<span class="nouveau">Nouveau</span></h2><div class="entrees"><article class="entree" id="e-2026-11-18-1" data-types="dossier"><h3><button class="tete" type="button" aria-expanded="true" aria-controls="e-2026-11-18-1-c"><span class="titre">Ouverture du dossier de recherche</span><span class="types"><span class="type t-dossier">Dossier</span></span></button></h3><div class="corps" id="e-2026-11-18-1-c"><ul>
+<li>Le dossier est créé à partir du kit de recherche familiale : méthode, agents, demandes types, sources testées.</li>
+<li>Rien n&#39;est encore cherché.</li>
+</ul>
+<aside class="remarque"><div class="etiquette">Remarque</div><p>Première étape : remplir <code>famille.conf</code> et <code>dossier/POINT-DE-DEPART.md</code> avec Claude (<code>prompts/01-premier-message.md</code>), puis remplacer la date et le texte de cette entrée par ceux du vrai début de la recherche.</p>
+</aside></div></article></div></section></div>
+<p class="pied">Journal de recherche Dupont</p>
+</div>
+<script>
+(function () {
+  if (/[?&]impression\b/.test(location.search)) return;
+  var T = {"recent": "Plus récent en haut", "ancien": "Plus ancien en haut", "ouvrir": "Tout déplier", "replier": "Tout replier", "rien": "Aucune entrée ne correspond.", "trouve1": "1 entrée trouvée", "trouveN": "{n} entrées trouvées"};
+  document.documentElement.classList.add('js');
+  var journal = document.getElementById('journal');
+  var jours = Array.from(journal.querySelectorAll('.jour'));
+  var entrees = Array.from(journal.querySelectorAll('.entree'));
+  var champ = document.getElementById('chercher'), resultat = document.getElementById('resultat');
+  var bOrdre = document.getElementById('ordre'), bTout = document.getElementById('tout');
+  var filtre = '', avantRecherche = false;
+  var norm = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+  jours.forEach(function (j) { j._e = Array.from(j.querySelectorAll('.entree')); });
+  entrees.forEach(function (e) {
+    e._t = e.querySelector('.titre'); e._c = e.querySelector('.corps');
+    e._ht = e._t.innerHTML; e._hc = e._c.innerHTML; e._n = norm(e.textContent);
+    e.querySelector('.tete').addEventListener('click', function () { ouvrir(e, e.classList.contains('ferme')); majTout(); });
+  });
+
+  function ouvrir(e, oui) {
+    e.classList.toggle('ferme', !oui);
+    e.querySelector('.tete').setAttribute('aria-expanded', oui ? 'true' : 'false');
+  }
+  function visibles() { return entrees.filter(function (e) { return !e.hidden; }); }
+  function majTout() {
+    bTout.textContent = visibles().some(function (e) { return e.classList.contains('ferme'); }) ? T.ouvrir : T.replier;
+  }
+  function parDefaut() {
+    var cible = location.hash && document.getElementById(location.hash.slice(1));
+    entrees.forEach(function (e) {
+      ouvrir(e, cible ? cible.contains(e) || e === cible : jours[jours.length - 1].contains(e));
+    });
+    majTout();
+  }
+
+  var recent = true;
+  try { recent = localStorage.getItem('journal-recherche-ordre') !== 'ancien'; } catch (err) {}
+  function ordonner() {
+    (recent ? jours.slice().reverse() : jours).forEach(function (j) {
+      journal.appendChild(j);
+      var boite = j.querySelector('.entrees');
+      (recent ? j._e.slice().reverse() : j._e).forEach(function (e) { boite.appendChild(e); });
+    });
+    bOrdre.textContent = '\u2191\u2193 ' + (recent ? T.recent : T.ancien);
+  }
+  bOrdre.addEventListener('click', function () {
+    recent = !recent;
+    try { localStorage.setItem('journal-recherche-ordre', recent ? 'recent' : 'ancien'); } catch (err) {}
+    ordonner();
+  });
+  bTout.addEventListener('click', function () {
+    var v = visibles(), fermee = v.some(function (e) { return e.classList.contains('ferme'); });
+    v.forEach(function (e) { ouvrir(e, fermee); });
+    majTout();
+  });
+
+  function surligner(el, mots) {
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), noeuds = [];
+    while (w.nextNode()) noeuds.push(w.currentNode);
+    noeuds.forEach(function (n) {
+      var s = n.nodeValue, ns = '', plages = [], fus = [];
+      for (var i = 0; i < s.length; i++) { var c = norm(s[i]); ns += c.length === 1 ? c : s[i]; }
+      mots.forEach(function (m) {
+        for (var k = ns.indexOf(m); k !== -1; k = ns.indexOf(m, k + m.length)) plages.push([k, k + m.length]);
+      });
+      if (!plages.length) return;
+      plages.sort(function (a, b) { return a[0] - b[0]; }).forEach(function (p) {
+        var d = fus[fus.length - 1];
+        if (d && p[0] <= d[1]) d[1] = Math.max(d[1], p[1]); else fus.push(p.slice());
+      });
+      var frag = document.createDocumentFragment(), pos = 0;
+      fus.forEach(function (p) {
+        if (p[0] > pos) frag.appendChild(document.createTextNode(s.slice(pos, p[0])));
+        var mk = document.createElement('mark'); mk.textContent = s.slice(p[0], p[1]); frag.appendChild(mk);
+        pos = p[1];
+      });
+      if (pos < s.length) frag.appendChild(document.createTextNode(s.slice(pos)));
+      n.parentNode.replaceChild(frag, n);
+    });
+  }
+  function appliquer() {
+    var mots = norm(champ.value).split(/\s+/).filter(Boolean), n = 0;
+    entrees.forEach(function (e) {
+      e._t.innerHTML = e._ht; e._c.innerHTML = e._hc;
+      var ok = (!filtre || e.dataset.types.split(' ').indexOf(filtre) !== -1)
+        && mots.every(function (m) { return e._n.indexOf(m) !== -1; });
+      e.hidden = !ok;
+      if (ok) { n++; if (mots.length) { surligner(e._t, mots); surligner(e._c, mots); ouvrir(e, true); } }
+    });
+    jours.forEach(function (j) { j.hidden = !j._e.some(function (e) { return !e.hidden; }); });
+    if (!mots.length && avantRecherche) parDefaut();
+    avantRecherche = mots.length > 0;
+    var haut = document.querySelector('.filtres').offsetTop - 70;
+    if (window.scrollY > haut) window.scrollTo(0, haut);
+    resultat.textContent = !(mots.length || filtre) ? '' : n === 0 ? T.rien : n === 1 ? T.trouve1 : T.trouveN.replace('{n}', n);
+    majTout();
+  }
+  champ.addEventListener('input', appliquer);
+  Array.from(document.querySelectorAll('.filtre')).forEach(function (b) {
+    b.addEventListener('click', function () {
+      filtre = b.dataset.type === filtre ? '' : b.dataset.type;
+      Array.from(document.querySelectorAll('.filtre')).forEach(function (x) {
+        x.setAttribute('aria-pressed', String(x.dataset.type === filtre));
+      });
+      appliquer();
+    });
+  });
+
+  bOrdre.hidden = bTout.hidden = false;
+  ordonner();
+  parDefaut();
+  if (location.hash && document.getElementById(location.hash.slice(1))) document.getElementById(location.hash.slice(1)).scrollIntoView();
+})();
+</script>
+</body></html>

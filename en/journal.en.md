@@ -628,3 +628,16 @@ Discovery, Lead · Files: EXIL.md §3.7, SOURCES.md §6.9, notes/2026-11-13-rapp
 
 > [!NOTE]
 > The abstracts, drawn from Lodge's manuscripts, cover enrolled sales only. To learn how the family got Newtown back: the papers of the trustees of the forfeited estates, still to be located.
+
+## 2026-12-04
+
+### The repository becomes public, with a method kit for other families
+
+Folder · Files: kit-recherche-familiale/, README.md, CLAUDE.md
+
+- Engue decides to make this repository public, so that a friend can use it to research his own family. Everything in it becomes readable: the name of Engue's father, the summary of his emails, the family papers cited, the full history.
+- [FACT] Checked beforehand: no personal email address, no phone number, no API key or password in the files or anywhere in the history (commits carry GitHub "noreply" addresses).
+- The `kit-recherche-familiale/` folder takes up the method of this research, without any result: beginner's guide, rules for Claude, method, sources and APIs tested from the cloud, four agents, ten ready-made requests, report and copy-request templates, tools (`archive.py`, `pdf.sh`, `journal.sh`). It is installed by copying it to the root of a new repository (`GUIDE.md` §4, in French).
+
+> [!NOTE]
+> Engue makes the repository public in its GitHub settings (Settings → General → Danger Zone → Change visibility): a Claude cloud session is not allowed to change these settings. Once public, copies may remain even if the repository is made private again.

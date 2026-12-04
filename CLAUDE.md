@@ -34,6 +34,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `deploy.sh` | Mise en ligne de la carte |
 | `blason.jpg` / `blason.svg` | Armes de la famille d'Engue (gravure rehaussée), couverture du PDF et en-tête du README. Lien avec Tullaghanbrogue = tradition familiale, voir « Famille » |
 | `pdf.sh` | Régénère le PDF de la synthèse (gabarit CSS inclus dans le script) |
+| `kit-recherche-familiale/` | Kit de méthode pour d'autres familles (2026-11-18) : guide, règles, méthode, sources et API testées, 4 agents, 10 demandes types, modèles, outils, sans aucun résultat St Leger. Ne sert qu'une fois copié à la racine d'un autre dépôt (GUIDE.md §4) : ses `CLAUDE.md`, `.claude/` et `.githooks/` ne s'appliquent pas ici. Un progrès de méthode fait ici (source testée, piège, outil) s'y reporte |
 | `notes/` + `notes/pdf.sh` | Rapports au père (`AAAA-MM-JJ-sujet.md`, images dans `notes/img/`) et demandes de copies. PDF : `notes/pdf.sh <md> "Titre" "Sous-titre" <pdf> ["n - Nom sur le Bureau.pdf"]` (couverture au blason à part, assemblée par pdfunite, qpdf ou pypdf). Marche aussi en session cloud ; la copie sur le Bureau se fait sur le Mac |
 | `Journal Chronologique St Leger/` + `journal.sh` | Journal daté de la recherche : `journal.md` (source) → page web + PDF dans le dossier, copiés dans `~/Desktop/RECHERCHE ST LEGER /Recherches St leger/Journal Chronologique St Leger/` |
 | Bureau : `Recherches St leger/Pièces jointes/` | Pièces des mails avec le père (depuis sept. 2026, une sous-dossier par mail) et sources consultées. Pas dans le dépôt |
@@ -45,7 +46,7 @@ Publier : commiter, puis `./deploy.sh` (envoie `carte.html` et `en/carte-en.html
 
 ## Git
 
-- Remote `Engue75/grove-tullaghanbrogue` (**privé**). Commits en français, une intention par commit, auto-push sur `main`.
+- Remote `Engue75/grove-tullaghanbrogue` : **public**, par décision d'Engue du 2026-12-04, pour qu'un ami s'en serve pour sa propre famille. Le nom du père d'Engue, le résumé de ses mails et les papiers de famille cités y sont donc lisibles par tous, en connaissance de cause. N'y ajouter ni adresse mail, ni téléphone, ni adresse postale d'une personne vivante. Commits en français, une intention par commit, auto-push sur `main`.
 - Sous-agents : aucune commande git dans leurs prompts ; `model` toujours explicite (`sonnet` recherche, `haiku` lookup).
 
 ## Gotchas réseau

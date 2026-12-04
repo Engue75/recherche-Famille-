@@ -9,6 +9,8 @@
 
 > **Carte en ligne** : <https://carte-grove-production.up.railway.app>. Projet autonome depuis le 29 septembre 2026 ; il est né dans le dépôt `treasure-detector-meylargues`, dont l'historique est repris ici.
 
+> **Faire la même recherche pour sa propre famille** : le dossier [`kit-recherche-familiale/`](kit-recherche-familiale/) reprend la méthode de ce dossier, vide de résultats, pour Claude Code : guide pour débutant, règles, sources et API testées, agents, demandes types, modèles de rapport et outils. Mode d'emploi : [`kit-recherche-familiale/GUIDE.md`](kit-recherche-familiale/GUIDE.md).
+
 ---
 
 ## Avant tout : ici, la détection de métaux est interdite
