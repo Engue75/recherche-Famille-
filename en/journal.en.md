@@ -653,3 +653,17 @@ Update · Files: SYNTHESE.md, Grove-Tullaghanbrogue-St-Leger.pdf, en/SYNTHESE.en
 > [!NOTE]
 > Built in the cloud, the PDFs use different fonts from the Mac and run to 9 pages instead of 8. Running `./pdf.sh` and `en/pdf-en.sh` on the Mac restores the usual layout and updates the Desktop copies.
 
+### What the file was missing, recovered from the earlier conversations
+
+New document, Update · Files: notes/2026-09-30-rapport-1.md, notes/Rapport-1-St-Leger-1597-1746.pdf, notes/img/2026-09-30-*.svg, sources/retour-3-pere-2026-10-07.md, HISTOIRE.md §2.3 and §4.3, EXIL.md
+
+- Survey of the seven Claude conversations about the family (28 September to 4 December) against the repository: all the research content is there, except four points, added today.
+- Report no. 1 in French ("Les St. Leger de Tullaghanbrogue, de Cromwell à la France, 1597–1746", 30 September), which existed here only in English: text taken from the original claude.ai document, with the 6 October corrections on the Cuffes; timeline and tree translated into French; 13-page PDF.
+- The father's "Retour n°3" (7 October), copied word for word into `sources/`. Added to the file: Patrick son of Thomas and Patrick son of Edmund ruled out; the uncles' Table VIII, which dates the clerk's death to 1607 (February 1607-8); the patent "of 17 Dec. 1608"; Anthony († 1667), his widow Lucia Langton and their sons Edmond and Bartholomew; the marriage of Jean-Jacques-Maurice to Louise-Françoise "Robertston".
+- Bernie Kirwan's advice (7 October) on the future of the work, and the father's idea of an English version of the "Bible".
+- [FACT] The 1574 lease of the tithes goes to Jasper Horsey, following a 1537 lease to Walter Archer and Nicholl Kranesbrughe (Carrigan, vol. 3, p. 389, re-read on the image).
+- [NEGATIVE FACT] "Wasseshayes", the old name of Sheestown (Carrigan, vol. 3, p. 223), has nothing to do with the St Legers.
+
+> [!NOTE]
+> The originals (the father's attachments, photos, .odt) stay outside the repository, on the Mac: deliberately, since the repository is public. Nothing dates or sources Jean-Jacques-Maurice's marriage. The "1627" in the father's email of 6 October is the inquisition of 18 January 1626-7, already in the file (§4.3).
+

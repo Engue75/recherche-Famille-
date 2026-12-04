@@ -653,3 +653,17 @@ Mise à jour · Fichiers : SYNTHESE.md, Grove-Tullaghanbrogue-St-Leger.pdf, en/S
 > [!NOTE]
 > Fabriqués dans le cloud, les PDF utilisent d'autres polices que sur le Mac et font 9 pages au lieu de 8. Relancer `./pdf.sh` et `en/pdf-en.sh` sur le Mac redonne la mise en page habituelle et met à jour les copies du Bureau.
 
+### Ce qui manquait au dossier, retrouvé dans les anciennes conversations
+
+Nouveau document, Mise à jour · Fichiers : notes/2026-09-30-rapport-1.md, notes/Rapport-1-St-Leger-1597-1746.pdf, notes/img/2026-09-30-*.svg, sources/retour-3-pere-2026-10-07.md, HISTOIRE.md §2.3 et §4.3, EXIL.md
+
+- Inventaire des sept conversations Claude sur la famille (28 septembre au 4 décembre) comparées au dépôt : tout le contenu de recherche y est, sauf quatre points, ajoutés aujourd'hui.
+- Le rapport n° 1 en français (« Les St. Leger de Tullaghanbrogue, de Cromwell à la France, 1597–1746 », 30 septembre), qui n'existait ici qu'en anglais : texte repris du document claude.ai d'origine, avec les corrections du 6 octobre sur les Cuffe ; frise et arbre traduits en français ; PDF de 13 pages.
+- Le « Retour n°3 » du père (7 octobre), copié mot pour mot dans `sources/`. Ajoutés au dossier : Patrick fils de Thomas et Patrick fils d'Edmund écartés ; le Tableau VIII des oncles, qui date de 1607 la mort du greffier (février 1607-8) ; la patente « du 17 Déc. 1608 » ; Anthony († 1667), sa veuve Lucia Langton et leurs fils Edmond et Bartholomew ; le mariage de Jean-Jacques-Maurice avec Louise-Françoise « Robertston ».
+- Les conseils de Bernie Kirwan (7 octobre) pour l'avenir du travail, et l'idée du père d'une version anglaise de la « Bible ».
+- [FAIT] Le bail des dîmes de 1574 va à Jasper Horsey, à la suite d'un bail de 1537 à Walter Archer et Nicholl Kranesbrughe (Carrigan, vol. 3, p. 389, relu sur l'image).
+- [FAIT NÉGATIF] « Wasseshayes », ancien nom de Sheestown (Carrigan, vol. 3, p. 223), n'a aucun rapport avec les St Leger.
+
+> [!NOTE]
+> Les originaux (pièces jointes du père, photos, .odt) restent hors du dépôt, sur le Mac : c'est voulu, le dépôt est public. Rien ne date ni ne source le mariage de Jean-Jacques-Maurice. Le « 1627 » du mail du père du 6 octobre est l'inquisition du 18 janvier 1626-7, déjà au dossier (§4.3).
+

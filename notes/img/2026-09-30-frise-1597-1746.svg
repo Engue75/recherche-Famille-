@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><rect width="980" height="470" fill="#fff"/>
+<text x="20" y="34" font-size="22" font-weight="700" fill="#16233f">La famille reste autour de Kilkenny jusqu'en 1691</text>
+<text x="20" y="58" font-size="13" fill="#555">Où vivaient les St. Leger, 1597–1746 · trait plein : attesté · pointillé : probable</text>
+<line x1="303.125" y1="100" x2="303.125" y2="420" stroke="#eee"/><text x="303.125" y="445" font-size="12" text-anchor="middle" fill="#555">1600</text>
+<line x1="410.9375" y1="100" x2="410.9375" y2="420" stroke="#eee"/><text x="410.9375" y="445" font-size="12" text-anchor="middle" fill="#555">1625</text>
+<line x1="518.75" y1="100" x2="518.75" y2="420" stroke="#eee"/><text x="518.75" y="445" font-size="12" text-anchor="middle" fill="#555">1650</text>
+<line x1="626.5625" y1="100" x2="626.5625" y2="420" stroke="#eee"/><text x="626.5625" y="445" font-size="12" text-anchor="middle" fill="#555">1675</text>
+<line x1="734.375" y1="100" x2="734.375" y2="420" stroke="#eee"/><text x="734.375" y="445" font-size="12" text-anchor="middle" fill="#555">1700</text>
+<line x1="842.1875" y1="100" x2="842.1875" y2="420" stroke="#eee"/><text x="842.1875" y="445" font-size="12" text-anchor="middle" fill="#555">1725</text>
+<line x1="950.0" y1="100" x2="950.0" y2="420" stroke="#eee"/><text x="950.0" y="445" font-size="12" text-anchor="middle" fill="#555">1750</text>
+<line x1="531.6875" y1="98" x2="531.6875" y2="420" stroke="#999" stroke-dasharray="3 3"/><text x="535.6875" y="92" font-size="12" fill="#444">Confiscation (1653)</text>
+<line x1="587.75" y1="118" x2="587.75" y2="420" stroke="#999" stroke-dasharray="3 3"/><text x="591.75" y="112" font-size="12" fill="#444">Terres données à Cuffe (1666)</text>
+<line x1="695.5625" y1="98" x2="695.5625" y2="420" stroke="#999" stroke-dasharray="3 3"/><text x="699.5625" y="92" font-size="12" fill="#444">Hors-la-loi (1691)</text>
+<text x="20" y="165" font-size="15" font-weight="700" fill="#16233f">Domaine rural</text><text x="20" y="183" font-size="12" fill="#555">Grove, Desart, Derrin</text>
+<rect x="290.1875" y="157" width="241.5" height="16" rx="8" fill="#cfe0f7" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="290.1875" y="151" font-size="12" fill="#222">Seigneurs du domaine (1597–1653)</text>
+<rect x="686.9375" y="157" width="8.625" height="16" rx="8" fill="#cfe0f7" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="686.9375" y="151" font-size="12" fill="#222">Retour (1689–1691)</text>
+<text x="20" y="240" font-size="15" font-weight="700" fill="#16233f">Kilkenny, la ville</text><text x="20" y="258" font-size="12" fill="#555">branche aînée</text>
+<rect x="531.6875" y="232" width="159.5625" height="16" rx="8" fill="#cfe0f7" stroke="#2f6fd0" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="531.6875" y="226" font-size="12" fill="#222">En ville, attestés en 1665</text>
+<text x="20" y="315" font-size="15" font-weight="700" fill="#16233f">Newtown</text><text x="20" y="333" font-size="12" fill="#555">branche cadette</text>
+<rect x="566.1875" y="307" width="332.0625" height="16" rx="8" fill="#cfe0f7" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="566.1875" y="301" font-size="12" fill="#222">Newtown rendue à Geoffrey (1661–1738)</text>
+<text x="20" y="390" font-size="15" font-weight="700" fill="#16233f">France</text><text x="20" y="408" font-size="12" fill="#555">après 1691</text>
+<rect x="712.8125" y="382" width="219.9375" height="16" rx="8" fill="#cfe0f7" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="646.2" y="376" font-size="12" fill="#222">Antoine et Mathieu, puis Jean-Bertin (1695–1746)</text>
+</svg>
