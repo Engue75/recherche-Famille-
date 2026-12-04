@@ -25,7 +25,7 @@ Ta recherche doit vivre dans **ton** dépôt, privé : il contiendra des noms, d
 2. **Accès réseau.** Une session tourne dans un environnement « cloud » dont l'accès à internet est réglable. Pour la recherche, Claude doit pouvoir ouvrir beaucoup de sites d'archives : dans le menu de l'environnement (en haut de la session), **Edit** → **Network access**, choisis un niveau d'accès large, ou ajoute les sites un par un dans **Allowed domains**. Explications officielles : <https://code.claude.com/docs/en/cloud-environments#network-access>. Si Claude te dit qu'un site est refusé par le réseau de l'environnement, c'est ce réglage.
 3. **La première fois seulement**, installe le kit avec ce message :
 
-   > Copie tout le contenu du dossier `kit-recherche-familiale/` du dépôt public https://github.com/Engue75/grove-tullaghanbrogue à la racine de ce dépôt, y compris les dossiers cachés `.claude` et `.githooks`. Active les hooks (`git config core.hooksPath .githooks`), commite et pousse.
+   > Copie tout le contenu du dossier `kit-recherche-familiale/` du dépôt public https://github.com/Engue75/recherche-Famille- à la racine de ce dépôt, y compris les dossiers cachés `.claude` et `.githooks`. Active les hooks (`git config core.hooksPath .githooks`), commite et pousse.
 
 4. Puis, dans une **nouvelle** session (pour que Claude lise les règles du kit), écris ton premier message : copie celui de [`prompts/01-premier-message.md`](prompts/01-premier-message.md) et complète-le.
 

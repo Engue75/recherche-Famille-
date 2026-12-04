@@ -4,7 +4,7 @@ Un dossier prêt à l'emploi pour retrouver l'histoire de sa famille dans les ar
 
 Ce kit vient d'une vraie recherche (une famille irlandaise du XIIIe au XVIIIe siècle, puis son passage en France), menée d'octobre à novembre 2026. Le kit n'en garde que la méthode : aucun résultat. Tout est à remplir pour **ta** famille.
 
-La recherche d'origine est publique : c'est le reste du dépôt où se trouve ce dossier, <https://github.com/Engue75/grove-tullaghanbrogue>. Elle montre sur un cas réel ce que le kit produit : rapports, journal, carte, sources, corrections.
+La recherche d'origine est publique : c'est le reste du dépôt où se trouve ce dossier, <https://github.com/Engue75/recherche-Famille->. Elle montre sur un cas réel ce que le kit produit : rapports, journal, carte, sources, corrections.
 
 ## Par où commencer
 

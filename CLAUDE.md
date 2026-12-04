@@ -46,7 +46,7 @@ Publier : commiter, puis `./deploy.sh` (envoie `carte.html` et `en/carte-en.html
 
 ## Git
 
-- Remote `Engue75/grove-tullaghanbrogue` : **public**, par décision d'Engue du 2026-12-04, pour qu'un ami s'en serve pour sa propre famille. Le nom du père d'Engue, le résumé de ses mails et les papiers de famille cités y sont donc lisibles par tous, en connaissance de cause. N'y ajouter ni adresse mail, ni téléphone, ni adresse postale d'une personne vivante. Commits en français, une intention par commit, auto-push sur `main`.
+- Remote `Engue75/recherche-Famille-` (renommé par Engue le 2026-12-04 ; l'ancienne adresse `Engue75/grove-tullaghanbrogue` redirige, mais sur le Mac : `git remote set-url origin https://github.com/Engue75/recherche-Famille-`) : **public** depuis le 2026-12-04, par décision d'Engue, pour qu'un ami s'en serve pour sa propre famille. Le nom du père d'Engue, le résumé de ses mails et les papiers de famille cités y sont donc lisibles par tous, en connaissance de cause. N'y ajouter ni adresse mail, ni téléphone, ni adresse postale d'une personne vivante. Commits en français, une intention par commit, auto-push sur `main`.
 - Sous-agents : aucune commande git dans leurs prompts ; `model` toujours explicite (`sonnet` recherche, `haiku` lookup).
 
 ## Gotchas réseau

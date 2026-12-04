@@ -638,6 +638,7 @@ Dossier · Fichiers : kit-recherche-familiale/, README.md, CLAUDE.md
 - Engue décide de rendre ce dépôt public, pour qu'un ami s'en serve pour la recherche sur sa propre famille. Tout y devient lisible : le nom du père d'Engue, le résumé de ses mails, les papiers de famille cités, l'historique complet.
 - [FAIT] Vérifié avant : ni adresse mail personnelle, ni numéro de téléphone, ni clé d'API ou mot de passe dans les fichiers et dans tout l'historique (les commits portent des adresses GitHub « noreply »).
 - Le dossier `kit-recherche-familiale/` reprend la méthode de cette recherche, sans aucun résultat : guide pour débutant, règles pour Claude, méthode, sources et API testées depuis le cloud, quatre agents, dix demandes types, modèles de rapport et de demande de copie, outils (`archive.py`, `pdf.sh`, `journal.sh`). Il s'installe en le copiant à la racine d'un nouveau dépôt (`GUIDE.md` §4).
+- [FAIT] Engue rend le dépôt public et le renomme `recherche-Famille-` : l'API de GitHub répond `"visibility": "public"` pour `Engue75/recherche-Famille-`, et l'ancienne adresse redirige vers la nouvelle. Les liens du kit et de `CLAUDE.md` pointent sur le nouveau nom.
 
 > [!NOTE]
 > Le passage en public se fait par Engue dans les réglages GitHub du dépôt (Settings → General → Danger Zone → Change visibility) : une session cloud de Claude n'a pas le droit de modifier ces réglages. Une fois public, des copies peuvent subsister même si le dépôt redevient privé.

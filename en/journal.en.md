@@ -638,6 +638,7 @@ Folder · Files: kit-recherche-familiale/, README.md, CLAUDE.md
 - Engue decides to make this repository public, so that a friend can use it to research his own family. Everything in it becomes readable: the name of Engue's father, the summary of his emails, the family papers cited, the full history.
 - [FACT] Checked beforehand: no personal email address, no phone number, no API key or password in the files or anywhere in the history (commits carry GitHub "noreply" addresses).
 - The `kit-recherche-familiale/` folder takes up the method of this research, without any result: beginner's guide, rules for Claude, method, sources and APIs tested from the cloud, four agents, ten ready-made requests, report and copy-request templates, tools (`archive.py`, `pdf.sh`, `journal.sh`). It is installed by copying it to the root of a new repository (`GUIDE.md` §4, in French).
+- [FACT] Engue makes the repository public and renames it `recherche-Famille-`: the GitHub API answers `"visibility": "public"` for `Engue75/recherche-Famille-`, and the old address redirects to the new one. The links in the kit and in `CLAUDE.md` point to the new name.
 
 > [!NOTE]
 > Engue makes the repository public in its GitHub settings (Settings → General → Danger Zone → Change visibility): a Claude cloud session is not allowed to change these settings. Once public, copies may remain even if the repository is made private again.
