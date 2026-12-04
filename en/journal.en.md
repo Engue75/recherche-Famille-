@@ -683,3 +683,14 @@ Discovery, New document · Files: HISTOIRE.md §4.0 and §4.1, SOURCES.md §6.10
 > [!NOTE]
 > Documentary gap from 1247 to 1543: no deed read names the lord of Tullaghanbrogue in between. Next documents: the Calendar of Ormond Deeds (online only on loan) and the Graves manuscripts. Oliver's father (Thomas according to the family, Edmund fitz Patrick according to Carrigan) remains unknown.
 
+### Report no. 12 to the father: the origins and the tree; the tree readable on a phone
+
+New document, Update · Files: notes/2026-12-04-rapport-12.md, notes/Rapport-12-Origines-et-arbre.pdf, notes/img/2026-12-04-*.jpg, HISTOIRE.md §4.0 and §4.1
+
+- Report no. 12 (7 pages, in French): the oldest deed (before 1208) and the partition of about 1247, reproduced; the name, the supposed Norman cradle and the legend of 1066; the gap from 1247 to 1543; the tree of the senior branch in two images; what was added to the file; five questions for the father.
+- The online tree now has a "list by generation" view, chosen by default on a phone: the direct line in a column, the other children folded under each generation, the Newtown branch apart.
+- Cautions added in HISTOIRE.md: the end of Meiler fitz Henry's office in 1208 comes from the lists of justiciars, not re-read; Doneraile is to be verified.
+
+> [!NOTE]
+> The tree page is private on claude.ai: Engue has to share it for the father to open it. The report's questions bear mainly on the generations from 1774 to today, the largest gap in the tree.
+

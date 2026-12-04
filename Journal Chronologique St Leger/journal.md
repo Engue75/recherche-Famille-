@@ -683,3 +683,14 @@ Découverte, Nouveau document · Fichiers : HISTOIRE.md §4.0 et §4.1, SOURCES.
 > [!NOTE]
 > Trou documentaire de 1247 à 1543 : aucun acte lu ne nomme le seigneur de Tullaghanbrogue entre les deux. Prochaines pièces : le Calendar of Ormond Deeds (en prêt seulement en ligne) et les manuscrits Graves. Le père d'Oliver (Thomas selon la famille, Edmund fitz Patrick selon Carrigan) reste inconnu.
 
+### Rapport n° 12 au père : les origines et l'arbre ; l'arbre lisible sur téléphone
+
+Nouveau document, Mise à jour · Fichiers : notes/2026-12-04-rapport-12.md, notes/Rapport-12-Origines-et-arbre.pdf, notes/img/2026-12-04-*.jpg, HISTOIRE.md §4.0 et §4.1
+
+- Rapport n° 12 (7 pages) : le plus ancien acte (avant 1208) et le partage de vers 1247, reproduits ; le nom, le berceau normand supposé et la légende de 1066 ; le trou de 1247 à 1543 ; l'arbre de la branche aînée en deux images ; ce qui a été ajouté au dossier ; cinq questions au père.
+- L'arbre en ligne a maintenant une vue « liste par génération », choisie d'office sur téléphone : la lignée directe en colonne, les autres enfants repliés sous chaque génération, la branche de Newtown à part.
+- Précisions de prudence dans HISTOIRE.md : la fin de charge de Meiler fitz Henry en 1208 vient des listes des justiciers, non relues ; Doneraile est à vérifier.
+
+> [!NOTE]
+> La page de l'arbre est privée sur claude.ai : Engue doit la partager pour que le père puisse l'ouvrir. Les questions du rapport portent surtout sur les générations de 1774 à aujourd'hui, le plus grand vide de l'arbre.
+
