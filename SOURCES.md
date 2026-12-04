@@ -430,6 +430,23 @@ Résultats : EXIL.md §3.7 ; rapport `notes/2026-11-13-rapport-11.md`.
 
 ---
 
+#### 6.10 Les origines de la famille (ajout du 2026-12-04)
+
+Résultats : HISTOIRE.md §4.0 et §4.1 ; arbre généalogique (page claude.ai privée). Tous sur archive.org, lus depuis une session cloud le 2026-12-04.
+
+| Source | Contenu utile | Identifiant archive.org | Statut |
+|---|---|---|---|
+| Gilbert, *Register of the Abbey of St Thomas, Dublin* (1889) | Chartes de William de St Leger (CXLIV-CXLVII, CLX, CLXI) | `registerofabbeyo0000john` | [FAIT] CXLV relue |
+| Sweetman, *Calendar of Documents relating to Ireland*, t. II et V | Partage Marshal de v. 1247 (n° 1618) ; William chevalier en Idrone (1306-7) | `calendarofdocume02grea_0`, `calendarofdocume05grea_0` | [FAIT] n° 1618 relu |
+| *Calendar of the Justiciary Rolls*, t. III | William de St Leger, sénéchal, v. 1307 | `calendarofjustic03irel` | OCR |
+| Orpen, *Ireland under the Normans*, t. II-III (1911-1920) | William de St Leger, « probable feoffee » de Marshal (t. II, p. 226) | `orpen-ireland-under-the-normans-v-2` | [FAIT] p. 226 relue |
+| *Reports of the Deputy Keeper*, 11<sup>e</sup> et 15<sup>e</sup> (fiants d'Élisabeth) | Fiants n° 769 (1565) et 4387 (1584) | `op1250640-1001`, `op1251438-1001` | n° 4387 relu |
+| Hasted, *History of Kent*, t. V (1797) | Les St Leger d'Ulcombe, la légende de 1066, le Domesday traduit | `b28772155_0005` | [FAIT] p. 388 relue |
+| Cleveland, *The Battle Abbey Roll* (1889), t. I-III | Les listes de la Conquête ; Saint-Léger (Manche) | `battleabbeyrollw03battuoft` | [FAIT] t. III p. 100 relue |
+| Dupont, *Recherches historiques et topographiques sur les compagnons de Guillaume le Conquérant* (1900) | Les Saint-Léger de Normandie | `rechercheshistor01dupo` | [FAIT] p. 83 relue |
+| Loyd, *The Origins of Some Anglo-Norman Families* (1951) | Entrée Saint-Léger éventuelle | introuvable | non lu |
+| *St. Leger: the family and the race* (1986) | Généalogie de la famille anglaise | `stlegerfamilyrac0000stle`, prêt seulement | non lu |
+
 ### 7. Folklore
 
 `duchas.ie` répond HTTP 200 (redirection vers `/en`).

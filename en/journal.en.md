@@ -667,3 +667,19 @@ New document, Update · Files: notes/2026-09-30-rapport-1.md, notes/Rapport-1-St
 > [!NOTE]
 > The originals (the father's attachments, photos, .odt) stay outside the repository, on the Mac: deliberately, since the repository is public. Nothing dates or sources Jean-Jacques-Maurice's marriage. The "1627" in the father's email of 6 October is the inquisition of 18 January 1626-7, already in the file (§4.3).
 
+### The origins of the family, and a tree of everyone in the research
+
+Discovery, New document · Files: HISTOIRE.md §4.0 and §4.1, SOURCES.md §6.10
+
+- [FACT] The oldest deed: "Willelmus de Sancto Leodegario" gives the church of St Nicholas of "Tulachbroc" to St Thomas's Abbey, Dublin, "for the salvation of my soul and of my lord, William Marshal", before 1208 (a witness, Meiler fitz Henry, is then justiciar of Ireland). Charter re-read on the image.
+- [FACT] About 1247, in the partition of the Marshal inheritance, "William de St. Leger" owes one knight's fee for "Rosconnyl and Taluchambrok". Re-read on the image.
+- [FACT] A William de St Leger and his wife Isabel give the monks of Duiske the river of their land of "Thulachanbroc", about 1235.
+- [HYPOTHESIS] A William de St Leger, knight, seneschal of the liberty of Kilkenny about 1300, husband of Joan Purcell, may be the next link.
+- [LEGEND] Robert de Saint-Léger is said to have helped William the Conqueror land in 1066 (a tradition of the Kent family, reported by Hasted). Domesday names no St Leger at Ulcombe in 1086.
+- [HYPOTHESIS] Norman cradle: Saint-Léger, near Avranches, put forward by local scholars without any deed.
+- [NEGATIVE FACT] No historian links the St Legers of Tullaghanbrogue to those of Kent.
+- Family tree of the whole research: 96 people, the direct line according to the family and the strength of proof of each link, on a private claude.ai page.
+
+> [!NOTE]
+> Documentary gap from 1247 to 1543: no deed read names the lord of Tullaghanbrogue in between. Next documents: the Calendar of Ormond Deeds (online only on loan) and the Graves manuscripts. Oliver's father (Thomas according to the family, Edmund fitz Patrick according to Carrigan) remains unknown.
+

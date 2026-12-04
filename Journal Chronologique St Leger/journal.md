@@ -667,3 +667,19 @@ Nouveau document, Mise à jour · Fichiers : notes/2026-09-30-rapport-1.md, note
 > [!NOTE]
 > Les originaux (pièces jointes du père, photos, .odt) restent hors du dépôt, sur le Mac : c'est voulu, le dépôt est public. Rien ne date ni ne source le mariage de Jean-Jacques-Maurice. Le « 1627 » du mail du père du 6 octobre est l'inquisition du 18 janvier 1626-7, déjà au dossier (§4.3).
 
+### Les origines de la famille, et un arbre de toutes les personnes de la recherche
+
+Découverte, Nouveau document · Fichiers : HISTOIRE.md §4.0 et §4.1, SOURCES.md §6.10
+
+- [FAIT] Le plus ancien acte : « Willelmus de Sancto Leodegario » donne l'église St-Nicolas de « Tulachbroc » à l'abbaye St Thomas de Dublin, « pour le salut de mon âme et de mon seigneur, William Marshal », avant 1208 (un témoin, Meiler fitz Henry, est alors justicier d'Irlande). Charte relue sur l'image.
+- [FAIT] Vers 1247, au partage de l'héritage des Marshal, « William de St. Leger » doit un fief de chevalier pour « Rosconnyl and Taluchambrok ». Relu sur l'image.
+- [FAIT] Un William de St Leger et sa femme Isabel donnent aux moines de Duiske la rivière de leur terre de « Thulachanbroc », vers 1235.
+- [HYPOTHÈSE] Un William de St Leger, chevalier, sénéchal de la liberté de Kilkenny vers 1300, époux de Joan Purcell, pourrait être le maillon suivant.
+- [LÉGENDE] Robert de Saint-Léger aurait aidé Guillaume le Conquérant à débarquer en 1066 (tradition de la famille du Kent, rapportée par Hasted). Le Domesday ne cite aucun St Leger à Ulcombe en 1086.
+- [HYPOTHÈSE] Berceau normand : Saint-Léger, près d'Avranches, proposé par des érudits sans aucun acte.
+- [FAIT NÉGATIF] Aucun historien ne relie les St Leger de Tullaghanbrogue à ceux du Kent.
+- Arbre généalogique de toute la recherche : 96 personnes, la lignée directe selon la famille et le degré de preuve de chaque lien, sur une page claude.ai privée.
+
+> [!NOTE]
+> Trou documentaire de 1247 à 1543 : aucun acte lu ne nomme le seigneur de Tullaghanbrogue entre les deux. Prochaines pièces : le Calendar of Ormond Deeds (en prêt seulement en ligne) et les manuscrits Graves. Le père d'Oliver (Thomas selon la famille, Edmund fitz Patrick selon Carrigan) reste inconnu.
+
