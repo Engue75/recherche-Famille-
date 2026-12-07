@@ -228,3 +228,31 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Catalogues | Jisc Library Hub (403 IP), NLI sources/catalogue (défi Cloudflare), HathiTrust plein texte (403), Google Books (429), WorldCat (JS), Kilkenny Archaeological Society (pas de catalogue) | **bloqué** | 2026-12-07 | F3 §6 |
 | Manuscrits | NLI Genealogical Office : « St Leger of Ballyfenner, Fennerstown, Newtown » (GO Ms 176 p. 141-142), « St Leger of Newton » avec Flandre et Saint-Omer | [À VÉRIFIER] extrait de moteur de recherche, notice bloquée | 2026-12-07 | F3 §6 |
 | Catalogue / livre | *Les Saint Léger à travers l'histoire* (1989, 1991) : BnF, SUDOC (PPN 147453747 et 002605090, 3 RCR parisiens), Library of Congress (91144276), Open Library (OL4176445W), Google Books (3 notices sans aperçu), HathiTrust API (0), archive.org (0 sur 8 requêtes), stleger.info (292 pages + 19 *Gazette*, 0 citation du livre ; « baron de Tullaghane » dans fourretout34), Pattou 2023 (livre non cité) | notices seules : **aucune version en ligne** ; Gallica, HathiTrust texte, WorldCat, Geneanet, catalogues de Grenoble bloqués ou non joignables | 2026-12-08 | rapports/2026-12-08-G-livre-1989-en-ligne.md |
+
+## Chantier J : arrivée aux îles britanniques et morts en mer, 1690-1700 (2026-12-08, fouilleur J)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Papiers d'État | CSPD 1689-1697, 8 vol. (sens France vers îles britanniques : « coming out of France », prisonniers irlandais, naufrages) | texte entier, motifs + contexte (OCR) ; p. 159 de 1690-91 relue sur l'image | 2026-12-08 | rapport J §2 |
+| Trésor | Calendar of Treasury Papers 1556-1696 et 1697-1701 | nom (OCR) : 0 hors homonyme londonien | 2026-12-08 | J §2.4 |
+| Lois | 7-8 Will. III c. 27 §XVI ; 9 Will. III c. 1 ; 9 Will. III c. 5 (§VII-IX) | intégral des sections utiles | 2026-12-08 | J §2.3 |
+| Proclamations | IMC, *Proclamations of Ireland 1660-1820* vol. 2 (VRT 191286), p. 389, 453 | nom + contexte (OCR/HTR) | 2026-12-08 | J §2.3 |
+| API | VRT doc_search (Sellinger, Sallinger, Salinger, phrases France) + IIIF 144366, 161917, 191286 | nom | 2026-12-08 | J §2.4 |
+| Écosse | SPCR (spcr.ac.uk) | recherche du site vide ; pages par date non lues | 2026-12-08 | J §3 |
+| Registres | Registres catholiques de Kilkenny (NLI) | dates de début par moteur de recherche ; pages 403 | 2026-12-08 | J §2.5 |
+| Bloqué | Treasury Books vol. 9-12 (BHO), RCB table, NLI registers, GENUKI, Gazette | bloqué | 2026-12-08 | J §4 |
+
+## Chantier I : départs de France, ports et marine, 1690-1700 (2026-12-08, fouilleur I)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Guerre (SHD) | *Inventaire sommaire des archives historiques, correspondance* (1898), A1 959-963 (1690) et A1 1081-1084 (1691) | intégral des notices Irlande, relu sur l'image (vues 207, 208, 239, 240) | 2026-12-08 | rapport I §2.1 |
+| Marine (AN) | *Inventaire des archives de la Marine, série B* (1885), tome I (B2 jusqu'à fin 1690) | index parcourus, OCR | 2026-12-08 | I §2.2 |
+| Marine (AN) | *État sommaire des archives de la Marine* (1898) : B2 74-122, B3 60-99, B4 12-17, C4 (amirauté de Dunkerque) | cotes relevées (OCR) | 2026-12-08 | I §2.2 |
+| Marine (AN) | Microfilms Canadiana B2 C-11989, B3 C-11618/11620/11621/10224-6 | notices seules ; volumes non identifiés | 2026-12-08 | I §2.2 |
+| Affaires étrangères | *Correspondance politique, Angleterre* (inventaire 1903), vol. « Supplément » 1690-1697 (vue 223-224, relu) ; *Mémoires et documents* (4 vol. de l'inventaire de 1883) | inventaire seul | 2026-12-08 | I §2.3 |
+| Journaux de cour | Dangeau t. 3 ; Sourches t. 3 (1690) | contexte (OCR, motif Irlandois) | 2026-12-08 | I §2.5 |
+| Paroisses | Archives municipales de Brest (registres avant 1792 numérisés ; index par nom seulement 1786-1792) | pages d'aide et d'indexation lues ; registres 1690 : jamais | 2026-12-08 | I §2.4 |
+| Amirautés | AD35 9 B (cotes 9 B 405-408, 432, 479-482, 533-545 relevées dans 2 articles) ; Nantes, Morlaix, Dunkerque | cotes secondaires seulement ; registres : jamais | 2026-12-08 | I §2.4 |
+| Études | Lyons 2008 (cotes n. 11, 26, 33, 34) ; Lemaire, amirauté de Dunkerque | contexte | 2026-12-08 | I §2.4 |
+| Bloqué | FranceArchives (défi JS) ; Persée (PDF 403) ; HAL Brest et DUMAS (Anubis) ; SHD Brest état des fonds (HTML) ; base Glasgow lettre S (404) ; *Le grand exil* (prêt) | bloqué | 2026-12-08 | I §4 |

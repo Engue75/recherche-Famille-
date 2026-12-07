@@ -961,3 +961,15 @@ Nouveau document · Fichiers : notes/2026-12-08-synthese.md, notes/Synthese-8-de
 
 > [!NOTE]
 > Aucune découverte nouvelle dans ce document : il reprend des faits déjà au journal.
+
+### Perdus entre la France et les îles Britanniques (1690-1700)
+
+Piste, Découverte · Fichiers : EXIL.md §3.12, fouille/rapports/2026-12-08-I, -J
+
+- [FAIT NÉGATIF] Aucun St Leger de Kilkenny dans les inventaires de la Guerre, de la Marine et des Affaires étrangères (1690-1700), ni parmi les Jacobites revenus de France sans licence (CSPD 1693-1697).
+- [FAIT] Revenir de France sans licence est haute trahison en Angleterre dès 1696, et doit être déclaré en Irlande avant 1698 : un retour de John en 1694 aurait été clandestin.
+- [FAIT] Des enfants traversaient avec les prisonniers échangés (février 1692) ; un paquebot venu de Brest se brise à Kenmare en novembre 1690.
+- [FAIT] Les registres catholiques de Kilkenny commencent en 1754 : la naissance de Mathieu et la sépulture de John ne reposent sur aucun registre.
+
+> [!NOTE]
+> Les pièces décisives ne sont pas indexées par nom : SHD A1 1081-1083 (Irlandais réfugiés en France, 1691), AN Marine B3 (ports de Brest et Saint-Malo), amirauté de Saint-Malo (AD 35, 9 B), registres de Brest 1690-1696 en ligne, à feuilleter.

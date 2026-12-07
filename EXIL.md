@@ -345,6 +345,18 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 
 ---
 
+### 3.12 Perdus entre la France et les îles Britanniques, 1690-1700 (2026-12-08)
+
+*Rapports : `fouille/rapports/2026-12-08-I-depart-de-france-1690-1700.md` (côté français) et `-J-arrivee-iles-britanniques-1690-1700.md` (côté anglais, écossais, irlandais). Question d'Engue : la trace de John, d'Anthony et des orphelins se perd-elle à un départ de France, avec une arrivée en Angleterre, en Écosse ou en Irlande, ou une mort en mer ?*
+
+- **[FAIT NÉGATIF] Côté français, inventaires seulement.** Aucun St Leger de Kilkenny dans les inventaires imprimés de la Guerre (SHD A1), de la Marine (AN B2, B3, B4, C4) et des Affaires étrangères, ni chez Dangeau et Sourches (1690). Les pièces décisives (congés de navires, rapports de mer, registres des paroisses des ports) ne sont pas indexées par nom : elles restent à lire, sans conclusion possible.
+- **[FAIT, relu sur l'image]** SHD A1 1083 (1691) contient des « états de situation » et des pièces sur les « Irlandais réfugiés en France » ([inventaire de 1898, vue 240](https://archive.org/details/inventairesomma00guergoog/page/n240/mode/1up)) : la voie la plus directe vers les officiers du régiment de Butler renvoyés ou gardés en 1690-1691.
+- **[FAIT NÉGATIF, OCR] Côté britannique.** Aucun St Leger, Sellinger ni Archer parmi la centaine de mandats contre des personnes « coming out of France without leave » (CSPD 1693-1697), ni dans le Calendar of Treasury Papers. Le « Anthony St Leger » de Londres en 1695-1696 est un informateur sur les faux-monnayeurs, pas le grand-père.
+- **[FAIT] Le retour était un crime.** En Angleterre, revenir de France sans licence est haute trahison à partir du 1er mai 1696 ([7-8 Will. III c. 27](https://www.legislation.gov.uk/aep/Will3/7-8/27/section/XVI/enacted)) ; en Irlande, la loi 9 Will. III c. 5 (1697) oblige les revenus depuis 1691 à se déclarer avant le 1er mai 1698. [HYPOTHÈSE] Un retour de John en 1694 aurait été clandestin, d'où le silence des archives.
+- **[FAIT, OCR]** Des enfants traversaient : en février 1692, 65 personnes, dont deux fillettes de 8 et 6 ans, suivent en France des prisonniers échangés (CSPD 1691-92, p. 152). **[FAIT, relu sur l'image]** Un paquebot venu de Brest se brise à Kenmare en novembre 1690, trois survivants ([CSPD 1690-91, p. 159](https://archive.org/details/calendarofstatep02grea_1/page/n204/mode/1up)) ; aucun naufrage avec passagers irlandais connu en 1694-1697.
+- **[FAIT, d'après les moteurs de recherche]** Les registres catholiques de Kilkenny commencent en 1754 (St Mary's) et 1765 (St Canice) : la naissance de Mathieu (22 mai 1695) et la sépulture de John à St Canice ne reposent sur aucun registre ; le certificat de 1781 (§3.6) dit les tenir « de gens dignes de foi ».
+- **À demander** : SHD, A1 961-963 et 1081-1083 ; AN Marine, B3 60-94 (lettres des ports de Brest et Saint-Malo, 1690-1696) ; AD Ille-et-Vilaine, 9 B (congés et rapports de mer de Saint-Malo, 1694-1696) ; Archives de Brest, paroisses Saint-Louis et Saint-Sauveur 1690-1696 (en ligne, à feuilleter) ; TCD, MS 744 (« Book of Outlawries ») ; NAI, licences de retour de 1697-1698.
+
 ## 4. Archives de la famille
 
 **Pièces signalées par le père d'Engue (2026-10-04)** : brevets, états de service (copies du SHD) et un topo qu'il en a tiré, lettres de chevalier de Saint-Louis, testament de Laurent, correspondance avec ses chefs de corps, les « carnets » de Jean-Bertin (des copies sont peut-être à Jarrie), les échanges avec Carrigan. Selon la famille, des originaux ont été perdus dans un incendie.

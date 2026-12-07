@@ -951,3 +951,15 @@ New document · Files: notes/2026-12-08-synthese.md, notes/Synthese-8-decembre-2
 
 > [!NOTE]
 > No new discovery in this document: it repeats facts already in the journal.
+
+### Lost between France and the British Isles (1690-1700)
+
+Lead, Discovery · Files: EXIL.md §3.12, fouille/rapports/2026-12-08-I, -J
+
+- [FAIT NÉGATIF] No St Leger of Kilkenny in the inventories of the War, Navy and Foreign Affairs archives (1690-1700), nor among the Jacobites who came back from France without leave (CSPD 1693-1697).
+- [FAIT] Returning from France without licence was high treason in England from 1696, and had to be declared in Ireland before 1698: a return by John in 1694 would have been clandestine.
+- [FAIT] Children crossed with exchanged prisoners (February 1692); a packet boat from Brest was wrecked at Kenmare in November 1690.
+- [FAIT] Kilkenny's Catholic registers begin in 1754: Mathieu's birth and John's burial rest on no register.
+
+> [!NOTE]
+> The decisive documents are not indexed by name: SHD A1 1081-1083 (Irish refugees in France, 1691), AN Navy B3 (ports of Brest and Saint-Malo), Saint-Malo admiralty (AD 35, 9 B), Brest registers 1690-1696 online, to be browsed.
