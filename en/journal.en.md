@@ -744,3 +744,16 @@ Discovery · Files: EXIL.md §3.6
 
 > [!NOTE]
 > French online archives (Archives nationales, BnF catalogue) cannot be read by script: the next step goes through Engue's browser.
+
+### Analecta Hibernica no. 22 read: the five outlawed St Legers and Michael admitted under Limerick
+
+Discovery, Source · Files: EXIL.md §3.8, notes/2026-12-07-rapport-13.md
+
+- [FACT] The list of persons outlawed for high treason in Ireland published by Simms (1960) names "Anthony St Leidger, gent" (Kilkenny city), "Geoffrey St Leidger, Newtowne" and his son "James St Leidger FitzJeffery", "Geoffrey St Leidger, Dysort" and "Patrick St Leidger, Tullaghane".
+- [FACT] Michael St Leger of Fennerstown is admitted to the benefit of the articles of Limerick on 17 May 1692: the date the father gave.
+- [FACT] No John, no Laurence, and no St Leger in 1694. Patrick and Geoffrey of Dysart are in two different lists.
+- Parish registers: Pas-de-Calais is offline (new website); in Lille, the online Saint-Sauveur registers jump from 1715 to 1737, so no baptism of Jean-Bertin (1724).
+- Report no. 13 completed with all this before it is sent to the father.
+
+> [!NOTE]
+> Read in Engue's browser, on his free JSTOR account (one of the ten monthly reads).

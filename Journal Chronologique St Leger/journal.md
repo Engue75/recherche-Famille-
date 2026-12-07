@@ -744,3 +744,16 @@ Découverte · Fichiers : EXIL.md §3.6
 
 > [!NOTE]
 > Les archives françaises en ligne (Archives nationales, catalogue de la BnF) ne se lisent pas par programme : la suite passe par le navigateur d'Engue.
+
+### Analecta Hibernica n° 22 lu : les cinq St Leger proscrits et Michael admis à Limerick
+
+Découverte, Source · Fichiers : EXIL.md §3.8, notes/2026-12-07-rapport-13.md
+
+- [FAIT] La liste des proscrits pour haute trahison en Irlande publiée par Simms (1960) nomme « Anthony St Leidger, gent » (ville de Kilkenny), « Geoffrey St Leidger, Newtowne » et son fils « James St Leidger FitzJeffery », « Geoffrey St Leidger, Dysort » et « Patrick St Leidger, Tullaghane ».
+- [FAIT] Michael St Leger de Fennerstown est admis au bénéfice des articles de Limerick le 17 mai 1692 : c'est la date que donnait le père.
+- [FAIT] Ni John, ni Laurent, ni aucun St Leger en 1694. Patrick et Geoffrey de Dysart sont dans deux listes différentes.
+- Registres paroissiaux : le Pas-de-Calais est hors ligne (changement de site) ; à Lille, les registres de Saint-Sauveur en ligne sautent de 1715 à 1737, donc pas de baptême de Jean-Bertin (1724).
+- Rapport n° 13 complété avec tout cela avant l'envoi au père.
+
+> [!NOTE]
+> Lu dans le navigateur d'Engue, sur son compte JSTOR gratuit (une des dix lectures du mois).
