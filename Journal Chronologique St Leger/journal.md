@@ -889,3 +889,12 @@ Correction, Découverte, Piste · Fichiers : EXIL.md §3.10, HISTOIRE.md §4.1, 
 
 > [!NOTE]
 > À ouvrir à la main : le répertoire de Geoffray (1894). À demander : Genealogical Office de Dublin (pièce Hawkins du 24 février 1783), et au père le texte exact de l'acte « James condamné en 1695 ».
+
+### Rapport n° 19 au père : la généalogie Pattou relue
+
+Nouveau document · Fichiers : notes/2026-12-08-pattou-relu.md, notes/Rapport-19-Pattou-relu.pdf
+
+- Synthèse des trois vérifications du jour (preuves de 1783, exécutions de 1691 et 1695, lignée 1247-1543), avec le tableau des verdicts. PDF de 4 pages sur le Bureau (n° 19).
+
+> [!NOTE]
+> Le document est prêt à joindre au prochain mail au père.

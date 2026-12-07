@@ -879,3 +879,12 @@ Correction, Discovery, Lead · Files: EXIL.md §3.10, HISTOIRE.md §4.1, fouille
 
 > [!NOTE]
 > To open by hand: Geoffray's repertory (1894). To request: the Genealogical Office, Dublin (Hawkins document of 24 February 1783), and from Engue's father the exact text of the "James condemned in 1695" deed.
+
+### Report no. 19 to Engue's father: the Pattou genealogy re-read
+
+New document · Files: notes/2026-12-08-pattou-relu.md, notes/Rapport-19-Pattou-relu.pdf
+
+- Summary of the day's three checks (1783 proofs, 1691 and 1695 executions, the 1247-1543 line), with the table of verdicts. 4-page PDF on the Desktop (no. 19).
+
+> [!NOTE]
+> The document is ready to attach to the next email to Engue's father.
