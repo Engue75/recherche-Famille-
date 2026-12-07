@@ -53,6 +53,7 @@ t = re.sub(r'<p><img src="([^"]+)" alt="([^"]*)"></p>',
            r'<figure><img src="\1" alt="\2"><figcaption>\2</figcaption></figure>', t)
 open(p, 'w', encoding='utf-8').write(t)
 PY
+python3 "$(dirname "$0")/etiquettes.py" "$TMP/corps.html" pdf
 
 MOIS=$(LC_ALL=C date +%m)
 case "$MOIS" in 01) M=JANVIER;; 02) M=FÉVRIER;; 03) M=MARS;; 04) M=AVRIL;; 05) M=MAI;; 06) M=JUIN;; 07) M=JUILLET;; 08) M=AOÛT;; 09) M=SEPTEMBRE;; 10) M=OCTOBRE;; 11) M=NOVEMBRE;; 12) M=DÉCEMBRE;; esac
@@ -64,21 +65,46 @@ cat > "$TMP/doc.html" <<HTML
 <title>$TITRE — $SOUS_TITRE</title>
 $POLICES
 <style>
-  @page { size: A4; margin: 14mm 14mm; }
-  body { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; font-size: 9.6pt; line-height: 1.45; color: #1d1d1f; margin: 0; }
-  h2 { font-size: 13pt; color: #16233f; border-bottom: 1px solid #d9dee7; padding-bottom: 3pt; margin: 16pt 0 7pt; break-after: avoid; }
-  h3 { font-size: 10.8pt; color: #16233f; margin: 11pt 0 5pt; break-after: avoid; }
+  @page { size: A4; margin: 14mm 14mm 16mm; @bottom-right { content: counter(page); font-size: 8pt; color: #8a94a6; } }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1d1d1f; margin: 0; }
+  h2 { font-size: 12.5pt; color: #fff; background: #16233f; padding: 5pt 9pt; border-radius: 4pt; margin: 18pt 0 8pt; break-after: avoid; letter-spacing: .2pt; }
+  h3 { font-size: 10.8pt; color: #16233f; border-left: 3.5pt solid #b08d3c; padding: 1pt 0 1pt 7pt; margin: 13pt 0 6pt; break-after: avoid; }
   p { margin: 0 0 7pt; }
   ol, ul { margin: 0 0 8pt; padding-left: 15pt; }
   li { margin-bottom: 4pt; }
+  li::marker { color: #b08d3c; font-weight: 700; }
+  strong { color: #0f1a30; }
   a { color: #1a5fb4; text-decoration: none; }
   code { font-size: 8.6pt; background: #f3f4f6; padding: 0 2pt; }
   figure { margin: 6pt 0 8pt; break-inside: avoid; }
   figure img { max-width: 100%; max-height: 150mm; border: 1px solid #d9dee7; }
   figcaption { font-size: 8pt; color: #6b7280; margin-top: 3pt; }
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 10pt; font-size: 9pt; }
+  tr { break-inside: avoid; }
+  th { background: #16233f; color: #fff; text-align: left; padding: 4pt 6pt; font-weight: 600; }
+  td { padding: 4pt 6pt; border-bottom: 1px solid #e3e7ee; vertical-align: top; }
+  tr:nth-child(even) td { background: #f6f7fa; }
+  blockquote { margin: 6pt 0 9pt; padding: 6pt 10pt; background: #f6f1e4; border-left: 3pt solid #b08d3c; border-radius: 3pt; }
+  blockquote p:last-child { margin-bottom: 0; }
+  .tag { display: inline-block; font-size: 7.4pt; font-weight: 700; letter-spacing: .3pt; padding: 0.5pt 4.5pt; border-radius: 6pt; white-space: nowrap; vertical-align: 0.5pt; }
+  .tag-fait { color: #1e6b3a; background: #dcf2e3; border: 0.6pt solid #9fd6b2; }
+  .tag-index { color: #0f6466; background: #d8f0ef; border: 0.6pt solid #92d0cd; }
+  .tag-verif { color: #8a5300; background: #fdecc8; border: 0.6pt solid #f0c46d; }
+  .tag-hyp { color: #6a2c91; background: #efe2f7; border: 0.6pt solid #c9a3e0; }
+  ul > li.b-fait, ul > li.b-index, ul > li.b-verif, ul > li.b-hyp { list-style: none; margin-left: -15pt; }
+  li.b-fait, li.b-index, li.b-verif, li.b-hyp { padding: 2pt 0 2pt 8pt; border-left: 3pt solid; }
+  li.b-fait { border-color: #3aa564; } li.b-index { border-color: #2a9d99; } li.b-verif { border-color: #e0a526; } li.b-hyp { border-color: #9b59c6; }
 </style></head><body>
 HTML
 cat "$TMP/corps.html" >> "$TMP/doc.html"
+cat >> "$TMP/doc.html" <<'JS'
+<script>
+document.querySelectorAll('li').forEach(li => {
+  const t = [...li.querySelectorAll('.tag')].find(x => x.closest('li') === li);
+  if (t) li.classList.add('b-' + t.className.match(/tag-(\w+)/)[1]);
+});
+</script>
+JS
 echo '</body></html>' >> "$TMP/doc.html"
 
 # Couverture : une page à part (marge nulle), assemblée ensuite avec le corps.
