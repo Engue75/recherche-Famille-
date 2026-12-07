@@ -771,3 +771,13 @@ Découverte, Source, Correction · Fichiers : sources/actes-ormond-curtis.md, HI
 
 > [!NOTE]
 > Restent à lire en entier les actes de 1604, 1611 et 1613 (D. 3411, D. 3488, D. 3547), postérieurs à Curtis : seule une copie demandée à la NLI les donnera. Les pages des volumes de Curtis qui citent les St Leger sont réunies dans « Pièces jointes » sur le Bureau.
+
+### Rapport n° 14 au père : les actes Ormond, et le Patrick « de Kilkenny » identifié
+
+Nouveau document · Fichiers : notes/2026-12-07-rapport-14.md, notes/Rapport-14-Actes-Ormond-1282-1603.pdf, notes/img/2026-12-07-ormond-*.jpg, HISTOIRE.md §4.1, sources/actes-ormond-curtis.md
+
+- Rapport n° 14 au père, en PDF et en Word : les actes Ormond de Curtis, avec cinq extraits de pages (Richard vers 1413, l'acte de 1428, les témoins de 1544, le décret de 1550, l'échange de Loughill).
+- [HYPOTHÈSE forte] Le Patrick St Leger « of Kilkenny » de Curtis (1576-1603), receveur du comte en 1595 et clerc de la couronne du comté en 1596, est le greffier de Carrigan : second fils de James de Ballyfennon, mort le 21 février 1607-8. Ce n'est pas le Patrick de Tullaghanbrogue de 1550.
+
+> [!NOTE]
+> Questions posées au père : le livre des oncles donne-t-il la suite Patrick → Edmund → Oliver → Patrick, ou une Katherine St Leger ? Le Richard de 1413 et le Henry de Kilkenny de 1428 lui disent-ils quelque chose ?

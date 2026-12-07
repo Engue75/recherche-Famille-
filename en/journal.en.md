@@ -771,3 +771,13 @@ Discovery, Source, Correction · Files: sources/actes-ormond-curtis.md, HISTOIRE
 
 > [!NOTE]
 > The deeds of 1604, 1611 and 1613 (D. 3411, D. 3488, D. 3547) are later than Curtis: only a copy requested from the NLI will give their full text. The pages of Curtis's volumes that mention the St Legers are gathered in "Pièces jointes" on the Desktop.
+
+### Report no. 14 to the father: the Ormond deeds, and the Patrick "of Kilkenny" identified
+
+New document · Files: notes/2026-12-07-rapport-14.md, notes/Rapport-14-Actes-Ormond-1282-1603.pdf, notes/img/2026-12-07-ormond-*.jpg, HISTOIRE.md §4.1, sources/actes-ormond-curtis.md
+
+- Report no. 14 to the father, as PDF and Word: Curtis's Ormond deeds, with five page extracts (Richard around 1413, the 1428 deed, the 1544 witnesses, the 1550 decree, the Loughill exchange).
+- [STRONG HYPOTHESIS] Curtis's Patrick St Leger "of Kilkenny" (1576-1603), the earl's receiver in 1595 and clerk of the Crown for the county in 1596, is Carrigan's clerk: second son of James of Ballyfennon, died 21 February 1607-8. He is not the Patrick of Tullaghanbrogue of 1550.
+
+> [!NOTE]
+> Questions put to the father: does the uncles' book give the line Patrick → Edmund → Oliver → Patrick, or a Katherine St Leger? Do the Richard of 1413 and the Henry of Kilkenny of 1428 mean anything to him?
