@@ -830,3 +830,14 @@ Check · Files: fouille/rapports/2026-12-07-chichester-lu-en-entier.md, notes/im
 
 > [!NOTE]
 > These decisions are the annotation of a single copy. The Irish Manuscripts Commission edition (2025) would show whether they are final decisions.
+
+### New family tree, with the findings in red
+
+New document · Files: arbre/construire.py, arbre/arbre.html, arbre/Arbre-St-Leger.pdf
+
+- Tree redrawn from the father's tree (1641-1696) and the 4 December tree, updated with the findings up to 7 December: 53 people on three plates (the origins 1200-1597, Tullaghanbrogue 1597-1696, France 1696 to today), plus the ten findings that change the tree.
+- Key: red box = person found by the research (19); red dot = new fact about a person already known (15); gold = direct line; solid line = link written in a record, dashes = family or to be checked, dots = hypothesis or unknown generations.
+- Page on [claude.ai](https://claude.ai/artifact/TUXh8k6YPvz7NZu2vEbifE) (private) and a 4-page A3 PDF on the Desktop (no. 17). The tree itself is in French for now.
+
+> [!NOTE]
+> Statuses are those of the research file: the direct line after 1597 and most dashed links come from the family. The link between the Patrick of 1494 and the two branches is a hypothesis and is drawn as one. English version of the tree still to do.

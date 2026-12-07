@@ -840,3 +840,14 @@ Vérification · Fichiers : fouille/rapports/2026-12-07-chichester-lu-en-entier.
 
 > [!NOTE]
 > Ces décisions sont l'annotation d'un seul exemplaire. L'édition de l'Irish Manuscripts Commission (2025) dirait si ce sont des décisions finales.
+
+### Nouvel arbre de la famille, avec les trouvailles en rouge
+
+Nouveau document · Fichiers : arbre/construire.py, arbre/arbre.html, arbre/Arbre-St-Leger.pdf
+
+- Arbre refait à partir de l'arbre du père (1641-1696) et de celui du 4 décembre, mis à jour avec les trouvailles jusqu'au 7 décembre : 53 personnes en trois planches (les origines 1200-1597, Tullaghanbrogue 1597-1696, la France 1696-aujourd'hui), plus la liste des dix trouvailles qui changent l'arbre.
+- Code de lecture : case rouge = personne trouvée par la recherche (19) ; point rouge = fait nouveau sur une personne déjà connue (15) ; or = lignée directe ; trait plein = lien écrit dans une archive, tirets = famille ou à vérifier, pointillés = hypothèse ou générations inconnues.
+- Page sur [claude.ai](https://claude.ai/artifact/TUXh8k6YPvz7NZu2vEbifE) (privée) et PDF A3 de 4 pages sur le Bureau (n° 17).
+
+> [!NOTE]
+> Les statuts restent ceux du dossier : la lignée directe après 1597 et la plupart des liens en tirets viennent de la famille. Le lien entre le Patrick de 1494 et les deux branches est une hypothèse, dessinée comme telle. Version anglaise de l'arbre à faire.
