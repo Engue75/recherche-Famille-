@@ -923,3 +923,13 @@ Discovery · Files: EXIL.md §3.11, fouille/rapports/2026-12-07-F0-navigateur-bu
 
 > [!NOTE]
 > Neither pedigree names George or Tullaghanbrogue. [HYPOTHESIS] The John of 1737 would be a brother of Mathieu and Antoine; his will and Henry Meagh's are the next documents to find. Ask Engue's father for the source of "Patrick Salinger, 1702".
+
+### The 1989-1991 book: not online; "baron de Tullaghane" in 1947
+
+Check · Files: fouille/rapports/2026-12-08-G-livre-1989-en-ligne.md
+
+- [FACT] *Les Saint Leger à travers l'histoire*, by Maurice and Bernard de Saint Leger (Jarrie): vol. 1 in 1989 (VI-566-79 pp.), vol. 2 in 1991 (220-XXIV pp.) ([BnF, vol. 1](https://catalogue.bnf.fr/ark:/12148/cb350584484); [vol. 2](https://catalogue.bnf.fr/ark:/12148/cb35511711z)). [NEGATIVE FACT] No version online, whole or in extracts (archive.org, Open Library, Google Books, HathiTrust, Calameo, Scribd, stleger.info). Engue's father has a copy.
+- [FACT] [stleger.info](https://www.stleger.info/annonces/fourretout34.htm): among the children of Justin Maurice de Saint Léger (1829-1896), "Henri Edouard de Saint Léger 1876-1947 baron de Tullaghane". The Irish place-name was still borne in the French branch in the twentieth century.
+
+> [!NOTE]
+> [HYPOTHESIS] Justin Maurice may be the "Monsieur Jean Maurice de St. Leger, Paris" who supplied the pedigree printed by Carrigan (vol. 3, p. 203).

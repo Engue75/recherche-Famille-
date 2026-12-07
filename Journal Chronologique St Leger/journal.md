@@ -933,3 +933,13 @@ Découverte · Fichiers : EXIL.md §3.11, fouille/rapports/2026-12-07-F0-navigat
 
 > [!NOTE]
 > Aucun des deux arbres ne nomme George ni Tullaghanbrogue. [HYPOTHÈSE] Le John de 1737 serait un frère de Mathieu et d'Antoine ; son testament et celui d'Henry Meagh sont les prochaines pièces à chercher. Demander au père la source de « Patrick Salinger, 1702 ».
+
+### Le livre de 1989-1991 : pas en ligne ; « baron de Tullaghane » en 1947
+
+Vérification · Fichiers : fouille/rapports/2026-12-08-G-livre-1989-en-ligne.md
+
+- [FAIT] *Les Saint Leger à travers l'histoire*, par Maurice et Bernard de Saint Leger (Jarrie) : tome 1 en 1989 (VI-566-79 p.), tome 2 en 1991 (220-XXIV p.) ([BnF, tome 1](https://catalogue.bnf.fr/ark:/12148/cb350584484) ; [tome 2](https://catalogue.bnf.fr/ark:/12148/cb35511711z)). [FAIT NÉGATIF] Aucune version en ligne, ni entière ni en extraits (archive.org, Open Library, Google Books, HathiTrust, Calameo, Scribd, stleger.info). Le père d'Engue en a un exemplaire.
+- [FAIT] [stleger.info](https://www.stleger.info/annonces/fourretout34.htm) : parmi les enfants de Justin Maurice de Saint Léger (1829-1896), « Henri Edouard de Saint Léger 1876-1947 baron de Tullaghane ». Le nom du lieu irlandais était donc encore porté dans la branche française au XXe siècle.
+
+> [!NOTE]
+> [HYPOTHÈSE] Justin Maurice est peut-être le « Monsieur Jean Maurice de St. Leger, Paris » qui a fourni le pedigree publié par Carrigan (vol. 3, p. 203).
