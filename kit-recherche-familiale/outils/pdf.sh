@@ -124,7 +124,7 @@ $POLICES
   .cover .d { font-family: "IM Fell English SC", Georgia, serif; font-size: 10pt; letter-spacing: 3pt; margin-top: 10mm; }
 </style></head><body>
 <section class="cover">$COUV_IMG
-<div class="t">$TITRE</div><div class="s">$SOUS_TITRE</div><div class="d">$BANDEAU · $M $(date +%Y)</div></section>
+<div class="t">$TITRE</div><div class="s">$SOUS_TITRE</div><div class="d">$BANDEAU · ${COUV_DATE:-$M $(date +%Y)}</div></section>
 </body></html>
 HTML
 

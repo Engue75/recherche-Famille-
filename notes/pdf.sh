@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Met en page un rapport au père (notes/*.md → HTML → Chrome), avec la couverture au blason.
+# COUV_DATE="OCTOBRE 2026" garde la date de couverture d'un ancien rapport qu'on refait.
 # Usage : notes/pdf.sh notes/AAAA-MM-JJ-sujet.md "Titre" "Sous-titre" notes/Nom-du-rapport.pdf ["n - Nom sur le Bureau.pdf"]
 # Marche sur le Mac (Google Chrome) et en session cloud (Chromium de /opt/pw-browsers, ou CHROME=…).
 # Les polices IM Fell sont téléchargées par curl et chargées en local : le Chromium des sessions cloud
@@ -115,7 +116,7 @@ $POLICES
   .cover .d { font-family: "IM Fell English SC", Georgia, serif; font-size: 10pt; letter-spacing: 3pt; margin-top: 10mm; }
 </style></head><body>
 <section class="cover"><img src="file://$REPO/blason.jpg" alt="Armes de la famille de Saint Leger">
-<div class="t">$TITRE</div><div class="s">$SOUS_TITRE</div><div class="d">RECHERCHE ST LEGER · $M $(date +%Y)</div></section>
+<div class="t">$TITRE</div><div class="s">$SOUS_TITRE</div><div class="d">RECHERCHE ST LEGER · ${COUV_DATE:-$M $(date +%Y)}</div></section>
 </body></html>
 HTML
 
