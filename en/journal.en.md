@@ -721,3 +721,16 @@ Discovery · Files: sources/lodge-patentes-1607-1639.md §7 and §8, EXIL.md §3
 
 > [!NOTE]
 > The second reading of "fitz George" does not destroy the family's line of descent, but it shows that it rests on a first name borne by at least two Georges in Kilkenny. A document naming Anthony's father, or John's grandfather, is still to be found.
+
+### In Engue's Chrome: 24 Ormond deeds in Dublin, and the St Leger files of the BnF
+
+Discovery, Source · Files: HISTOIRE.md §4.1, SOURCES.md, EXIL.md §3.3 and §3.6
+
+- [FACT] The catalogue of the National Library of Ireland describes 24 original St Leger deeds in the Ormond archives, from 1235 to 1613. They fill the 1247-1543 gap: William grants lands in Rosconnell to his son James in 1317, a John St Leger appears in 1333 and 1366, a Henry in 1428, and Edmund and Oliver Sentleger lease Rosconnell to the Bergyns and Mac Gillepatricks from 1500 to 1537.
+- [FACT] In 1613 the mayor of Kilkenny is ordered to inquire into the estate of a deceased "James St. Leger". [HYPOTHESIS] James of Ballyfennon or a namesake.
+- [FACT] Ulysse Robert's repertory (BnF) gives the "Saint-Léger" files of the Cabinet des titres: Pièces originales 2760, Dossiers bleus 388, Nouveau d'Hozier 206, Chérin 183. The ND 206 reference given by the father is correct. Gallica blocks Engue's address, even in his browser.
+- [FACT] At Kew, the catalogue confirms John St Leger among the French officers taken in Scotland in 1746 (SP 36/85 to 36/161). The English search across all spellings (Sellinger, Sentleger, Sallinger, Leidger…) adds no St Leger from Kilkenny.
+
+> [!NOTE]
+> The Ormond deeds can be read in full in Curtis's *Calendar of Ormond Deeds*, or on site at the NLI (manuscripts reading room). JSTOR (Analecta Hibernica no. 22) requires a free account that Engue must create.
+

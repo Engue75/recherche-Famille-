@@ -123,6 +123,21 @@ Cette section situe Grove dans son environnement archéologique large ; elle ne 
 - **[OCR, À VÉRIFIER]** Jalons des XV<sup>e</sup>-XVI<sup>e</sup> siècles : un Patrick St Leger « chief of his nation » en 1502 (Carrigan, vol. 3, p. 378) ; « Slygger of Tolleghanbroge » en 1537 (p. 201) ; un Edmund Sentleger, clerc, présenté au vicariat de « Tullighanebroge » le 25 octobre 1565 (fiant d'Élisabeth n° 769, 11<sup>e</sup> rapport du Deputy Keeper, [vue 113](https://archive.org/details/op1250640-1001/page/n113/mode/1up)).
 - **[FAIT, relu sur l'image]** Fiant n° 4387 du 20 mai 1584 : « Oliver Sentleger, of Tullaghan broge » (15<sup>e</sup> rapport, p. 37, [vue 40](https://archive.org/details/op1251438-1001/page/n40/mode/1up)).
 - Trou documentaire : après le partage de 1247, aucun acte lu ne nomme le seigneur de Tullaghanbrogue avant Patrick (1543). À lire : le *Calendar of Ormond Deeds* (vol. 1-2 introuvables en ligne, vol. 3 en prêt seulement), les manuscrits Graves (acte de 1366).
+- **[FAIT, notices du catalogue] Les actes Ormond conservés à la Bibliothèque nationale d'Irlande** (catalogue.nli.ie, recherche « St. Leger » Kilkenny, Sentleger, Sentledger, lue le 2026-12-07 dans le Chrome d'Engue). La NLI garde les originaux (cotes « D. »), non numérisés ; seules les notices se lisent. Elles comblent en partie le trou de 1247-1543 :
+  - v. 1235 (D. 128) : la charte de Duiske ci-dessus (rivière de « Tullaghanbrogue »).
+  - 6 avril 1317 (D. 627) : William de Sancto Leodegario donne à son fils James des terres à « Balyustre et Kylhalary in the tenement of Rosconyll ».
+  - janv. 1328 (D. 699) : William donne à William de Bermingham sa terre de Shanboth.
+  - juin 1333 (D. 758) : William Purcell cède à John de Sancto Leodegario ses droits à « Leauvghyll, Balyesk, Castellemarge » en Odogh.
+  - 20 mars 1366 (D. 1111) : quittance de John de Sancto Leodegario à John et Johanna Cotterel (Kiltram, Flemyngeston, Dounfert, Kells) : c'est l'acte de 1366 des manuscrits Graves.
+  - 8 mars 1428 (D. 1608) : « Willig » Sentleger donne à Henry Sentleger le manoir de « Lewghill, Ballioskill, Castellwaringe … Lyanegrene ».
+  - 1500/1501, 1511, 1521 : Edmund Sentleger loue Rosconyll, Lauchill et Baluskill aux Mac Gillepatrick et aux Bergyn ; 8 mars 1537 : Oliver Sentledger à Rory O'Bergyn (cote lue D. 1981 pour les trois, [À VÉRIFIER]).
+  - 1543-1544 (D. 2398) : inspeximus d'un bref et d'un décret sur le titre de James Sentleger à « Ballyfennowe, Kilbrenny and Kilnebolde ».
+  - 12 févr. 1550 (D. 2538) : la comtesse Johan d'Ormond donne à Sir James Sentleger des terres à Opane. Nov.-déc. 1550 (D. 2546) : litige entre Patrick Sentleger et Sir Bryan FitzPatrick (Rosconell, Lawghyll, Ballyosker).
+  - 8 juill. 1560 (D. 2661) : Robert Sentleger et le comte d'Ormond, terre entre « Fennonstown » et Palmerstown. 20 févr. 1575 (D. 2884) : Robert reçoit Ballydowle pour 21 ans. 28 mai 1576 (D. 2913) : Patrick reçoit « the chief mansion-place, or garden and lands of Dennaghes (?) ».
+  - 1570 (D. 2765), 1595-1596 (D. 3241), 1603 (D. 3305), 1604 (D. 3411) : James puis Patrick Sentleger fidéicommissaires (feoffees) des Butler d'Ormond.
+  - 14 avril 1611 (D. 3488) : fine entre Edmond St Leger et le comte d'Ormond pour « Derrynestocke ».
+  - 23 sept. 1613 (D. 3547) : commission au maire de Kilkenny pour une enquête post mortem sur les biens de Peter et Maurice Baron alias Fitzgerald « and James St. Leger ». [HYPOTHÈSE] James de Ballyfennon († 1597) ou un James mort vers 1613.
+  - **[HYPOTHÈSE]** Rosconnell, Lauchill (Lewghill), Ballyoskill : le second fief de 1247 (« Rosconnyl ») reste aux St Leger de 1317 à 1550. Les textes complets sont dans le *Calendar of Ormond Deeds* de Curtis.
 
 ### 4.2 Généalogie des St Leger et pardons Tudor (1526-1600)
 

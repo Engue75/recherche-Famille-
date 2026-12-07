@@ -354,6 +354,9 @@ Trois textes directement cités par le SMR ont été localisés avec leur identi
 → seul le volume 3 a été retrouvé sur archive.org (`calendaroformond03ormo`) ; les autres volumes publiés (1932-1943) n'ont pas été localisés avec les requêtes testées.
 **Statut** : [FAIT vol. 3 / À VÉRIFIER autres volumes]
 
+**Catalogue de la NLI** (`catalogue.nli.ie`) : les originaux des actes Ormond y sont décrits un par un (cotes « D. »), avec date, parties et lieux. Accessible dans le Chrome d'Engue (pas depuis une session cloud). 24 notices St Leger relevées le 2026-12-07 (HISTOIRE.md §4.1). Pages de résultats lisibles par `fetch` depuis la page ; non numérisés.
+**Statut** : [FAIT]
+
 #### 6.5 Sources non confirmées cette session
 
 - **Irish Fiants** : non retrouvés sur archive.org avec les formulations testées (« irish fiants », « fiants ») → [À VÉRIFIER]. Probablement disponibles sous le titre des *Reports of the Deputy Keeper of the Public Records in Ireland* (7e-22e rapports, XIXe s.), non recherchés sous ce titre cette session.
