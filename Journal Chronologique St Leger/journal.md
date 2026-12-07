@@ -816,3 +816,16 @@ Dossier, Nouveau document · Fichiers : fouille/, .claude/agents/fouilleur.md, n
 
 > [!NOTE]
 > Pistes nouvelles à tester : les « cinq prêtres » de Patrick pourraient être des cautions de l'enregistrement des prêtres de 1704 (hypothèse) ; l'enquête du 25 avril 1694 reste sans source identifiée.
+
+### Pilote 1690-1696 : cinq fouilles, les cinq prêtres de Patrick, la procédure « outre-mer » de 1696
+
+Découverte, Correction, Nouveau document · Fichiers : fouille/rapports/, notes/2026-12-07-demande-shd.md
+
+- [FAIT, relu sur l'image] Liste imprimée des prêtres enregistrés en juillet 1704 ([archive.org](https://archive.org/details/bim_eighteenth-century_a-list-of-the-names-of-t_1705/page/n76/mode/1up), fol. 37-38) : « Patrick St. Leger of the City of Kilkenny, Merchant » est caution à 50 livres de cinq prêtres (Ryan, Headen, Michael Phelane, Martin Archer, Marcus Shee), soit 250 livres, la somme de la tradition familiale. C'est une caution de bonne conduite, pas un parrainage.
+- [FAIT, relu sur l'image] 17e rapport du Deputy Keeper (1885), p. 16-18 ([archive.org](https://archive.org/details/op1251609-1001)) : commission du 24 février 1696 pour rechercher les personnes « in rebellion in parts beyond the sea » ; enquêtes de Kilkenny le 6 mars 1696 ; proclamation de la ville de Kilkenny le 6 novembre 1696 (date de la proscription d'Anthony). Les proscriptions de 1691 sont du 20 avril (comté, Gracetown) et du 21 avril (ville, Tholsel).
+- Correction : aucune enquête du 25 avril 1694 à Kilkenny dans les sources lues ; les cinq St Leger sont proscrits en avril 1691.
+- [FAIT, relu sur l'image] Chichester House (1701), lu dans le navigateur d'Engue : Anthony St Leger témoin de deux actes de la famille Rothe, à Kilkenny (29 novembre 1685, maison de pierre d'Edward Cadan) et en 1689 (succession de John Roth, ancien propriétaire Michael Roth).
+- Fouilles C, D, E : rien sur la traversée des orphelins ni sur le sort d'Anthony après 1696 ; loi de 1695-1696 contre l'envoi d'enfants à l'étranger (7 Guillaume III c. 4, OCR seulement) ; pas de contrôle de troupes avant 1716 au SHD : demande préparée sur la correspondance de la Guerre (GR A1 1285, 1329…).
+
+> [!NOTE]
+> [HYPOTHÈSE forte] En mars 1696, Anthony était tenu pour réfugié outre-mer, pas pour mort ; les enquêtes elles-mêmes ont brûlé en 1922. L'identité du proscrit « fitz George » avec le grand-père des orphelins (fils de Geoffroy en 1777) reste à prouver.

@@ -806,3 +806,16 @@ Dossier, New document · Files: fouille/, .claude/agents/fouilleur.md, notes/202
 
 > [!NOTE]
 > New leads to test: Patrick's "five priests" could be sureties in the 1704 registration of priests (hypothesis); the inquest of 25 April 1694 still has no identified source.
+
+### 1690-1696 pilot: five digs, Patrick's five priests, the "beyond the sea" procedure of 1696
+
+Discovery, Correction, New document · Files: fouille/rapports/, notes/2026-12-07-demande-shd.md
+
+- [FACT, checked on the image] Printed list of the priests registered in July 1704 ([archive.org](https://archive.org/details/bim_eighteenth-century_a-list-of-the-names-of-t_1705/page/n76/mode/1up), fol. 37-38): "Patrick St. Leger of the City of Kilkenny, Merchant" stands surety for £50 for five priests (Ryan, Headen, Michael Phelane, Martin Archer, Marcus Shee), £250 in all, the sum of the family tradition. It is a surety for good behaviour, not sponsorship.
+- [FACT, checked on the image] 17th Report of the Deputy Keeper (1885), pp. 16-18 ([archive.org](https://archive.org/details/op1251609-1001)): commission of 24 February 1696 to find who were "in rebellion in parts beyond the sea"; Kilkenny inquisitions on 6 March 1696; proclamation for the city of Kilkenny on 6 November 1696 (the date of Anthony's outlawry). The 1691 outlawries are of 20 April (county, Gracetown) and 21 April (city, Tholsel).
+- Correction: no Kilkenny inquest of 25 April 1694 in the sources read; the five St Legers were outlawed in April 1691.
+- [FACT, checked on the image] Chichester House (1701), read in Engue's browser: Anthony St Leger witnesses two Rothe family deeds, at Kilkenny (29 November 1685, Edward Cadan's stone house) and in 1689 (John Roth's estate, former proprietor Michael Roth).
+- Digs C, D, E: nothing on the orphans' crossing or on Anthony's fate after 1696; 1695-1696 act against sending children abroad (7 Will. III c. 4, OCR only); no muster rolls before 1716 at the SHD: a request is drafted on the War correspondence (GR A1 1285, 1329…).
+
+> [!NOTE]
+> [STRONG HYPOTHESIS] In March 1696 Anthony was held to be a refugee beyond the sea, not dead; the inquisitions themselves burned in 1922. That the "fitz George" outlaw is the orphans' grandfather (son of Geoffrey in 1777) remains to be proved.
