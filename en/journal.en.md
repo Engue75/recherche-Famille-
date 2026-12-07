@@ -757,3 +757,17 @@ Discovery, Source · Files: EXIL.md §3.8, notes/2026-12-07-rapport-13.md
 
 > [!NOTE]
 > Read in Engue's browser, on his free JSTOR account (one of the ten monthly reads).
+
+### The full text of the Ormond deeds: four generations of lords, and the Loughill exchange before 1589
+
+Discovery, Source, Correction · Files: sources/actes-ormond-curtis.md, HISTOIRE.md §4.1 and §4.7, SOURCES.md
+
+- [FACT] The six volumes of Curtis's *Calendar of Ormond Deeds* (1932-1943) are free PDFs on the [Irish Manuscripts Commission's website](https://www.irishmanuscripts.ie/digital/Calendar%20of%20Ormond%20Deeds%20Vol.%20I.%201172-1350/Calendar%20of%20Ormond%20Deeds%20Vol.%20I.%201172-1350.pdf) (here vol. I). They give the text of almost all the St Leger deeds at the NLI, and some forty further mentions: full survey in `sources/actes-ormond-curtis.md`.
+- [FACT] On 20 November 1550, Patrick Sentleger of Tullaghanbrogue sets out his descent before the Court of Chancery: his great-grandfather Patrick, then Edmund, then Oliver, then himself (read on the page image).
+- [FACT] In 1543-1544, James of Ballyfennon proves the possession of his grandfather Patrick and his father William; Katherine St Leger, a widow aged 90, daughter of Patrick, gives evidence. A "Patrick Sieger alias de sancto Leodegario, principal of his nation" is at Burnchurch in 1494.
+- [FACT] Tullaghanbrogue is half a knight's fee owing 20 shillings of royal service around 1400; around 1413 they are paid by a Richard St Leger. William de St Leger is seneschal of Kilkenny in 1312.
+- [FACT] Between 1589 and 1593, Ormond tenants depose that the earl holds Loughill "accordinge the exchannge past betwene his lordship and St. Leger": the fines of 1611 confirm an exchange already made.
+- Corrections: the 1550 "grant" is a five-year lease to James St Leger, vicar of Knocktopher; the 1576 lease is to Patrick St Leger "of Kilkenny". [HYPOTHESIS] The deed dated 1333 has the same witnesses as the one of 1428: it may be of 1429.
+
+> [!NOTE]
+> The deeds of 1604, 1611 and 1613 (D. 3411, D. 3488, D. 3547) are later than Curtis: only a copy requested from the NLI will give their full text. The pages of Curtis's volumes that mention the St Legers are gathered in "Pièces jointes" on the Desktop.

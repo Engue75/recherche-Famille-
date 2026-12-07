@@ -757,3 +757,17 @@ Découverte, Source · Fichiers : EXIL.md §3.8, notes/2026-12-07-rapport-13.md
 
 > [!NOTE]
 > Lu dans le navigateur d'Engue, sur son compte JSTOR gratuit (une des dix lectures du mois).
+
+### Le texte complet des actes Ormond : quatre générations de seigneurs, et l'échange de Loughill avant 1589
+
+Découverte, Source, Correction · Fichiers : sources/actes-ormond-curtis.md, HISTOIRE.md §4.1 et §4.7, SOURCES.md
+
+- [FAIT] Les six volumes du *Calendar of Ormond Deeds* de Curtis (1932-1943) sont en PDF libre sur le [site de l'Irish Manuscripts Commission](https://www.irishmanuscripts.ie/digital/Calendar%20of%20Ormond%20Deeds%20Vol.%20I.%201172-1350/Calendar%20of%20Ormond%20Deeds%20Vol.%20I.%201172-1350.pdf) (ici le vol. I). Le texte de presque tous les actes St Leger de la NLI y est, avec une quarantaine d'autres mentions : relevé complet dans `sources/actes-ormond-curtis.md`.
+- [FAIT] Le 20 novembre 1550, Patrick Sentleger de Tullaghanbrogue expose sa filiation devant la Chancellerie : son arrière-grand-père Patrick, puis Edmund, puis Oliver, puis lui (relu sur l'image).
+- [FAIT] En 1543-1544, James de Ballyfennon prouve la possession de son grand-père Patrick et de son père William ; témoigne Katherine St Leger, veuve, 90 ans, fille de Patrick. Un « Patrick Sieger alias de sancto Leodegario, principal of his nation » est à Burnchurch en 1494.
+- [FAIT] Tullaghanbrogue est un demi-fief de chevalier qui doit 20 shillings de service royal vers 1400 ; vers 1413, ils sont payés par un Richard St Leger. William de St Leger est sénéchal de Kilkenny en 1312.
+- [FAIT] Entre 1589 et 1593, des tenanciers d'Ormond déposent que le comte tient Loughill « accordinge the exchannge past betwene his lordship and St. Leger » : les fines de 1611 confirment un échange déjà fait.
+- Corrections : la « donation » de 1550 est un bail de cinq ans à James St Leger, vicaire de Knocktopher ; le bail de 1576 est fait à Patrick St Leger « of Kilkenny ». [HYPOTHÈSE] L'acte daté de 1333 a les mêmes témoins que celui de 1428 : il serait de 1429.
+
+> [!NOTE]
+> Restent à lire en entier les actes de 1604, 1611 et 1613 (D. 3411, D. 3488, D. 3547), postérieurs à Curtis : seule une copie demandée à la NLI les donnera. Les pages des volumes de Curtis qui citent les St Leger sont réunies dans « Pièces jointes » sur le Bureau.

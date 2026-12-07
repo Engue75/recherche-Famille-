@@ -61,7 +61,7 @@ Cadre légal détaillé → `CADRE_LEGAL.md` (écrit par un autre agent, non rep
 | Tithe Applotment Books (1823-1837) | Exploitants de la paroisse (indexée « Grove ») et porteurs du nom | Site NAI hors ligne ; copies archivées (Wayback Machine) | [FAIT] paroisse « Grove » (copies de 2014) · [À VÉRIFIER] reste du comté | `titheapplotmentbooks.nationalarchives.ie` hors service ; Wayback : HTTP 429 après lecture en masse, à ne pas refaire | Public / NAI |
 | Irish Roots (`app.irishroots.ie`) | Comptes par nom et par townland (TAB, Griffith's, recensements) | HTML | [À VÉRIFIER] source secondaire, à recouper | HTTP 200 ; conditions d'usage : pas de collecte automatisée, pages isolées seulement | Données NAI + OpenStreetMap |
 | Registry of Deeds | Transactions foncières enregistrées depuis 1708 | Index + mémoriaux, salle de lecture Dublin | [HYPOTHÈSE procédure] | Non testé cette session | Public / Tailte Éireann |
-| Calendar of Ormond Deeds | Actes de la seigneurie d'Ormond (dont Kilkenny) | Volume numérisé, éd. Curtis/IMC | [FAIT] | `archive.org/details/calendaroformond03ormo` (vol. 3) | Domaine public |
+| Calendar of Ormond Deeds | Actes de la seigneurie d'Ormond (dont Kilkenny), 1172-1603 | 6 vol., éd. Curtis/IMC, PDF image avec couche texte | [FAIT] | Site de l'IMC, `irishmanuscripts.ie/digital/Calendar of Ormond Deeds Vol. I. 1172-1350/…` (même schéma pour II à VI) ; relevé St Leger : `sources/actes-ormond-curtis.md` | Domaine public (Curtis † 1943), téléchargement libre |
 | Irish Fiants (Tudor) | Concessions royales XVIe s. | Reports of the Deputy Keeper (repro.) | [À VÉRIFIER] | Non localisé sur archive.org avec les requêtes testées cette session | — |
 | *Inquisitionum...repertorium* (Hardiman, 1826) | Inquisitions post-mortem (manoir de Tullaghanbrogue, 1607/1626-7) | 2 volumes numérisés | [FAIT existence / À VÉRIFIER vol. I = Lagenia] | `archive.org/details/india.history.resource.77918` (Vol. I) et `.77919` (Vol. II) | Domaine public |
 | Civil Survey 1654-6 | Description des terres, paroisse par paroisse | Volumes IMC (Simington) | [À VÉRIFIER — comté de Kilkenny probablement absent] | Seul un volume Waterford avec appendice partiel « Kilkenny city and liberties » identifié | Public |
@@ -351,10 +351,10 @@ Trois textes directement cités par le SMR ont été localisés avec leur identi
 **Statut** : [FAIT existence des deux volumes / À VÉRIFIER Vol. I = Lagenia]
 
 **Calendar of Ormond Deeds** (éd. Curtis, Irish Manuscripts Commission)
-→ seul le volume 3 a été retrouvé sur archive.org (`calendaroformond03ormo`) ; les autres volumes publiés (1932-1943) n'ont pas été localisés avec les requêtes testées.
-**Statut** : [FAIT vol. 3 / À VÉRIFIER autres volumes]
+→ les six volumes (1932-1943) sont en PDF libre sur le site de l'Irish Manuscripts Commission (« digital editions ») : téléchargés le 2026-12-07 (HTTP 200, 24 à 42 Mo chacun, couche texte exploitable). Sur archive.org, seul le vol. 3 existe (`calendaroformond03ormo`, prêt seulement). Le même site donne aussi *Irish Monastic and Episcopal Deeds from the Ormond Collection* (1936). Relevé : `sources/actes-ormond-curtis.md`.
+**Statut** : [FAIT]
 
-**Catalogue de la NLI** (`catalogue.nli.ie`) : les originaux des actes Ormond y sont décrits un par un (cotes « D. »), avec date, parties et lieux. Accessible dans le Chrome d'Engue (pas depuis une session cloud). 24 notices St Leger relevées le 2026-12-07 (HISTOIRE.md §4.1). Pages de résultats lisibles par `fetch` depuis la page ; non numérisés.
+**Catalogue de la NLI** (`catalogue.nli.ie`) : les originaux des actes Ormond y sont décrits un par un (cotes « D. »), avec date, parties et lieux. Accessible dans le Chrome d'Engue (pas depuis une session cloud). 24 notices St Leger relevées le 2026-12-07 (HISTOIRE.md §4.1). Pages de résultats lisibles par `fetch` depuis la page ; non numérisés. Leur texte est dans Curtis, sauf la charte de Duiske (D. 128, publiée par Bernard en 1918) et les actes de 1604-1613 (D. 3411, D. 3488, D. 3547), postérieurs à son dernier volume.
 **Statut** : [FAIT]
 
 #### 6.5 Sources non confirmées cette session
