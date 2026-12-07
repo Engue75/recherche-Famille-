@@ -942,3 +942,12 @@ New document · Files: notes/2026-12-08-registres-de-dublin.md, .gitignore
 
 > [!NOTE]
 > The images from the National Library of Ireland (reproduction rights) stay out of the public repository: `notes/img-nli/` and this report's PDF are excluded by `.gitignore`. Only the text is published.
+
+### Summary of 7 and 8 December (no. 22)
+
+New document · Files: notes/2026-12-08-synthese.md, notes/Synthese-8-decembre-2026.pdf
+
+- Summary for Father of reports nos. 18 to 21 and the no. 20 overview, with what was found since: Chichester House read in full, Patrick a witness in 1729, John Nowlan outlawed, Bernard de Saint-Leger's essay (1972), the 1989-1991 book and the "baron de Tullaghane" of 1947. 8-page PDF and Word, on the Desktop as no. 22.
+
+> [!NOTE]
+> No new discovery in this document: it repeats facts already in the journal.

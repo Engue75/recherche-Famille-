@@ -952,3 +952,12 @@ Nouveau document · Fichiers : notes/2026-12-08-registres-de-dublin.md, .gitigno
 
 > [!NOTE]
 > Les images de la Bibliothèque nationale d'Irlande (droits de reproduction) restent hors du dépôt public : `notes/img-nli/` et le PDF de ce rapport sont exclus par `.gitignore`. Seul le texte est publié.
+
+### Synthèse des 7 et 8 décembre (n° 22)
+
+Nouveau document · Fichiers : notes/2026-12-08-synthese.md, notes/Synthese-8-decembre-2026.pdf
+
+- Synthèse pour le père des rapports n° 18 à 21 et du sommaire n° 20, avec ce qui a été trouvé depuis : Chichester House lu en entier, Patrick témoin en 1729, John Nowlan proscrit, le texte de Bernard de Saint-Leger (1972), le livre de 1989-1991 et le « baron de Tullaghane » de 1947. PDF de 8 pages et Word, sur le Bureau sous le n° 22.
+
+> [!NOTE]
+> Aucune découverte nouvelle dans ce document : il reprend des faits déjà au journal.
