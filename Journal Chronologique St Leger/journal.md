@@ -709,3 +709,15 @@ Découverte, Correction, Nouveau document, Dossier · Fichiers : EXIL.md §3.8, 
 
 > [!NOTE]
 > Trois sources du père ne se lisent pas en ligne : Analecta Hibernica n° 22, Burtchaell (1888) et le manuscrit Graves 2081. Les photocopies des oncles sont demandées, ainsi que les pages de D'Alton sur les rapparees.
+
+### Deux actes de Lodge lus sur l'image : Fennerstown en 1639, et un autre George St Leger en 1609
+
+Découverte · Fichiers : sources/lodge-patentes-1607-1639.md §7 et §8, EXIL.md §3.8
+
+- [FAIT] Le 10 avril 1639, James St Leger reçoit de la Couronne « Tenorstowne, alias Ballyfenon, Killnebolt, Killbrenin, Lisdonin, & Gortglogh » : c'est Fennerstown, la terre de la branche de Newtown.
+- [FAIT] Le 14 juin 1609, Edmund St Leger de Tullaghanbrogue et un « George St Leger of Kilkenny, Merchant » vendent ensemble une moitié de Dowganston (Carlow). Ce George n'est pas le fils d'Edmund, qui n'a alors que 6 ans.
+- [HYPOTHÈSE] L'« Anthony St. Leger fitz George » proscrit en 1696 pourrait donc être le fils de ce George marchand, de la branche de la ville, plutôt que de George de Tullaghanbrogue.
+- Recherches du jour sans résultat nouveau : le registre des actes de Dublin (1708-1850, toutes les formes du nom) ne donne que le contrat de mariage de Robert de Fennerstown (1729) ; le Virtual Record Treasury ne donne rien pour 1688-1700 ni pour Burnchurch ; Gallica bloque désormais cette machine.
+
+> [!NOTE]
+> La seconde lecture du « fitz George » ne détruit pas la filiation de la famille, mais elle montre qu'elle repose sur un prénom porté par au moins deux George à Kilkenny. Une pièce qui nomme le père d'Anthony, ou le grand-père de John, reste à trouver.

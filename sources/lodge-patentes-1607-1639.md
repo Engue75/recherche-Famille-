@@ -100,3 +100,21 @@ API publique, `landowner-details-for-search/20050` (« Leger, George St ») et `
 - Patrick, 1641 : Dairyhill (paroisse de Killaloe).
 
 Ce rattachement aux townlands actuels est une reconstitution moderne de la base, dont plusieurs champs sont faux pour Grove (HISTOIRE.md §5.1). L'ancien site (`downsurvey.tchpc.tcd.ie`, captures du père d'Engue du 2025-09-30) affichait les mêmes données, avec la mention « Protestant » pour George, contraire au registre (« Irish papist »).
+
+## 7. Concession à James St Leger de Fennerstown, 10 avril 1639 (NAI Lodge/6/312) — relevé du 2026-12-07
+
+- Fiche : <https://virtualtreasury.ie/item/NAI-Lodge-6-312> (« Grant to JAMES ST.LEGER of lands in Kilkenny »).
+- Registre : *Records of the Rolls*, vol. VI, p. 253, entrée n° 11. Image : [0253](https://by2022-prod.adaptcentre.ie/loris/NAI_2019_161_06_0253.jpg/full/full/0/default.jpg) (la date « 10. April 1639 » est portée au bas du groupe d'entrées 11 à 13).
+
+> A Grant (in virtue of the said Commission, & for y<sup>e</sup> Fine of 3. 12. 0.) to James S<sup>t</sup>Leger, Gent, of The Towns & Lands of Tenorstowne, alias Ballyfenon, Killnebolt, Killbrenin, Lisdonin, & Gortglogh, reputed parcels of Tenorstowne. [Co. Kilkenny] Like Tenure — 0. 16. 0.
+
+**Remarques.** « Tenorstowne » est la lecture de Lodge : c'est **Fennerstown** (F et T se confondent dans l'écriture du temps). « Like Tenure » renvoie à l'entrée précédente, « To hold of the Chief Lords of the Fee ». « Killnebolt » est le « Kilnebole » de la réclamation de 1700 (EXIL.md §3.7). C'est la branche de Newtown-Ballyfennon : [HYPOTHÈSE] le James « mort en Flandre » dont Geoffrey hérite en 1661 (ordre royal, Bodleian, MS Carte 31/171, notice du Virtual Record Treasury 407336). **Attention** : l'entrée suivante (n° 12, William Walton) porte sur « Grove, als Walton's Grove », **baronnie de Knocktopher** : un autre Grove, sans rapport avec Grove-Tullaghanbrogue.
+
+## 8. Edmund St Leger et un George St Leger, « marchand de Kilkenny », en 1609 (NAI Lodge/18/2197) — relevé du 2026-12-07
+
+- Fiche : <https://virtualtreasury.ie/item/NAI-Lodge-18-2197> (« Pardon and license of alienation to GEORGE ST.LEGER, JAMES KNOWLES and JAMES BUTLER »).
+- Registre : *Pardons & Licences of Alienation*, Charles I<sup>er</sup>, p. 179, section du comté de Carlow. Image : [0179](https://by2022-prod.adaptcentre.ie/loris/2019_161_18_0179.jpg/full/full/0/default.jpg).
+
+> [St Leger] Robert, of Dowganston, Gent, Edm<sup>d</sup>. S<sup>t</sup>Leger of Tulchanebroge, Co. Kilkenny, & George S<sup>t</sup>Leger of Kilkenny, Merch<sup>t</sup>, 14 June 1609, conveyed a moiety of Dowganston to James Knolls, or Knowles of Carlow, Merch<sup>t</sup> & his Heirs, who 8 Dec<sup>r</sup> 1621 conveyed the same to James Butler of Tullyophelim Esq<sup>r</sup> & his Heirs. Inquis<sup>n</sup> at Catherlough 6 May, 1624. Fine, 10<sup>£</sup> Irish. Aug<sup>t</sup> 3, 1626. (Same, 31)
+
+**Remarques.** [FAIT] En 1609, trois St Leger vendent ensemble la moitié de Dowganston (Dunganstown, comté de Carlow) : Robert, de Dowganston ; Edmund, de Tullaghanbrogue ; et **George, marchand de la ville de Kilkenny**. Ce George n'est pas George de Tullaghanbrogue, fils d'Edmund, qui a 6 ans en 1609 (22 ans en 1625). [HYPOTHÈSE] Il appartient à la branche « de la ville de Kilkenny » (Carrigan la fait descendre de Patrick, mort en 1607-8). **Conséquence pour la filiation** : l'« Anthony St. Leger fitz George » proscrit à Kilkenny en 1696 pourrait être le fils de ce George marchand, ou d'un George de la même branche, plutôt que de George de Tullaghanbrogue. La filiation de la famille (George de Tullaghanbrogue → Anthony → John) reste possible, mais elle n'est plus la seule lecture du « fitz George ».
