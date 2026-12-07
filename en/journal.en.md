@@ -841,3 +841,17 @@ New document · Files: arbre/construire.py, arbre/arbre.html, arbre/Arbre-St-Leg
 
 > [!NOTE]
 > Statuses are those of the research file: the direct line after 1597 and most dashed links come from the family. The link between the Patrick of 1494 and the two branches is a hypothesis and is drawn as one. English version of the tree still to do.
+
+### Report no. 18 to Father: the 1690-1696 pilot checked on the pages
+
+New document, Discovery, Correction · Files: notes/2026-12-07-rapport-18.md, EXIL.md §3.9, fouille/rapports/
+
+- The five diggers (justice, Kilkenny, the passage to France, the crossing seen from France, Chichester House) finished their second pass. The key facts were checked again on the page images.
+- [FACT, checked on the image] "Witness, Pat. St Leger" to the will of Martin Archer, of the city of Kilkenny, 13 May 1729 ([Lawrence-Archer 1867, p. 230](https://archive.org/details/jstor-25502697/page/n18/mode/1up)).
+- [FACT, checked on the image] John Nowlan, Patrick's co-surety in 1704, is on the list of Kilkenny citizens outlawed in 1690-1696 with both Anthony St Legers; Patrick is not ([Carrigan, vol. 3, p. 46](https://archive.org/details/historyantiquiti0003revw/page/n71/mode/1up)).
+- [FACT, checked on the image] In March 1696 Michael Roth had sent his uncle's effects into France and Flanders ([CSPD 1696, p. 107](https://archive.org/details/calendarofstatep02grea_2/page/n158/mode/1up)): the circle whose deeds Anthony St Leger witnessed in 1685 and 1689.
+- [FACT, checked on the image] Murtagh (Old Kilkenny Review, 1993): Richard Butler's regiment, with a St Leger officer, was disbanded on arrival in France in 1690 and its officers sent back to Ireland.
+- [FACT, checked on the image] Fontenoy: O'Callaghan names a Captain "St. Leger" killed in Roth's regiment, but gives no Christian name.
+
+> [!NOTE]
+> The report is no. 18: no. 16 is the 7 December summary, no. 17 the family tree.

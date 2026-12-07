@@ -851,3 +851,17 @@ Nouveau document · Fichiers : arbre/construire.py, arbre/arbre.html, arbre/Arbr
 
 > [!NOTE]
 > Les statuts restent ceux du dossier : la lignée directe après 1597 et la plupart des liens en tirets viennent de la famille. Le lien entre le Patrick de 1494 et les deux branches est une hypothèse, dessinée comme telle. Version anglaise de l'arbre à faire.
+
+### Rapport n° 18 au père : le pilote 1690-1696 vérifié sur les pages
+
+Nouveau document, Découverte, Correction · Fichiers : notes/2026-12-07-rapport-18.md, EXIL.md §3.9, fouille/rapports/
+
+- Les cinq fouilleurs (justice, Kilkenny, passage en France, traversée vue de France, Chichester House) ont fini leur seconde passe. Les faits clés ont été relus sur les pages par une seconde lecture.
+- [FAIT, relu sur l'image] « Witness, Pat. St Leger » au testament de Martin Archer, de la ville de Kilkenny, le 13 mai 1729 ([Lawrence-Archer 1867, p. 230](https://archive.org/details/jstor-25502697/page/n18/mode/1up)).
+- [FAIT, relu sur l'image] John Nowlan, co-caution de Patrick en 1704, est sur la liste des citoyens de Kilkenny proscrits en 1690-1696 avec les deux Anthony St Leger ; Patrick n'y est pas ([Carrigan, vol. 3, p. 46](https://archive.org/details/historyantiquiti0003revw/page/n71/mode/1up)).
+- [FAIT, relu sur l'image] En mars 1696, Michael Roth a fait passer en France et en Flandre les biens de son oncle ([CSPD 1696, p. 107](https://archive.org/details/calendarofstatep02grea_2/page/n158/mode/1up)) : c'est le cercle des actes que signait Anthony St Leger en 1685 et en 1689.
+- [FAIT, relu sur l'image] Murtagh (Old Kilkenny Review, 1993) : le régiment de Richard Butler, où sert un officier St Leger, est dissous à son arrivée en France en 1690, et les officiers sont renvoyés en Irlande.
+- [FAIT, relu sur l'image] Fontenoy : O'Callaghan donne un capitaine « St. Leger » tué dans le régiment de Roth, mais sans prénom.
+
+> [!NOTE]
+> Le rapport porte le n° 18 : le n° 16 est la synthèse du 7 décembre, le n° 17 l'arbre de la famille.

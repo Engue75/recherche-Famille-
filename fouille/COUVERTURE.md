@@ -104,3 +104,30 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Dictionnaires | DIB (Michael Rothe), Hayes 1949, Glasgow Jacobite Officers DB, Chichester House (`q=Roth`) | **bloqué** (défi JavaScript ; 429 ; 404 ; 429) | 2026-12-07 | rapport C2 §4 |
 | Sonde API | archive.org FTS (12 requêtes), Open Library (2), Gallica (403), HathiTrust (403), googleapis (429, arrêt) | voir rapport C2 §3 | 2026-12-07 | rapport C2 §3 |
 | Confiscations | Chichester House (1701), deux exemplaires Google Books (4GhZ annoté, m2NZ), PDF téléchargés par Engue | **intégral**, balayage du texte des deux, chaque mention **relue sur l'image** ; décisions manuscrites de l'ex. A relevées | 2026-12-07 | rapport chichester-lu-en-entier |
+
+## Chantier B2 : les St Leger restés à Kilkenny, seconde passe (2026-12-07, fouilleur B2)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Testaments | Lawrence-Archer 1867, extraits de testaments Archer (1722, 1729), p. 230 | contexte, relu sur l'image (« Witness, Pat. St Leger », 1729) | 2026-12-07 | rapport B2 §2.1 |
+| Histoire locale | Carrigan vol. 3 p. 45-46 (liste des citoyens hors la loi 1690-96), p. 85 (Archdekin), p. 203 ; vol. 4 (testament Cranisbro 1740-41) | relu sur l'image (p. 46, 203, Cranisbro) ; reste en OCR | 2026-12-07 | rapport B2 §2.2-2.3 |
+| Actes | Registry of Deeds Index Project : Archdekin, Nowlan, Nolan, Leg/Ledger/Sallenger/Selinger/Salenger, Bowdane, Keally ; mémoriaux 32930, 70669, 71562 | nom + détail des mémoriaux | 2026-12-07 | rapport B2 §2.2, §3 |
+| Testaments | Registry of Deeds, abstracts of wills vol. 1 (1708-45), PDF libre IMC | intégral par recherche (452 p.) : 0 St Leger de Kilkenny | 2026-12-07 | rapport B2 §2.4 |
+| Barreau | Kings Inns Admission Papers 1607-1867, PDF libre IMC | intégral par recherche (548 p.) : 0 St Leger de Kilkenny | 2026-12-07 | rapport B2 §2.7 |
+| Armée | O'Callaghan, *Irish Brigades*, vue 384 (Fontenoy : « Roth's Regiment ... Captains Windham, St. Leger, Grace, and Christian, killed ») ; O'Hart (liste décalée, chez Dillon) | relu sur l'image (O'Callaghan) ; OCR (O'Hart) | 2026-12-07 | rapport B2 §2.5 |
+| Revue | *Old Kilkenny Review* 1947-2015 : 584 titres listés ; 16 articles (Ten civic families 1954, 18th Century Kilkenny 1959 et 1965, Rose-Inn Street 1966, Bryan-Bellews 1967, Mayors 2002, Archdeacon/Cody 1999, etc.) | titres (584) ; texte (16) : 0 St Leger après 1650 | 2026-12-07 | rapport B2 §2.7 |
+| API | Virtual Record Treasury (17 requêtes), Kew Discovery (3), Open Library (Hayes, Burtchaell), Wikisource | nom | 2026-12-07 | rapport B2 §3 |
+| Bloqué | BHO (Cloudflare), NLI Sources (403 le 2026-12-07), Burtchaell 1888 (aucun scan), Convert Rolls (pas en libre IMC), Hayes (no_ebook), Gailly de Taurines 1904 (notice seule), Google Books 4GhZAAAAYAAJ | bloqué | 2026-12-07 | rapport B2 §4 |
+
+## Chantier A2 : justice 1690-1696, seconde passe (2026-12-07, fouilleur A2)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Return de 1833 (Bushe) | UHF, base « Outlawries for Treason issued by the King's Bench » (Kilkenny : 239 lignes, 6 St Leger) | nom + liste complète du comté ; fiches bloquées (connexion) | 2026-12-07 | rapport A2 §2.1-2.2 |
+| Return de 1833 | Rapport 17 du Deputy Keeper, annexe I (mentions de Bushe) ; index des Sessional Papers des Lords 1801-1859 | contexte, OCR ; index : nom, 0 | 2026-12-07 | A2 §2.1 |
+| Listes de proscrits | IMC, index des 418 articles d'*Analecta Hibernica* ; IGP, transcription de Carlow (AH 22 p. 41-42) | titres | 2026-12-07 | A2 §2.3 |
+| Famille Rothe | Burtchaell, « Family of Rothe », *JRSAI* 1886-87 p. 532-533 ; Tierney, *OKR* 2012 | intégral (3 pages utiles, relues sur l'image) | 2026-12-07 | A2 §2.5 |
+| Papiers d'État 1696 | *CSPD William III* 1696 p. 105-108 (affaire Jasper Roth) ; Kew SP 32/6/76 et /84 ; Chancery C 5, C 7, C 8, C 11 (notices seules) | intégral pour l'affaire, p. 107 relue | 2026-12-07 | A2 §2.6 |
+| Armée | D'Alton 1855 et 1861 (Caddon, Lawless, Nangle) ; O'Callaghan (Shortall, Lawless, Cusack) ; Lart 1-2 (Shee, Cusack, Archdeacon, Rothe) | nom + entrées complètes | 2026-12-07 | A2 §2.4, §2.7 |
+| Sonde API | Kew Discovery (11), VRT (13), flux Google Books (9), Open Library (~50), WebSearch (10) | voir tableau §3 | 2026-12-07 | A2 §3 |
+| Bloqué | Fiches UHF (connexion) ; catalogue de l'Oireachtas ; TARA (thèse Simms 1952, Cloudflare) ; Google Books `gH_UAAAAMAAJ` (Burtchaell) et `ZbFPAQAAMAAJ` (Journals of the Lords) ; HathiTrust ; JSTOR AH 22 ; prêt archive.org | bloqué | 2026-12-07 | A2 §4 |
