@@ -22,11 +22,11 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Registres | Lart, registres de Saint-Germain-en-Laye | nom | 2026-11-13 | EXIL §3.7 |
 | Lettres | *Calendar of the Stuart Papers*, vol. 1 | nom | 2026-11-13 | EXIL §3.7 |
 | Parlement | *Journals of the House of Commons of Ireland*, vol. 2 (1692-1713) | bloqué (Google Books) | | EXIL §3.7 |
-| Généalogie | Burtchaell, *Members of Parliament … Kilkenny* (1888), p. 34-35 | bloqué | | EXIL §3.8 |
+| Généalogie | Burtchaell, *Members of Parliament … Kilkenny* (1888), p. 34-35 | **voie trouvée, à ouvrir par Engue** : Google Books `gH_UAAAAMAAJ` en vue totale, PDF public (anti-robot sur cette machine) ; aucune autre copie | 2026-12-07 | EXIL §3.8 ; rapport F1 §2 |
 | Manuscrits | NLI, Graves MSS 2081 | bloqué (cote introuvable) | | EXIL §3.8 |
 | Clergé | Enregistrement des prêtres catholiques (1704), liste imprimée de 1705, comté de Kilkenny (26 prêtres) et ville (4) | intégral (images relues) | 2026-12-07 | rapport B ; Patrick St Leger caution de 5 prêtres |
-| Conversions | *Convert Rolls* (1703-1838) | bloqué (prêt archive.org, recherche 403) | 2026-12-07 | rapport B |
-| Testaments | Index des testaments d'Ossory (Phillimore 1909) et de la Prérogative (Vicars 1897) | nom (formes Sal(l)inger, Sellinger : 0 ; St Leger : relu sur l'image) | 2026-12-07 | rapport B |
+| Conversions | *Convert Rolls* (1703-1838) | calendar : bloqué (prêt archive.org, 403 ; pas en libre IMC). **Index nominatif gratuit** NAI / FamilySearch / Findmypast : à ouvrir à la main, jamais interrogé | 2026-12-07 | rapport B ; rapport F1 §4 |
+| Testaments | Index des testaments d'Ossory (Phillimore 1909) et de la Prérogative (Vicars 1897) | **intégral par texte OCR du livre complet** (Phillimore : 5 volumes en un, tous diocèses) : 0 Sal(l)inger/Sellinger/Salinger ; St Leger Kilkenny = Elinor, John, Robert (Newtown) ; St Leger : relu sur l'image | 2026-12-07 | rapport B ; rapport F1 §5 |
 | Généalogie | Carrigan, *Diocese of Ossory*, vol. 1-4 | nom (formes Sal(l)inger) + contexte p. 202-203, 388-389 | 2026-12-07 | rapport B |
 | Actes | irishdeedsindex.net (formulaire, index partiel) | nom : Sallinger/Salinger/Sellinger 0 ; Leger 51 (aucun à Kilkenny) ; Meagh 10 | 2026-12-07 | rapport B |
 | Recensements | NAI 1901/1911, Kilkenny : Sallinger, Sellinger 0 ; Salinger 1 (Callan, 1901) ; St Leger 5 + 3 (Inistioge, Garryrickin) | nom | 2026-12-07 | rapport B |
@@ -170,3 +170,46 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Lois | *Statutes at Large … Ireland* vol. 3 : 9 Will. III chap. 5 (1697) | contexte, OCR | 2026-12-07 | rapport G §2.5 |
 | Sonde API | VRT (9 requêtes), Kew Discovery (6, 0), flux Google Books (4), Open Library « search inside » (~12), WebSearch (4) | voir rapport G §2.7 | 2026-12-07 | rapport G §2.7 |
 | Bloqué | *St. Leger: the family and the race* (prêt) ; Simms *War and Politics* (prêt) ; NLI Registered Pedigrees 22 et `sources.nli.ie` (Cloudflare) ; Rootsweb irlkik (403) ; PDF OKR Murtagh 1993 et Phelan 1969 (images sans texte) | bloqué | 2026-12-07 | rapport G §4 |
+
+## Chantier F1 : voies d'accès aux livres irlandais bloqués (2026-12-07, fouilleur F1)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Généalogie | Burtchaell 1888 (`gH_UAAAAMAAJ`, vue totale, PDF public ; refusé à la machine par `google.com/sorry`) ; 0 copie archive.org, Open Library, Wikisource, Commons, Hathi (API) | voie trouvée, **à ouvrir dans Chrome** | 2026-12-07 | F1 §2 |
+| Confiscations | Simms 1956 (impasse en ligne ; Hathi search-only `mdp.39015056236204`) ; thèse 1952 (PDF libre TARA, défi Cloudflare ; CORE 429) | bloqué ; à ouvrir dans Chrome | 2026-12-07 | F1 §3 |
+| Conversions | Liste IMC des 75 éditions libres (déc. 2024) : ni Convert Rolls ni Simms ; archive.org Convert Rolls 2005 prêt (403) ; index NAI/FamilySearch gratuits | calendar bloqué ; index à ouvrir à la main | 2026-12-07 | F1 §4 |
+| Testaments | Phillimore (5 vol. en un) et Vicars, texte entier ; *Registry of Deeds, abstracts of wills* vol. II (1746-85) et vol. III (1785-1832), PDF libres IMC | intégral par texte (OCR/couche texte) : 0 Sal(l)inger ; aucun St Leger de Kilkenny dans les deux volumes RoD | 2026-12-07 | F1 §5 |
+| API | archive.org (~20), Open Library (13), Google flux Atom (5), Google API v1 (429), HathiTrust API Bib (5), CORE v3 (2, puis 429), IMC (3) | nom / notice | 2026-12-07 | F1 §6 |
+
+## Chantier F2 : voies d'accès aux sources françaises (2026-12-07, fouilleur F2)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Bloqué | Gallica (SRU, texteBrut, ContentSearch, IIIF, accueil : 403 Cloudflare ; CAPTCHA officiel BnF depuis le 18 déc. 2025) ; Wayback : visionneuse sans texte | bloqué, cause établie | 2026-12-07 | rapport F2 §2 |
+| Catalogues | Catalogue BnF SRU, data.bnf.fr SPARQL, archivesetmanuscrits.bnf.fr, Europeana (`api2demo`) | nom (notices ; 0 St Leger) | 2026-12-07 | F2 §2 |
+| Répertoire | *Catalogue général des manuscrits français, Anciens petits fonds* t. V : Fr. 32060-32099, nouv. acq. 33164 (1779-1787), 33141 | contexte (cotes) | 2026-12-07 | F2 §2 |
+| Livre | La Roque et Barthélemy 1867, preuves d'Hozier pour les écoles militaires | intégral, relu sur l'image (p. 24 : « Saint-Léger (Saint-Omer), 1787 », seule entrée) | 2026-12-07 | F2 §3 |
+| Livre | La Chenaye-Desbois, 2e éd. vol. 12, via MDZ (API IIIF Search) | nom + 2 pages relues (La Zouche/Saint-Leger anglais ; Tonduti) | 2026-12-07 | F2 §3 |
+| Bloqué | Geoffray 1894 (Gallica, Google Books CAPTCHA/429 ; fac-similé 2004 = notice) | bloqué | 2026-12-07 | F2 §3, §6 |
+| Bloqué | Gailly de Taurines 1904, *Fontenoy* (45 p., aucun scan trouvé) ; États militaires, Chaix, Lart, O'Hart non refaits | bloqué / non refait | 2026-12-07 | F2 §3 |
+| Registres | AD62 : ancien site fermé le 21 oct. 2026, archivesenligne en 503, aucune date de réouverture | état lu | 2026-12-07 | F2 §5 |
+| Bloqué | Geneanet (403), FamilySearch collection 4469407 (Incapsula) depuis la machine ; MDZ site (Anubis) ; e-rara (000) | bloqué | 2026-12-07 | F2 §4 |
+
+## Chantier F bis : origines selon Bernard de Saint-Leger (1972) (2026-12-07/08, fouilleur F bis)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Cartulaire | Mabille, *Cartulaire de Marmoutier pour le Dunois* (1874), chartes XXI, CX, CXVII (p. 22, 102, 111) | intégral du livre (OCR) + 3 pages relues sur l'image ; index lu | 2026-12-07 | rapports/2026-12-07-F-bernard-1972-origines.md §3 |
+| Cartulaire | Guérard, *Cartulaire de Saint-Père de Chartres* (1840), ch. XXXIV p. 161 (relu sur l'image : « Villa Pali ») et autres « de Sancto Leodegario » | intégral (OCR) ; 1 page relue | 2026-12-07 | idem |
+| Cartulaire | Lépinois et Merlet, *Cartulaire de Notre-Dame de Chartres*, t. 1-3 ; t. 1 p. 91 relu sur l'image | intégral (OCR) ; 1 page relue | 2026-12-07 | idem |
+| Cartulaire | Marmoutier pour le Perche (1894) ; pour le Vendômois (Trémault, texte partiel) | nom (zéro) | 2026-12-07 | idem §8 |
+| Cartulaire | Laffleur de Kermaingant, *Cartulaire du Tréport* (1880) | nom + contexte (OCR) | 2026-12-07 | idem §3 |
+| Revue | W. S. Ellis, SAC vol. X p. 63-68 (OCR) et vol. VI p. 71-85 (PDF ADS) | contexte | 2026-12-07 | idem §3 |
+| Livre | Cleveland, *Battle Abbey Roll*, t. III p. 100-101 | contexte (OCR) | 2026-12-07 | idem §3, §5 |
+| Base | PASE Domesday, fiche du comte d'Eu (Bexhill, Wartling, Cortesley, Ulcombe) ; domesdaybook.co.uk Sussex | intégral de la fiche ; latin du Domesday non vu | 2026-12-07 | idem §5 |
+| Livre | Carrigan t. 1-4 (« Rochford », « Rupeforti » : t. 2 p. 200-201, t. 4 p. 22) ; *Kilkenny* (archive.org `historyantiquiti0000unse`) ; Bethell ; procès Kyteler | nom + contexte (OCR) | 2026-12-07 | idem §6 |
+| Catalogue | BnF : *Les Saint Léger à travers l'histoire*, Maurice et Bernard de Saint Leger, 1989 et 1991 (cb350584484, cb35511711z, cb34313990n) | notices lues ; livre jamais vu | 2026-12-07 | idem §2 |
+| Site | stleger.info : 25 pages lues (famille, communes, associations, noms, clergé, histoire 2011-2015) | intégral du texte ; version 2013 de Pattou introuvable | 2026-12-07 | idem §7 |
+| Généalogie | Pattou 2023, p. 1-2, 12, 24-28 (lignée de Bernard, Rochefort, Pembroke) | contexte | 2026-12-07 | idem §2, §4 |
+| API | Open Library « search inside » : 9 requêtes (« Radulfus de Sancto Leodegario », « de Villa Pari », « Rotberti infantis », « Métier de Saint-Léger », « Guido Rufus Rupefortis », « de Rupeforti » Kilkenny, etc.) | nom | 2026-12-07 | idem §8 |
+| Bloqué | Gallica SRU (403 Cloudflare) ; Open Domesday (403) ; Google (consentement) ; SHARY / *Mémoires et documents* (rien en ligne) ; BnF latin 5441 (Martène), cartulaire de Saint-Père manuscrit | bloqué ou non trouvé | 2026-12-07 | idem §9 |

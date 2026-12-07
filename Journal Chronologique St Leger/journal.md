@@ -907,3 +907,15 @@ Nouveau document · Fichiers : notes/2026-12-08-sommaire.html, notes/Sommaire-7-
 
 > [!NOTE]
 > Résumé seulement : chaque point renvoie à son rapport, où se trouvent les sources.
+
+### Le texte de Bernard de Saint-Leger (1972) sur les origines
+
+Nouveau document, Vérification · Fichiers : fouille/rapports/2026-12-07-F-bernard-1972-origines.md, SOURCES.md, notes/img/2026-12-08-mabille-1038-villa-pari.jpg
+
+- Engue a trouvé sur [stleger.info](https://www.stleger.info/les72StLeger/region4/78.familledesaintleger.htm) « Robert de Saint-Léger et le pays d'Yvelines », écrit par Bernard de Saint-Leger en juin 1972 (Prix de l'Yveline). L'auteur écrit « notre famille » et cite la généalogie de Molloy comme « archives familiales ». Sa thèse : le compagnon de 1066 viendrait de Saint-Léger-en-Yvelines, et non de Normandie.
+- [FAIT, relu sur l'image] La charte de 1038-1040 qu'il cite existe : « S. Rotberti de Villa Pari vel de Sancto Leodegario », parmi les témoins de Gelduin, vicomte de Chartres ([Cartulaire de Marmoutier pour le Dunois, Mabille 1874, ch. XXI, p. 22](https://archive.org/details/cartulairedemar00abbegoog/page/n95/mode/1up)).
+- Le fouilleur a relu les cinq chartes citées. « Gruyer », « Vilpair » et « vassal de Gilduin » sont des déductions de Bernard. Le lien entre ce Robert de Chartres et celui de 1066 n'est prouvé par aucune source. Deux notes du texte sont à corriger (Salzmann est en fait Ellis ; la duchesse de Cleveland ne dit pas « ridicule »).
+- La BnF conserve *Les Saint Léger à travers l'histoire*, par Maurice et Bernard de Saint Leger (Jarrie, 1989 et 1991, 566 p.) : peut-être le livre des oncles.
+
+> [!NOTE]
+> Pattou (2023) reprend cette thèse comme un fait : ses générations du XIe siècle ne sont donc pas une source indépendante.
