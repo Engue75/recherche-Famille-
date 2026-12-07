@@ -963,3 +963,12 @@ Lead, Discovery · Files: EXIL.md §3.12, fouille/rapports/2026-12-08-I, -J
 
 > [!NOTE]
 > The decisive documents are not indexed by name: SHD A1 1081-1083 (Irish refugees in France, 1691), AN Navy B3 (ports of Brest and Saint-Malo), Saint-Malo admiralty (AD 35, 9 B), Brest registers 1690-1696 online, to be browsed.
+
+### Reports no. 19 and 20 corrected: the Hawkins certificate was already found
+
+Correction · Files: notes/2026-12-08-pattou-relu.md, notes/2026-12-08-sommaire.md, EXIL.md §3.10
+
+- Both reports asked for the Ulster King of Arms Hawkins certificate (24 February 1783) from the Genealogical Office in Dublin. It had already been found and read the same day in another session (GO MS 165, pp. 379-380, EXIL.md §3.11). Text corrected, PDFs rebuilt on the Desktop.
+
+> [!NOTE]
+> The certificate attests the 1777 chain on Jean-Bertin's documents: it is not independent proof, and a pencil note on it disputes the first link.

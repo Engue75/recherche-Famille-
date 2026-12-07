@@ -973,3 +973,12 @@ Piste, Découverte · Fichiers : EXIL.md §3.12, fouille/rapports/2026-12-08-I, 
 
 > [!NOTE]
 > Les pièces décisives ne sont pas indexées par nom : SHD A1 1081-1083 (Irlandais réfugiés en France, 1691), AN Marine B3 (ports de Brest et Saint-Malo), amirauté de Saint-Malo (AD 35, 9 B), registres de Brest 1690-1696 en ligne, à feuilleter.
+
+### Rapports n° 19 et 20 corrigés : la pièce Hawkins est déjà retrouvée
+
+Correction · Fichiers : notes/2026-12-08-pattou-relu.md, notes/2026-12-08-sommaire.md, EXIL.md §3.10
+
+- Les deux rapports demandaient la pièce du roi d'armes Hawkins (24 février 1783) au Genealogical Office de Dublin. Elle avait été retrouvée et lue le même jour dans une autre session (GO MS 165, p. 379-380, EXIL.md §3.11). Texte corrigé, PDF refaits sur le Bureau.
+
+> [!NOTE]
+> La pièce certifie la chaîne de 1777 sur les pièces de Jean-Bertin : ce n'est pas une preuve indépendante, et une note au crayon y conteste le premier maillon.

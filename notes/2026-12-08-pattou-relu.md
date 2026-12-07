@@ -58,7 +58,7 @@ Un point pourrait changer notre arbre : selon un décret de 1550, le Patrick de 
 
 - **Engue, sur Gallica** : ouvrir le répertoire de Geoffray (1894), qui liste les preuves d'entrée aux écoles militaires, et chercher « Leger » et « Saint-Omer ». Les sites le refusent aux robots.
 - **Toi** : le texte exact de l'acte « James condamné en 1695 », et la page des papiers de famille qui porte les deux dates d'exécution.
-- **Dublin** : demander au Genealogical Office une pièce du héraut Hawkins datée du 24 février 1783, et une généalogie dressée par Molloy en 1777. Ce serait la première preuve qui ne vienne pas des papiers de la famille. [À VÉRIFIER]
+- **Dublin, déjà fait** : la pièce du roi d'armes Hawkins du 24 février 1783 est retrouvée et lue sur l'image (Genealogical Office, *Registered Pedigrees* vol. 11, GO MS 165, p. 379-380, [notice NLI](https://catalogue.nli.ie/Record/vtls000530399)). Elle certifie la chaîne Geoffry de Newtown, Anthony et Cecilia Archer, John et Honor Leigh, Mathieu né à Kilkenny en 1695, Jean-Bertin né à Lille en 1724. [FAIT] Ce n'est pas une preuve indépendante : elle a été dressée en 1783 sur les pièces fournies par Jean-Bertin. Une note au crayon, plus tardive, ajoute en marge : « This Geoffrey had no son named Anthony ». [FAIT]
 - **Le livre de 1986** *St. Leger: the family and the race*, empruntable sur archive.org : c'est peut-être la source du document familial.
 
 Rapports complets : `fouille/rapports/2026-12-08-F`, `-G` et `-H` ; dossier : EXIL.md §3.10 et HISTOIRE.md §4.1.
