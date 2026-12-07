@@ -837,10 +837,10 @@ New document · Files: arbre/construire.py, arbre/arbre.html, arbre/Arbre-St-Leg
 
 - Tree redrawn from the father's tree (1641-1696) and the 4 December tree, updated with the findings up to 7 December: 53 people on three plates (the origins 1200-1597, Tullaghanbrogue 1597-1696, France 1696 to today), plus the ten findings that change the tree.
 - Key: red box = person found by the research (19); red dot = new fact about a person already known (15); gold = direct line; solid line = link written in a record, dashes = family or to be checked, dots = hypothesis or unknown generations.
-- Page on [claude.ai](https://claude.ai/artifact/TUXh8k6YPvz7NZu2vEbifE) (private) and a 4-page A3 PDF on the Desktop (no. 17). The tree itself is in French for now.
+- Page on [claude.ai](https://claude.ai/artifact/TUXh8k6YPvz7NZu2vEbifE) (private) and a 4-page A3 PDF on the Desktop (no. 17).
 
 > [!NOTE]
-> Statuses are those of the research file: the direct line after 1597 and most dashed links come from the family. The link between the Patrick of 1494 and the two branches is a hypothesis and is drawn as one. English version of the tree still to do.
+> Statuses are those of the research file: the direct line after 1597 and most dashed links come from the family. The link between the Patrick of 1494 and the two branches is a hypothesis and is drawn as one.
 
 ### Report no. 18 to Father: the 1690-1696 pilot checked on the pages
 
@@ -855,3 +855,13 @@ New document, Discovery, Correction · Files: notes/2026-12-07-rapport-18.md, EX
 
 > [!NOTE]
 > The report is no. 18: no. 16 is the 7 December summary, no. 17 the family tree.
+
+### The tree in English
+
+New document · Files: arbre/textes-en.json, arbre/construire.py, en/arbre-en.html, en/St-Leger-Family-Tree.pdf
+
+- English version of the tree, same layout: page on [claude.ai](https://claude.ai/artifact/5Lp8NJRMshNiVVmnt7ooQx) (private) and an A3 PDF in "English version" on the Desktop (no. 17).
+- Build: `LANGUE=en python3 arbre/construire.py --pdf`. The English texts are in `arbre/textes-en.json`; the script stops if a French text of the tree has no translation.
+
+> [!NOTE]
+> Any change to the French tree (`PLANCHES` in `construire.py`) must be carried into `textes-en.json`, then both versions rebuilt and republished.

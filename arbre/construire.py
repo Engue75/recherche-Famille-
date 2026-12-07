@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Arbre de la famille, état de la recherche : arbre/arbre.html (page) puis PDF (A3 paysage, une planche par page).
 
-Usage : python3 arbre/construire.py [--pdf]
+Usage : python3 arbre/construire.py [--pdf]   ·   anglais : LANGUE=en python3 arbre/construire.py --pdf (→ en/arbre-en.html, textes dans arbre/textes-en.json)
 Données : PLANCHES ci-dessous, positionnées à la main (col, rang) pour la lisibilité.
 Code visuel : case rouge = personne trouvée par la recherche ; point rouge = fait nouveau sur une personne déjà connue ;
 liseré et trait d'or = lignée directe selon la famille ; trait plein = lien prouvé par une archive,
@@ -349,13 +349,49 @@ def page():
 </body></html>"""
 
 
+def anglais():
+    """Version anglaise : textes des données traduits avant le dessin (la coupe des lignes en dépend),
+    puis paires exactes FR→EN sur l'interface. S'arrête si un texte manque ou si une paire ne se trouve plus."""
+    import json
+    global PLANCHES, TROUVAILLES
+    T = json.load(open(os.path.join(ICI, "textes-en.json"), encoding="utf-8"))
+    D = T["donnees"]
+    manque = set()
+    def t(x):
+        if not x: return x
+        tilde = x.startswith("~")
+        y = x.lstrip("~")
+        if y not in D: manque.add(y); return x
+        return ("~" if tilde else "") + D[y]
+    for pl in PLANCHES:
+        pl["titre"], pl["chapo"] = t(pl["titre"]), t(pl["chapo"])
+        pl["rangs"] = [t(r) for r in pl["rangs"]]
+        pl["personnes"] = [(p[0], p[1], p[2], t(p[3]), t(p[4]), t(p[5]), [t(n) for n in p[6]], p[7]) for p in pl["personnes"]]
+        pl["etiquettes"] = {k: t(v) for k, v in pl.get("etiquettes", {}).items()}
+        if "zone" in pl: pl["zone"]["titre"] = t(pl["zone"]["titre"])
+    TROUVAILLES = [(t(a), t(b)) for a, b in TROUVAILLES]
+    if manque:
+        sys.exit("Textes sans traduction dans arbre/textes-en.json :\n" + "\n".join(sorted(manque)))
+    h = page()
+    for fr, en in T["interface"]:
+        if fr not in h: sys.exit("Texte d'interface introuvable (modifié en français ?) : " + fr[:80])
+        h = h.replace(fr, en)
+    return h
+
+
 if __name__ == "__main__":
-    sortie = os.path.join(ICI, "arbre.html")
-    open(sortie, "w", encoding="utf-8").write(page())
+    en = os.environ.get("LANGUE") == "en"
+    racine = os.path.dirname(ICI)
+    if en:
+        sortie, pdf = os.path.join(racine, "en", "arbre-en.html"), os.path.join(racine, "en", "St-Leger-Family-Tree.pdf")
+        contenu = anglais()
+    else:
+        sortie, pdf = os.path.join(ICI, "arbre.html"), os.path.join(ICI, "Arbre-St-Leger.pdf")
+        contenu = page()
+    open(sortie, "w", encoding="utf-8").write(contenu)
     print("écrit", sortie, compte())
     if "--pdf" in sys.argv:
         chrome = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-        pdf = os.path.join(ICI, "Arbre-St-Leger.pdf")
         subprocess.run([chrome, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--virtual-time-budget=8000",
                         f"--print-to-pdf={pdf}", "file://" + sortie], check=True, capture_output=True)
         print("écrit", pdf)

@@ -850,7 +850,7 @@ Nouveau document · Fichiers : arbre/construire.py, arbre/arbre.html, arbre/Arbr
 - Page sur [claude.ai](https://claude.ai/artifact/TUXh8k6YPvz7NZu2vEbifE) (privée) et PDF A3 de 4 pages sur le Bureau (n° 17).
 
 > [!NOTE]
-> Les statuts restent ceux du dossier : la lignée directe après 1597 et la plupart des liens en tirets viennent de la famille. Le lien entre le Patrick de 1494 et les deux branches est une hypothèse, dessinée comme telle. Version anglaise de l'arbre à faire.
+> Les statuts restent ceux du dossier : la lignée directe après 1597 et la plupart des liens en tirets viennent de la famille. Le lien entre le Patrick de 1494 et les deux branches est une hypothèse, dessinée comme telle.
 
 ### Rapport n° 18 au père : le pilote 1690-1696 vérifié sur les pages
 
@@ -865,3 +865,13 @@ Nouveau document, Découverte, Correction · Fichiers : notes/2026-12-07-rapport
 
 > [!NOTE]
 > Le rapport porte le n° 18 : le n° 16 est la synthèse du 7 décembre, le n° 17 l'arbre de la famille.
+
+### L'arbre en anglais
+
+Nouveau document · Fichiers : arbre/textes-en.json, arbre/construire.py, en/arbre-en.html, en/St-Leger-Family-Tree.pdf
+
+- Version anglaise de l'arbre, même mise en page : page sur [claude.ai](https://claude.ai/artifact/5Lp8NJRMshNiVVmnt7ooQx) (privée) et PDF A3 dans « English version » sur le Bureau (n° 17).
+- Fabrication : `LANGUE=en python3 arbre/construire.py --pdf`. Les textes anglais sont dans `arbre/textes-en.json` ; le script s'arrête si un texte français de l'arbre n'a pas de traduction.
+
+> [!NOTE]
+> Toute modification de l'arbre français (`PLANCHES` dans `construire.py`) doit être reportée dans `textes-en.json`, puis les deux versions refaites et republiées.
