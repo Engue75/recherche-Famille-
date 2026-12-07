@@ -829,3 +829,14 @@ Découverte, Correction, Nouveau document · Fichiers : fouille/rapports/, notes
 
 > [!NOTE]
 > [HYPOTHÈSE forte] En mars 1696, Anthony était tenu pour réfugié outre-mer, pas pour mort ; les enquêtes elles-mêmes ont brûlé en 1922. L'identité du proscrit « fitz George » avec le grand-père des orphelins (fils de Geoffroy en 1777) reste à prouver.
+
+### Chichester House lu en entier : la liste des St Leger est complète
+
+Vérification · Fichiers : fouille/rapports/2026-12-07-chichester-lu-en-entier.md, notes/img/2026-12-07-chichester-*
+
+- Engue a téléchargé les deux exemplaires numérisés de la liste des réclamations de 1700 ([4GhZ](https://books.google.com/books?id=4GhZAAAAYAAJ), annoté à la main ; [m2NZ](https://books.google.com/books?id=m2NZAAAAYAAJ), sans annotation). Les deux ont été lus en entier, avec toutes les formes du nom et tous les lieux-surnoms, et chaque mention a été relue sur l'image.
+- [FAIT NÉGATIF] Le livre ne contient que les dix entrées St Leger déjà relevées le 13 novembre (rapport n° 11) : pas d'entrée cachée derrière la limite de 10 résultats de Google Books. Aucune mention de Tullaghanbrogue, de Dysart ni des formes « Sentleger » ou « Sellinger ».
+- [FAIT, relu sur l'image] Les décisions manuscrites de l'exemplaire annoté : « Dismist » pour Martin St Leger (n° 3094) et pour Ellen, femme de Geoffrey (n° 3097) ; Margaret Archer est admise « as to Closhduff » dans l'arbitrage de John St Leger (n° 2628).
+
+> [!NOTE]
+> Ces décisions sont l'annotation d'un seul exemplaire. L'édition de l'Irish Manuscripts Commission (2025) dirait si ce sont des décisions finales.

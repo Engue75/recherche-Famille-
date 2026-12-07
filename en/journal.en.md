@@ -819,3 +819,14 @@ Discovery, Correction, New document · Files: fouille/rapports/, notes/2026-12-0
 
 > [!NOTE]
 > [STRONG HYPOTHESIS] In March 1696 Anthony was held to be a refugee beyond the sea, not dead; the inquisitions themselves burned in 1922. That the "fitz George" outlaw is the orphans' grandfather (son of Geoffrey in 1777) remains to be proved.
+
+### Chichester House read in full: the list of St Legers is complete
+
+Check · Files: fouille/rapports/2026-12-07-chichester-lu-en-entier.md, notes/img/2026-12-07-chichester-*
+
+- Engue downloaded both digitised copies of the 1700 list of claims ([4GhZ](https://books.google.com/books?id=4GhZAAAAYAAJ), annotated by hand; [m2NZ](https://books.google.com/books?id=m2NZAAAAYAAJ), unannotated). Both were read in full, with every form of the name and every place-name, and each mention was checked on the image.
+- [NEGATIVE FACT] The book holds only the ten St Leger entries already found on 13 November (report no. 11): no entry hidden behind Google Books' 10-result limit. No mention of Tullaghanbrogue, Dysart, or the forms "Sentleger" or "Sellinger".
+- [FACT, checked on the image] The handwritten decisions in the annotated copy: "Dismist" for Martin St Leger (no. 3094) and for Ellen, wife of Geoffrey (no. 3097); Margaret Archer is allowed "as to Closhduff" in John St Leger's arbitration (no. 2628).
+
+> [!NOTE]
+> These decisions are the annotation of a single copy. The Irish Manuscripts Commission edition (2025) would show whether they are final decisions.

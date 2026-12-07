@@ -10,7 +10,8 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Lettres, papiers d'État | *Calendar of State Papers Domestic*, William and Mary (1689-1697), 8 vol. | nom | 2026-11-13, 2026-12-07 | EXIL §3.7-3.8 |
 | Listes de proscrits | Simms, « Irish Jacobites », *Analecta Hibernica* n° 22 (1960) | contexte (pages St Leger + index) | 2026-12-07 | EXIL §3.8 |
 | Listes de proscrits | Carrigan, vol. 4, p. 403 | contexte | 2026-11-13 | EXIL §3.7 |
-| Confiscations | *List of the Claims … Chichester-House* (1701) | nom (10 résultats « Leger ») | 2026-11-13 | EXIL §3.7 |
+| Confiscations | *List of the Claims … Chichester-House* (1701) | contexte (entrées complètes autour de 6 réclamations ; « 10 résultats » = peut-être un plafond de Google) ; **bloqué** pour l'intégral : aucune copie hors Google Books (archive.org, Open Library, HathiTrust, Commons vides ou bloqués) ; Google Books 429 depuis le robot ; PDF à télécharger dans le navigateur d'Engue (`4GhZAAAAYAAJ` et `m2NZAAAAYAAJ`) | 2026-12-07 | `fouille/rapports/2026-12-07-chichester-integral.md` |
+| Confiscations | McGrath et Nolan, *A list of the claims, 1700* (IMC, 2024-2025), aperçu gratuit | intégral de l'aperçu (introduction, pagination, structure) ; le livre et son index : jamais | 2026-12-07 | idem |
 | Confiscations | Abstracts of the Conveyances (1702-1703), 15e rapport | intégral (index) | 2026-11-13 | EXIL §3.7 |
 | Lois | *Statutes at Large … Ireland*, vol. 3 | contexte (loi de 1695) | 2026-11-13 | EXIL §3.7 |
 | Proclamations | Steele, *Tudor and Stuart Proclamations*, vol. 1-2 | nom | 2026-11-13 | EXIL §3.7 |
@@ -72,3 +73,34 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Bloqué | Google Books `4GhZAAAAYAAJ` (CAPTCHA `google.com/sorry`), Simms OKR 1961 et Tierney OKR 2012 (PDF image), TCD CISS (404), BnF Fr. 20866 (Gallica), JSTOR AH 22 | bloqué | 2026-12-07 | rapport D §4 |
 | Archives | Inventaire A1 de la Guerre 1898, t. I (1690-1702), répertoire GR Yb, article Ó hAnnracháin (Lee et Bulkeley) | contexte (1690-1697) ; intégral (Yb intro, article) | 2026-12-07 | rapport SHD |
 | Bloqué | servicehistorique.sga.defense.gouv.fr et francearchives.gouv.fr (écran anti-robot JS), memoiredeshommes (code 000), geneawiki (403) | bloqué | 2026-12-07 | rapport SHD §8 |
+
+## Chantier E : la traversée des deux orphelins, vue de France (2026-12-07, fouilleur E)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Prises, amirauté (Kew) | HCA 32 (papiers de prises) et ADM 106 (lettres du Navy Board), 1694-1697, via l'API Kew Discovery (~35 requêtes) | nom (notices de catalogue ; pièces non numérisées) | 2026-12-07 | rapport E §2.1 |
+| Papiers d'État | CSPD William III 1694-97 (4 vol.) : Waterford, Dungarvan, Wexford, Kerry, privateer, « to France » | contexte local (OCR) : lettre de Leary p. 278-279, Walsh p. 50-103, Duc de Bourgogne p. 198 | 2026-12-07 | rapport E §2.1-2.2 |
+| Lettres | *Calendar of the Stuart Papers* vol. 1, p. 46-250 (corsaires, consuls, Geraldin, placements d'enfants) | contexte (OCR, motifs) | 2026-12-07 | rapport E §2.3 |
+| Histoire | Boulger, *Battle of the Boyne* (1911) ; Lyons « Digne de compassion » (2008) ; Poutet, *RHAF* 1967 | contexte (OCR / texte extrait) | 2026-12-07 | rapport E §2.3 |
+| Lois | *Statutes at Large Ireland* vol. 3 (motifs privateer, into France, beyond the seas) | nom | 2026-12-07 | rapport E §2.2 |
+| Écosse | SPCR (NRS PC1/50, mandat du 8 août 1695, Larne) | contexte (1 pièce) ; recherche du site inutilisable | 2026-12-07 | rapport E §2.1 |
+| Presse | *London Gazette* 1695-96 | bloqué (images sans texte, n° 3100 = 25 juillet 1695) | 2026-12-07 | rapport E §4 |
+| Trésor | *Calendar of Treasury Books* vol. 10 (BHO) | jamais (table des matières seulement) | 2026-12-07 | rapport E §4 |
+| Sonde API | archive.org FTS, Open Library (21 requêtes), flux Google Books (non retenté), HathiTrust et Gallica (non retentés, 403) | voir tableau | 2026-12-07 | rapport E §4 |
+| Prêt à ouvrir | *Le grand exil* (2007), Cullen 2012, *Irish Communities in Early-modern Europe* (2006), *Strangers to citizens* | bloqué (prêt archive.org) | 2026-12-07 | rapport E §5 |
+| Archives françaises | Amirautés de Saint-Malo (9 B), Morlaix et Quimper (B 4160-4670), Nantes (série B) ; AN Marine B2/B3/B4 ; registres d'Irlandais de Nantes | jamais (cotes à demander, volumes 1695-1696 non identifiés) | 2026-12-07 | rapport E §6 |
+
+## 1690-1696, chantier C, seconde passe (2026-12-07, rapport C2)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Lois | *Statutes at Large … Ireland* vol. 3 : 7 Will. III chap. 4 (vue 275, p. 254) | contexte, **relu sur l'image** (date « A. D. 1695 », session ouverte le 27 août 1695) ; art. 2-4 en OCR | 2026-12-07 | rapport C2 §2.1 |
+| Armée | O'Callaghan 1870 : p. 8, 33, 35, 323 (Mountcashel, Lee, cadets, Gordon O'Neill) | contexte, **relu sur l'image** ; recherche du nom sur tout le livre (OCR) | 2026-12-07 | rapport C2 §2.2 |
+| Revues | Tierney, « Notes on … the extended Rothe family », *OKR* 2012, p. 41-52 | **intégral** (12 pages, scan, lu sur l'image) | 2026-12-07 | rapport C2 §2.3 |
+| Revues | Murtagh, « Kilkenny colonels and their regiments in the Jacobite war », *OKR* 1993, p. 1215-1227 | **intégral** (couche de texte du PDF ; pages non relues sur l'image) | 2026-12-07 | rapport C2 §2.3-2.4 |
+| Revues | Graves, « Memorandum book of Captain George Gafney », JRSAI/KAS vol. 3 (1854-55), p. 161-172 | intégral (OCR, 25 000 caractères) | 2026-12-07 | rapport C2 §2.4 |
+| Confiscations | *Abstracts of the Conveyances* (15e rapport), n° 9 de la liste du 2 Anne (p. 394, vue 401) | contexte, **relu sur l'image** | 2026-12-07 | rapport C2 §2.3 |
+| Ordre de Saint-Louis | Mazas, *Histoire de l'ordre royal et militaire de Saint-Louis* (un volume, `bub_gb_6JRPAAAAYAAJ`) | nom + contexte des entrées Lée/Bulkeley (OCR) ; volume partiel | 2026-12-07 | rapport C2 §2.5 |
+| Dictionnaires | DIB (Michael Rothe), Hayes 1949, Glasgow Jacobite Officers DB, Chichester House (`q=Roth`) | **bloqué** (défi JavaScript ; 429 ; 404 ; 429) | 2026-12-07 | rapport C2 §4 |
+| Sonde API | archive.org FTS (12 requêtes), Open Library (2), Gallica (403), HathiTrust (403), googleapis (429, arrêt) | voir rapport C2 §3 | 2026-12-07 | rapport C2 §3 |
+| Confiscations | Chichester House (1701), deux exemplaires Google Books (4GhZ annoté, m2NZ), PDF téléchargés par Engue | **intégral**, balayage du texte des deux, chaque mention **relue sur l'image** ; décisions manuscrites de l'ex. A relevées | 2026-12-07 | rapport chichester-lu-en-entier |
