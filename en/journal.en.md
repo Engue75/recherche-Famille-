@@ -781,3 +781,16 @@ New document · Files: notes/2026-12-07-rapport-14.md, notes/Rapport-14-Actes-Or
 
 > [!NOTE]
 > Questions put to the father: does the uncles' book give the line Patrick → Edmund → Oliver → Patrick, or a Katherine St Leger? Do the Richard of 1413 and the Henry of Kilkenny of 1428 mean anything to him?
+
+### Mathieu and Marie-Louise Dubois in the registers: FamilySearch, and the Lille indexes
+
+Discovery, Source · Files: EXIL.md §3.1
+
+- [FACT, index] FamilySearch (Engue's free account): marriage of Jean Bertin St Leger, son of Mathieu and Marie Louise Dubois, to Marie Françoise Josephe Courtin, Saint-Omer, 12 November 1771. The parents given by Carrigan and Pattou are in a register entry.
+- [FACT, index] Burials at Saint-Omer of Antoine "de Leger" (16 May 1747, Pattou's date) and of Marie Louise Dubois, Mathieu's widow (29 March 1774, aged 82).
+- [FACT, index] Mathieu's children: Richard Magloire (Arras, 1726), Bregitte Christine (Condé, 1732), Marie (buried at Lille, 1736), Guillaume Joseph (Lille, 1737, later godfather of Louis-Justin). The towns follow Pattou's garrisons.
+- [FACT, index] Jean Jacques Maurice St Leger and Louise Isabelle Françoise Robertson have a daughter at Saint-Omer in 1800: the father's "Robertston".
+- [FACT] The baptism indexes of six Lille parishes (Saint-André, Sainte-Catherine, Saint-Étienne, Madeleine, Saint-Maurice, Saint-Pierre) do not have Jean-Bertin in 1724; Saint-Sauveur, his parish according to Pattou, is missing online from 1716 to 1736.
+
+> [!NOTE]
+> Indexes only: the images of the entries are not shown, and the Pas-de-Calais registers are offline. Lille has a local Saintleger family (1655-1792), with no known link. Pattou's Richard (born 1710) cannot be Mathieu's son; the Richard Magloire of 1726 could be the Richard of Fontenoy (hypothesis).
