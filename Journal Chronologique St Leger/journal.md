@@ -794,3 +794,13 @@ Découverte, Source · Fichiers : EXIL.md §3.1
 
 > [!NOTE]
 > Index seulement : les images des actes ne s'affichent pas, et le Pas-de-Calais a ses registres hors ligne. Lille a une famille Saintleger locale (1655-1792), sans lien connu. Le Richard de Pattou (né en 1710) ne peut pas être fils de Mathieu ; le Richard Magloire de 1726 pourrait être le Richard de Fontenoy (hypothèse).
+
+### Rapport n° 1 en Word, mis en page pour être annoté
+
+Nouveau document · Fichiers : notes/Rapport-1-St-Leger-1597-1746.docx, notes/2026-09-30-rapport-1.md
+
+- Version Word du rapport n° 1, tirée de `notes/2026-09-30-rapport-1.md` (texte à jour des corrections du 6 octobre) : couverture au blason, sommaire, une partie par page, étiquettes de certitude en couleur dans les tableaux, frise et arbre en images. 20 pages, fichier validé.
+- Elle sert au père pour annoter avec le suivi des modifications de Word.
+
+> [!NOTE]
+> Aucune découverte nouvelle : même contenu que le PDF. Si le rapport en Markdown change, le Word est à refaire.
