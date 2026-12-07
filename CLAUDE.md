@@ -39,7 +39,7 @@ Projet autonome depuis le 2026-09-29. Né le 2026-09-28 dans `Engue75/treasure-d
 | `kit-recherche-familiale/` | Kit de méthode pour d'autres familles (2026-11-18) : guide, règles, méthode, sources et API testées, 4 agents, 10 demandes types, modèles, outils, sans aucun résultat St Leger. Ne sert qu'une fois copié à la racine d'un autre dépôt (GUIDE.md §4) : ses `CLAUDE.md`, `.claude/` et `.githooks/` ne s'appliquent pas ici. Un progrès de méthode fait ici (source testée, piège, outil) s'y reporte |
 | `notes/` + `notes/pdf.sh` | Rapports au père (`AAAA-MM-JJ-sujet.md`, images dans `notes/img/`) et demandes de copies. PDF : `notes/pdf.sh <md> "Titre" "Sous-titre" <pdf> ["n - Nom sur le Bureau.pdf"]` (couverture au blason à part, assemblée par pdfunite, qpdf ou pypdf). Marche aussi en session cloud ; la copie sur le Bureau se fait sur le Mac |
 | `Journal Chronologique St Leger/` + `journal.sh` | Journal daté de la recherche : `journal.md` (source) → page web + PDF dans le dossier, copiés dans `~/Desktop/RECHERCHE ST LEGER /Recherches St leger/Journal Chronologique St Leger/` |
-| Bureau : `Recherches St leger/Pièces jointes/` | Pièces des mails avec le père (depuis sept. 2026, une sous-dossier par mail) et sources consultées. Pas dans le dépôt |
+| Bureau : `Recherches St leger/Pièces jointes/` | Pièces des mails avec le père (un sous-dossier par mail) et `Sources consultées pour la recherche/` : chaque extrait, scan, photo ou livre qui sert à un résultat y est copié le jour même (`cp -c`, disque plein), nommé en clair (source, page, objet), avec la page complète. Pas les fichiers de travail ni les captures d'écran. Pas dans le dépôt |
 
 ## Carte en ligne
 
