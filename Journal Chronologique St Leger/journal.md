@@ -898,3 +898,12 @@ Nouveau document · Fichiers : notes/2026-12-08-pattou-relu.md, notes/Rapport-19
 
 > [!NOTE]
 > Le document est prêt à joindre au prochain mail au père.
+
+### Sommaire des 7 et 8 décembre (une page)
+
+Nouveau document · Fichiers : notes/2026-12-08-sommaire.html, notes/Sommaire-7-8-decembre.pdf
+
+- Une page au format diapositive : les résultats clés des rapports n° 13 à 19, en trois colonnes (Moyen Âge, Irlande 1691-1729, France 1723-1774), avec le statut de chaque point, la leçon sur Pattou et les quatre prochaines étapes. PDF sur le Bureau (n° 20).
+
+> [!NOTE]
+> Résumé seulement : chaque point renvoie à son rapport, où se trouvent les sources.
