@@ -40,7 +40,7 @@ Toute découverte, correction, nouveau document ou piste → une entrée datée 
 | `outils/journal.sh` | Journal → page web + PDF |
 | `prompts/` | Demandes types, prêtes à copier |
 | `modeles/` | Modèles de rapport et de demande de copie |
-| `.claude/agents/` | Sous-agents : `chercheur-sources`, `catalogues-archives`, `verificateur`, `lecteur-document` |
+| `.claude/agents/` | Sous-agents : `fouilleur` (par défaut pour toute recherche : contexte, réseau, notes, balayage de toutes les API), `chercheur-sources`, `catalogues-archives`, `verificateur`, `lecteur-document` |
 
 ## Sous-agents
 

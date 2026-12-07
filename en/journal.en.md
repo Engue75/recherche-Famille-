@@ -794,3 +794,15 @@ Discovery, Source · Files: EXIL.md §3.1
 
 > [!NOTE]
 > Indexes only: the images of the entries are not shown, and the Pas-de-Calais registers are offline. Lille has a local Saintleger family (1655-1792), with no known link. Pattou's Richard (born 1710) cannot be Mathieu's son; the Richard Magloire of 1726 could be the Richard of Fontenoy (hypothesis).
+
+### Deep digging: a new method and a first project, 1690-1696
+
+Dossier, New document · Files: fouille/, .claude/agents/fouilleur.md, notes/2026-12-07-methode-fouille.md
+
+- New `fouilleur` ("digger") agent, also copied into the kit: read around each mention, follow the network of relatives and associates, trace historians' footnotes back, read the other side's records, re-read the silences, and sweep every API and full-text corpus with every form of the name and every place-name the branches go by. Engue's decision: every search now goes through it.
+- `fouille/` notebook: coverage map (reading level of each source for 1690-1703), network (Archer, Knaresborough, Lee, Meagh, Rothe, Baron…), footnotes to trace.
+- Note no. 15 to the father (PDF and Word): the method, where his highlighted sources from the 1690-1696 summary stand, the documents to ask for.
+- Three digs launched: justice and forfeitures 1690-1696; Kilkenny after 1696 (sureties of the 1704 priests, converts, wills); the move to France.
+
+> [!NOTE]
+> New leads to test: Patrick's "five priests" could be sureties in the 1704 registration of priests (hypothesis); the inquest of 25 April 1694 still has no identified source.

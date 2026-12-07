@@ -804,3 +804,15 @@ Nouveau document · Fichiers : notes/Rapport-1-St-Leger-1597-1746.docx, notes/20
 
 > [!NOTE]
 > Aucune découverte nouvelle : même contenu que le PDF. Si le rapport en Markdown change, le Word est à refaire.
+
+### La fouille profonde : nouvelle méthode et premier chantier 1690-1696
+
+Dossier, Nouveau document · Fichiers : fouille/, .claude/agents/fouilleur.md, notes/2026-12-07-methode-fouille.md
+
+- Nouvel agent `fouilleur` (copié dans le kit) : lire autour de chaque mention, suivre le réseau des proches, remonter les notes des historiens, lire le camp d'en face, relire les silences, et balayer toutes les API et tous les textes intégraux avec chaque forme du nom et chaque lieu-surnom. Décision d'Engue : toute recherche passe désormais par lui.
+- Carnet `fouille/` : carte de couverture (niveau de lecture de chaque source pour 1690-1703), réseau (Archer, Knaresborough, Lee, Meagh, Rothe, Baron…), notes à remonter.
+- Note n° 15 au père (PDF et Word) : la méthode, ce que deviennent ses sources surlignées du récapitulatif 1690-1696, les pièces à demander.
+- Trois fouilles lancées : justice et confiscations 1690-1696 ; Kilkenny après 1696 (cautions des prêtres de 1704, convertis, testaments) ; le passage en France.
+
+> [!NOTE]
+> Pistes nouvelles à tester : les « cinq prêtres » de Patrick pourraient être des cautions de l'enregistrement des prêtres de 1704 (hypothèse) ; l'enquête du 25 avril 1694 reste sans source identifiée.
