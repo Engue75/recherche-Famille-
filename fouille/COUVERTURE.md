@@ -213,3 +213,17 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Généalogie | Pattou 2023, p. 1-2, 12, 24-28 (lignée de Bernard, Rochefort, Pembroke) | contexte | 2026-12-07 | idem §2, §4 |
 | API | Open Library « search inside » : 9 requêtes (« Radulfus de Sancto Leodegario », « de Villa Pari », « Rotberti infantis », « Métier de Saint-Léger », « Guido Rufus Rupefortis », « de Rupeforti » Kilkenny, etc.) | nom | 2026-12-07 | idem §8 |
 | Bloqué | Gallica SRU (403 Cloudflare) ; Open Domesday (403) ; Google (consentement) ; SHARY / *Mémoires et documents* (rien en ligne) ; BnF latin 5441 (Martène), cartulaire de Saint-Père manuscrit | bloqué ou non trouvé | 2026-12-07 | idem §9 |
+
+## Chantier F3 : voies d'accès aux archives anglo-irlandaises (2026-12-07, fouilleur F3)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Papiers d'État | CSPD William III 1694-95, 1695 + Addenda, 1696, 1697 (4 vol. archive.org, texte OCR entier) | intégral OCR : 0 St Leger irlandais ; 1697 : « Irish gentlemen under security in Dublin » | 2026-12-07 | F3 §2 |
+| Manuscrits | HMC Ormonde n.s. vol. 8 (1702-10), Buccleuch 2, Finch 1-3 | nom (Finch 3 de 1957 : prêt) | 2026-12-07 | F3 §2 |
+| Papiers d'État irlandais | **VRT : TNA SP 63/353-359, SO 1/13, NAI PRIV/67/M/2455-2457** (API IIIF Search, texte HTR) | nom (0 St Leger sauf SP 63/355 « Ensigne St. Leger » et SP 63/357 St Leger protestants) ; SP 63/355/7/A p. 19 relu sur l'image | 2026-12-07 | F3 §4 |
+| Conversions | **VRT : Convert Book (NAI Lodge/16)** | intégral par recherche IIIF ; images 127, 128, 301 relues : Martin St Leger de Kilkenny « Clke » (6 fév. 1704, inscrit 21 nov. 1705) | 2026-12-07 | F3 §5 |
+| Actes | irishdeedsindex.net : index des townlands (aucun transcrit pour Kilkenny), grantors, transcriptions bénévoles | nom : 0 Sallinger/Salinger/Sellinger ; 4 mémoriaux St Leger à ouvrir | 2026-12-07 | F3 §3.2 |
+| Actes | VRT : 16 volumes du Registry of Deeds (vol. 1-10, 30, 197, 347, 348, 350, 630) | nom (Leger = Dublin et Cork) | 2026-12-07 | F3 §3.3 |
+| Actes | FamilySearch plein texte, Registry of Deeds (`/en/search/full-text/collection/M9J1-ZYL`) | **bloqué (compte)** : URL notée | 2026-12-07 | F3 §3.1 |
+| Catalogues | Jisc Library Hub (403 IP), NLI sources/catalogue (défi Cloudflare), HathiTrust plein texte (403), Google Books (429), WorldCat (JS), Kilkenny Archaeological Society (pas de catalogue) | **bloqué** | 2026-12-07 | F3 §6 |
+| Manuscrits | NLI Genealogical Office : « St Leger of Ballyfenner, Fennerstown, Newtown » (GO Ms 176 p. 141-142), « St Leger of Newton » avec Flandre et Saint-Omer | [À VÉRIFIER] extrait de moteur de recherche, notice bloquée | 2026-12-07 | F3 §6 |

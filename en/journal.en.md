@@ -909,3 +909,17 @@ New document, Check · Files: fouille/rapports/2026-12-07-F-bernard-1972-origine
 
 > [!NOTE]
 > Pattou (2023) repeats this thesis as fact: his eleventh-century generations are therefore not an independent source.
+
+### The Hawkins certificate of 1783 found, and a branch that stayed in Dublin
+
+Discovery · Files: EXIL.md §3.11, fouille/rapports/2026-12-07-F0-navigateur-burtchaell-genealogical-office.md, -F1-, -F2-, -F3-
+
+- Three diggers looked for ways into the blocked sources; several open in Engue's Chrome (Google Books, the NLI catalogue, HathiTrust, FamilySearch). British History Online and Gallica set a CAPTCHA: not bypassed.
+- [FACT, checked on the image] Genealogical Office, GO MS 165, pp. 379-380 ([NLI](https://catalogue.nli.ie/Record/vtls000530399)): the pedigree of "Captn. John St. Leger Knight of Saint Louis now of St. Omer", from Geoffry of Newtown to Louis-Justin and Jean-Jacques-Maurice, certified by William Hawkins, Ulster King of Arms, at Dublin on 24 February 1783. A later pencil note: "This Geoffrey had no son named Anthony".
+- [FACT, checked on the image] *Registered Pedigrees* vol. 22, pp. 141-142 ([NLI](https://catalogue.nli.ie/Record/vtls000530603)): an 1847 pedigree of a Dublin branch. It gives John of Newtown and Helen Leigh two sons who stayed in Ireland, John of Kilkenny (will of 1 December 1737) and Richard.
+- [FACT] Burtchaell (1888), read in full view: George St Leger of Tullaghanbrogue married Margaret Rothe in 1621 (p. 30); Ellen Meagh "married —— St. Leger" (p. 77). No "Patrick Salinger, 1702" anywhere in the book.
+- [FACT] Martin St Leger of Kilkenny, "Clke", conformed in 1704 (Convert Book); Convert Rolls index: Martin, 5 December 1712.
+- [NEGATIVE FACT] Louis-Justin is not in Geoffray (1894); no Irish St Leger in the State Papers of 1694-1697 nor in the Registry of Deeds volumes published by the IMC.
+
+> [!NOTE]
+> Neither pedigree names George or Tullaghanbrogue. [HYPOTHESIS] The John of 1737 would be a brother of Mathieu and Antoine; his will and Henry Meagh's are the next documents to find. Ask Engue's father for the source of "Patrick Salinger, 1702".

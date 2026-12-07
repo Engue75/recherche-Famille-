@@ -919,3 +919,17 @@ Nouveau document, Vérification · Fichiers : fouille/rapports/2026-12-07-F-bern
 
 > [!NOTE]
 > Pattou (2023) reprend cette thèse comme un fait : ses générations du XIe siècle ne sont donc pas une source indépendante.
+
+### La pièce Hawkins de 1783 retrouvée, et une branche restée à Dublin
+
+Découverte · Fichiers : EXIL.md §3.11, fouille/rapports/2026-12-07-F0-navigateur-burtchaell-genealogical-office.md, -F1-, -F2-, -F3-
+
+- Trois fouilleurs ont cherché des voies d'accès aux sources bloquées ; plusieurs s'ouvrent dans le Chrome d'Engue (Google Books, catalogue de la NLI, HathiTrust, FamilySearch). British History Online pose un CAPTCHA, Gallica aussi : non contournés.
+- [FAIT, relu sur l'image] Genealogical Office, GO MS 165, p. 379-380 ([NLI](https://catalogue.nli.ie/Record/vtls000530399)) : l'arbre de « Captn. John St. Leger Knight of Saint Louis now of St. Omer », de Geoffry de Newtown à Louis-Justin et Jean-Jacques-Maurice, certifié par William Hawkins, roi d'armes d'Ulster, à Dublin le 24 février 1783. Une note au crayon plus tardive : « This Geoffrey had no son named Anthony ».
+- [FAIT, relu sur l'image] *Registered Pedigrees* vol. 22, p. 141-142 ([NLI](https://catalogue.nli.ie/Record/vtls000530603)) : arbre de 1847 d'une branche de Dublin. Il donne à John de Newtown et Helen Leigh deux fils restés en Irlande, John de Kilkenny (testament du 1er décembre 1737) et Richard.
+- [FAIT] Burtchaell (1888), lu en vue intégrale : mariage de George St Leger de Tullaghanbrogue avec Margaret Rothe en 1621 (p. 30) ; Ellen Meagh « married —— St. Leger » (p. 77). Aucun « Patrick Salinger, 1702 » dans le livre.
+- [FAIT] Martin St Leger de Kilkenny, « Clke », converti en 1704 (Convert Book) ; index des Convert Rolls : Martin, 5 décembre 1712.
+- [FAIT NÉGATIF] Louis-Justin absent de Geoffray (1894) ; aucun St Leger irlandais dans les papiers d'État 1694-1697 ni dans les volumes du registre des actes publiés par l'IMC.
+
+> [!NOTE]
+> Aucun des deux arbres ne nomme George ni Tullaghanbrogue. [HYPOTHÈSE] Le John de 1737 serait un frère de Mathieu et d'Antoine ; son testament et celui d'Henry Meagh sont les prochaines pièces à chercher. Demander au père la source de « Patrick Salinger, 1702 ».
