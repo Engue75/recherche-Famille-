@@ -694,3 +694,18 @@ New document, Update · Files: notes/2026-12-04-rapport-12.md, notes/Rapport-12-
 > [!NOTE]
 > The tree page is private on claude.ai: Engue has to share it for the father to open it. The report's questions bear mainly on the generations from 1774 to today, the largest gap in the tree.
 
+
+## 2026-12-07
+
+### Father's feedback on 1690-1696: the Anthony of 1690 was a London burglar
+
+Discovery, Correction, New document, Folder · Files: EXIL.md §3.8, notes/2026-12-07-rapport-13.md, notes/docx.sh
+
+- Catching up on the father's last two replies (13 and 16 November), which had gone unanswered: his summary "What became of them?" and his tree of the Tullaghanbrogue branch from 1641 to 1696, filed with all the attachments of October and November.
+- [FACT] The English State Papers of 1690 cited by the uncles concern an "Anthony St. Leger" accused of burgling Lord Overkirk's house in London, not Anthony of Kilkenny.
+- [FACT] The "Captain St. Leger" sought for high treason in August 1690 has neither first name nor regiment; [HYPOTHESIS] he is not John, already in France.
+- [FACT] The Ballyfennon branch slab in St Canice's (James † 1597); at Burnchurch, an allied Nowlan family. [HYPOTHESIS] The "John Sallinger" who died about 1860 would be the son of Patrick and Mary Nowlan.
+- Report no. 13 to the father, as PDF and Word, with report no. 11 in Word as he asked.
+
+> [!NOTE]
+> Three of the father's sources cannot be read online: Analecta Hibernica no. 22, Burtchaell (1888) and the Graves manuscript 2081. The uncles' photocopies have been requested, along with the pages of D'Alton on the rapparees.

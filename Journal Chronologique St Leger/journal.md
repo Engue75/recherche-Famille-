@@ -694,3 +694,18 @@ Nouveau document, Mise à jour · Fichiers : notes/2026-12-04-rapport-12.md, not
 > [!NOTE]
 > La page de l'arbre est privée sur claude.ai : Engue doit la partager pour que le père puisse l'ouvrir. Les questions du rapport portent surtout sur les générations de 1774 à aujourd'hui, le plus grand vide de l'arbre.
 
+
+## 2026-12-07
+
+### Retour du père sur 1690-1696 : l'Anthony de 1690 était un cambrioleur de Londres
+
+Découverte, Correction, Nouveau document, Dossier · Fichiers : EXIL.md §3.8, notes/2026-12-07-rapport-13.md, notes/docx.sh
+
+- Rattrapage des deux derniers retours du père (13 et 16 novembre), restés sans réponse : son récapitulatif « Que sont-ils devenus ? » et son arbre de la branche de Tullaghanbrogue de 1641 à 1696, rangés avec toutes les pièces jointes d'octobre et de novembre.
+- [FAIT] Les papiers d'État anglais de 1690 que citent les oncles visent un « Anthony St. Leger » accusé d'avoir cambriolé la maison de Lord Overkirk à Londres, pas Anthony de Kilkenny.
+- [FAIT] Le « Captain St. Leger » recherché pour haute trahison en août 1690 n'a ni prénom ni régiment ; [HYPOTHÈSE] ce n'est pas John, déjà en France.
+- [FAIT] La dalle de la branche de Ballyfennon à St Canice (James † 1597) ; à Burnchurch, une famille Nowlan alliée. [HYPOTHÈSE] Le « John Sallinger » mort vers 1860 serait le fils de Patrick et de Mary Nowlan.
+- Rapport n° 13 au père, en PDF et en Word, avec le rapport n° 11 en Word comme il le demandait.
+
+> [!NOTE]
+> Trois sources du père ne se lisent pas en ligne : Analecta Hibernica n° 22, Burtchaell (1888) et le manuscrit Graves 2081. Les photocopies des oncles sont demandées, ainsi que les pages de D'Alton sur les rapparees.
