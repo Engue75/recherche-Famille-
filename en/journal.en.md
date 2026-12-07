@@ -933,3 +933,12 @@ Check · Files: fouille/rapports/2026-12-08-G-livre-1989-en-ligne.md
 
 > [!NOTE]
 > [HYPOTHESIS] Justin Maurice may be the "Monsieur Jean Maurice de St. Leger, Paris" who supplied the pedigree printed by Carrigan (vol. 3, p. 203).
+
+### Report no. 20 to Engue's father: the Dublin registers
+
+New document · Files: notes/2026-12-08-registres-de-dublin.md, .gitignore
+
+- The Ulster certificate of 24 February 1783, the pencil note against Geoffry, the 1847 pedigree of the Dublin branch, Burtchaell and Martin St Leger, with the three images from the registers. 5-page PDF on the Desktop (no. 21).
+
+> [!NOTE]
+> The images from the National Library of Ireland (reproduction rights) stay out of the public repository: `notes/img-nli/` and this report's PDF are excluded by `.gitignore`. Only the text is published.

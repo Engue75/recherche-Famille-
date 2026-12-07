@@ -943,3 +943,12 @@ Vérification · Fichiers : fouille/rapports/2026-12-08-G-livre-1989-en-ligne.md
 
 > [!NOTE]
 > [HYPOTHÈSE] Justin Maurice est peut-être le « Monsieur Jean Maurice de St. Leger, Paris » qui a fourni le pedigree publié par Carrigan (vol. 3, p. 203).
+
+### Rapport n° 20 au père : les registres de Dublin
+
+Nouveau document · Fichiers : notes/2026-12-08-registres-de-dublin.md, .gitignore
+
+- Le certificat d'Ulster du 24 février 1783, la note au crayon contre Geoffry, l'arbre de la branche de Dublin (1847), Burtchaell et Martin St Leger, avec les trois images des registres. PDF de 5 pages sur le Bureau (n° 21).
+
+> [!NOTE]
+> Les images de la Bibliothèque nationale d'Irlande (droits de reproduction) restent hors du dépôt public : `notes/img-nli/` et le PDF de ce rapport sont exclus par `.gitignore`. Seul le texte est publié.
