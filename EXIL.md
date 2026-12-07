@@ -323,6 +323,14 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 - **[FAIT] Fontenoy** : O'Callaghan (p. 365) omet tous les prénoms ; « Richard » reste une tradition de la famille.
 - **[FAIT NÉGATIF] La traversée** : aucune source lue ne nomme les orphelins ni un St Leger sur un navire. Le trafic de corsaires entre Brest, Saint-Malo, Nantes et les côtes irlandaises en 1694-1696 est, lui, établi (Kew, HCA 32 ; CSPD). Il reste à voir les amirautés françaises (AD 35, 9 B ; AD 29 ; AD 44).
 
+### 3.10 La généalogie Pattou relue (2026-12-07)
+
+*Rapports : `fouille/rapports/2026-12-08-F-preuves-ecoles-militaires-1783.md` et `-G-executions-1691-1695.md`.*
+
+- **[FAIT] Pattou n'est pas une source indépendante.** Il écrit tenir sa compilation d'un « document très complet [...] patiemment établi par un membre de sa famille » ([PDF](http://racineshistoire.free.fr/LGN/PDF/Saint-Leger.pdf), p. 1). Ses dates après 1600 sont celles des papiers de la famille : elles ne les confirment pas.
+- **Preuves de 1780-1783.** L'encart « Famille dite irlandaise par d'Hozier de Sérigny [...] Certificat de Noblesse le 16/07/1783 sur intervention de l'Abbé de Puységur » est imprimé sur la page de la branche normande (p. 33), et la cote « Nouveau d'Hozier 206 » est citée pour la branche du Laonnois (p. 34) : [À VÉRIFIER] que NH 206 contienne les Irlandais. [FAIT, relu sur l'image] La Roque et Barthélemy (1867) ne portent qu'un « Saint-Léger (Saint-Omer), 1787 » ([vue 29](https://archive.org/details/cataloguedespreu00laro/page/n29/mode/1up)) ; [HYPOTHÈSE] ce serait Maurice. [FAIT NÉGATIF, relu sur l'image] Aucun Saint-Léger dans les certificats de Chérin pour le service, 1781-1789 ([vue 34](https://archive.org/details/cataloguedescert00laro/page/n34/mode/1up)). [HYPOTHÈSE] L'abbé de Puységur serait lié à Jean-Auguste de Chastenet de Puységur, évêque de Saint-Omer de 1775 à 1778. À ouvrir à la main : Geoffray 1894 (Google Books, HathiTrust, Gallica refusent les robots) ; à demander : Genealogical Office de Dublin (pièce Hawkins du 24 février 1783, généalogie Molloy de 1777).
+- **Les « exécutions » de 1691 et 1695.** Pattou (p. 18) : James St Leger de Newton « + 05/07/1691 (éxec.) », Michael de Fennestown « + 14/07/1695 (éxec.) ». [FAIT NÉGATIF] Aucune exécution, ni même aucune date de mort, dans les papiers d'État 1690-1696, la proclamation contre les rebelles du 10 décembre 1694 ([CSPD 1694-95](https://archive.org/details/calendarofstatep05grea_0), p. 353-354, OCR), les index de testaments. [FAIT, OCR] James est proscrit avec son père le 21 avril 1691 (Carrigan, vol. 3, p. 202-203). [FAIT] Michael est admis aux articles de Limerick le 17 mai 1692 (*Analecta Hibernica* n° 22, f. 115v) : un pardon. [HYPOTHÈSE] Le « James condamné en 1695 » du père serait une copie de l'outlawry de 1691 ; le test est le texte exact de l'acte qu'il cite.
+
 ---
 
 ## 4. Archives de la famille

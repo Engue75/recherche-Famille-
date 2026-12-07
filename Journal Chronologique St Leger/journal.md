@@ -875,3 +875,17 @@ Nouveau document · Fichiers : arbre/textes-en.json, arbre/construire.py, en/arb
 
 > [!NOTE]
 > Toute modification de l'arbre français (`PLANCHES` dans `construire.py`) doit être reportée dans `textes-en.json`, puis les deux versions refaites et republiées.
+
+## 2026-12-08
+
+### La généalogie Pattou relue : preuves de 1783, « exécutions », lignée médiévale
+
+Correction, Découverte, Piste · Fichiers : EXIL.md §3.10, HISTOIRE.md §4.1, fouille/rapports/2026-12-08-F, -G, -H
+
+- [FAIT] Pattou tient sa compilation d'un document « établi par un membre de sa famille » ([PDF](http://racineshistoire.free.fr/LGN/PDF/Saint-Leger.pdf), p. 1) : après 1600, il recopie les papiers de la famille et ne les confirme pas.
+- [FAIT NÉGATIF] Aucune exécution attestée pour James (1691) ni pour Michael (1695) ; Michael est admis aux articles de Limerick le 17 mai 1692 (*Analecta Hibernica* n° 22).
+- [FAIT, relu sur l'image] Un seul « Saint-Léger (Saint-Omer), 1787 » dans le catalogue des preuves de La Roque et Barthélemy ([vue 29](https://archive.org/details/cataloguedespreu00laro/page/n29/mode/1up)) ; la cote « Nouveau d'Hozier 206 » de Pattou vise une autre famille (Laonnois).
+- Nouvelle source : Brooks, *Knights' Fees* (1950), sur le fief St Leger d'Obargy et de Tullaghanbrogue. Lignée 1247-1543 de Pattou : noms en partie confirmés (1317, 1366, 1385, 1413, 1428, 1494), deux points contredits, mariages et rattachement au Sussex introuvables.
+
+> [!NOTE]
+> À ouvrir à la main : le répertoire de Geoffray (1894). À demander : Genealogical Office de Dublin (pièce Hawkins du 24 février 1783), et au père le texte exact de l'acte « James condamné en 1695 ».

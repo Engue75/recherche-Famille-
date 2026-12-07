@@ -131,3 +131,42 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Armée | D'Alton 1855 et 1861 (Caddon, Lawless, Nangle) ; O'Callaghan (Shortall, Lawless, Cusack) ; Lart 1-2 (Shee, Cusack, Archdeacon, Rothe) | nom + entrées complètes | 2026-12-07 | A2 §2.4, §2.7 |
 | Sonde API | Kew Discovery (11), VRT (13), flux Google Books (9), Open Library (~50), WebSearch (10) | voir tableau §3 | 2026-12-07 | A2 §3 |
 | Bloqué | Fiches UHF (connexion) ; catalogue de l'Oireachtas ; TARA (thèse Simms 1952, Cloudflare) ; Google Books `gH_UAAAAMAAJ` (Burtchaell) et `ZbFPAQAAMAAJ` (Journals of the Lords) ; HathiTrust ; JSTOR AH 22 ; prêt archive.org | bloqué | 2026-12-07 | A2 §4 |
+
+## Chantier F : preuves de noblesse pour les Écoles royales militaires, 1780-1783 (2026-12-07, fouilleur F)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Noblesse | La Roque et Barthélemy, *Catalogue des preuves de noblesse reçues par d'Hozier pour les écoles militaires, 1753-1789* (1867, archive.org `cataloguedespreu00laro`) | **intégral** par recherche (OCR bon) ; entrée « Saint-Léger (Saint-Omer), 1787 » **relue sur l'image** (vue 29) | 2026-12-07 | rapport F §2.1 |
+| Noblesse | La Roque, *Catalogue des certificats de noblesse délivrés par Chérin pour le service militaire, 1781-1789* (1864, `cataloguedescert00laro`) | intégral par recherche ; zone « Saint-Jean… Saisseval » relue sur l'image (vue 34) : 0 Saint-Léger | 2026-12-07 | rapport F §2.2 |
+| Noblesse | Geoffray, *Répertoire des procès-verbaux des preuves de noblesse… écoles royales militaires, 1751-1792* (1894) | **nom** (notices : Google Books `4f1AAAAAYAAJ`, HathiTrust `hvd.hnxhdg` plein texte, Gallica `bpt6k104830s`, Défense) ; texte **bloqué** (CAPTCHA Google, Cloudflare HathiTrust) | 2026-12-07 | rapport F §2.3, §4 |
+| Généalogie | Pattou, p. 33-34 (texte local) | contexte : l'encart « irlandaise » est sur la page normande ; NH 206 = Laonnois chez Pattou | 2026-12-07 | rapport F §2.4 |
+| Biographie | Puységur (Wikipédia, Persée), identité de « l'abbé de Puységur » | nom (hypothèse, aucun lien aux St Leger) | 2026-12-07 | rapport F §2.5 |
+| Prêt | *St. Leger: the family and the race* (1986) p. 202 par Open Library « inside » (extrait de 2 lignes) | nom | 2026-12-07 | rapport F §3 |
+| Bloqué | Geneawiki (403), core.ac.uk (Cloudflare), HathiTrust recherche, Google Books recherche, BnF Archives et manuscrits (URL de recherche 404) | bloqué | 2026-12-07 | rapport F §4 |
+| Jamais | Saint-Allais, *Nobiliaire universel*, t. XII (PDF JBC 319146, scan image sans texte) ; Guízar, *The École Royale Militaire* (2020) ; AN dossiers d'élèves (cotes MM/M non confirmées) ; Genealogical Office, Dublin | jamais | | rapport F §5 |
+
+## Chantier H : la lignée 1155-1543 de la généalogie Pattou (2026-12-08, rapport H)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Compilation | Brooks, *Knights' Fees in Counties Wexford, Carlow and Kilkenny* (IMC 1950, PDF libre) | intégral (couche texte, 332 p.) ; p. 56-60 et 230-232 lues ; à relire sur l'image | 2026-12-08 | rapport H §3.1 |
+| Calendrier | Sweetman, *CDI* t. V (1302-1307), enquête Bigod p. 173 (vue 198) | contexte, relu sur l'image (vue 204 en OCR) | 2026-12-08 | H §3.2 |
+| Calendrier | Sweetman *CDI* t. III et IV | nom (OCR) | 2026-12-08 | H §4 |
+| Calendrier | *Calendar of the Justiciary Rolls* t. I-III (1295-1314) | nom + contexte des 4 passages de William (OCR) | 2026-12-08 | H §3.3 |
+| Calendrier latin | *Rot. Pat. Claus. Hib. calendarium* (1828), `india.history.resource.105838` | nom ; OCR très mauvais, lecture sur l'image à faire | 2026-12-08 | H §3.5, §4 |
+| API | Virtual Record Treasury : 11 requêtes (formes du nom, Obargy, Kilkenny, Rosconnell, Slewmargy, Rochefort) ; CIRCLE (Close et Patent Rolls 1309-1451), rôles de justiciar NAI KB 2/5/105/2 et KB 2/9/116, memoranda rolls Lynch 1394-1405 | nom + extrait de transcription ; texte complet des notices CIRCLE bloqué (API de détail 401, non contournée) | 2026-12-08 | H §3.4-3.7 |
+| Carrigan vol. 3 (`historyantiquiti0003revw`) | texte intégral : Shortall, Anastasia, Grace, Wartling, Westling, Sussex | nom, 0 pour les St Leger | 2026-12-08 | H §4 |
+| Listes d'évêques | Wikipedia (Leighlin, Meath), secondaires | nom | 2026-12-08 | H §2 |
+| Bloqué | `chancery.tcd.ie` (erreur TLS) ; VRT détail des notices ; VCH Sussex (Wartling) introuvable | bloqué | 2026-12-08 | H §5 |
+
+## Chantier G, « exécutions » de James (1691) et Michael (1695) (2026-12-07)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Généalogie | Pattou, `Saint-Leger.pdf` p. 17-18 (texte extrait, `sl.txt` l. 1300-1511 et l. 20-27) | contexte ; sa source = « document établi par un membre de la famille » | 2026-12-07 | rapport G §2.1 |
+| Papiers d'État | CSPD W&M : 1690-91 (2-7 juillet 1691), 1693, 1694-95 (proclamation du 10 déc. 1694, lords justices août 1694, enquête de Kilkenny 23 mai 1694), 1695 (2e semestre + addenda, `calendarofstatep01grea_3`), 1696 | nom + contexte (OCR) | 2026-12-07 | rapport G §2.6 |
+| Histoire locale | Carrigan vol. 3 p. 202-203 (Ballyfinnan / Newtown), Healy 1893 vol. 1 p. 72-73 | intégral de la notice (OCR) | 2026-12-07 | rapport G §2.2, §2.6 |
+| Manuscrits | HMC Ormonde n. s. vol. 8 | nom (OCR entier) | 2026-12-07 | rapport G §2.6 |
+| Lois | *Statutes at Large … Ireland* vol. 3 : 9 Will. III chap. 5 (1697) | contexte, OCR | 2026-12-07 | rapport G §2.5 |
+| Sonde API | VRT (9 requêtes), Kew Discovery (6, 0), flux Google Books (4), Open Library « search inside » (~12), WebSearch (4) | voir rapport G §2.7 | 2026-12-07 | rapport G §2.7 |
+| Bloqué | *St. Leger: the family and the race* (prêt) ; Simms *War and Politics* (prêt) ; NLI Registered Pedigrees 22 et `sources.nli.ie` (Cloudflare) ; Rootsweb irlkik (403) ; PDF OKR Murtagh 1993 et Phelan 1969 (images sans texte) | bloqué | 2026-12-07 | rapport G §4 |

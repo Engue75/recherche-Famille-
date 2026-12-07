@@ -865,3 +865,17 @@ New document · Files: arbre/textes-en.json, arbre/construire.py, en/arbre-en.ht
 
 > [!NOTE]
 > Any change to the French tree (`PLANCHES` in `construire.py`) must be carried into `textes-en.json`, then both versions rebuilt and republished.
+
+## 2026-12-08
+
+### The Pattou genealogy re-read: 1783 proofs, "executions", medieval line
+
+Correction, Discovery, Lead · Files: EXIL.md §3.10, HISTOIRE.md §4.1, fouille/rapports/2026-12-08-F, -G, -H
+
+- [FAIT] Pattou built his compilation from a document "established by a member of the family" ([PDF](http://racineshistoire.free.fr/LGN/PDF/Saint-Leger.pdf), p. 1): after 1600 he copies the family papers and does not confirm them.
+- [FAIT NÉGATIF] No execution is attested for James (1691) or Michael (1695); Michael was admitted to the Articles of Limerick on 17 May 1692 (*Analecta Hibernica* no. 22).
+- [FAIT, read on the image] Only one "Saint-Léger (Saint-Omer), 1787" in La Roque and Barthélemy's catalogue of proofs ([view 29](https://archive.org/details/cataloguedespreu00laro/page/n29/mode/1up)); Pattou's reference "Nouveau d'Hozier 206" concerns another family (Laonnois).
+- New source: Brooks, *Knights' Fees* (1950), on the St Leger fee of Obargy and Tullaghanbrogue. Pattou's 1247-1543 line: names partly confirmed (1317, 1366, 1385, 1413, 1428, 1494), two points contradicted, marriages and the Sussex connection not found.
+
+> [!NOTE]
+> To open by hand: Geoffray's repertory (1894). To request: the Genealogical Office, Dublin (Hawkins document of 24 February 1783), and from Engue's father the exact text of the "James condemned in 1695" deed.
