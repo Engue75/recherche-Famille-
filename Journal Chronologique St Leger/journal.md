@@ -734,3 +734,13 @@ Découverte, Source · Fichiers : HISTOIRE.md §4.1, SOURCES.md, EXIL.md §3.3 e
 > [!NOTE]
 > Les actes Ormond se lisent en entier dans le *Calendar of Ormond Deeds* de Curtis, ou sur place à la NLI (salle des manuscrits). JSTOR (Analecta Hibernica n° 22) demande un compte gratuit qu'Engue doit créer.
 
+### Recherche française sur toutes les graphies : Louis-Justin élève du génie en 1793
+
+Découverte · Fichiers : EXIL.md §3.6
+
+- [FAIT] L'*État militaire de France* de 1793 nomme « Saint-Léger (Louis-Justin-Joseph de), détaché à Saint-Omer », élève sous-lieutenant de l'École du génie de Mézières.
+- [À VÉRIFIER] Le même volume cite un sous-lieutenant « Saint-Léger (Michel) » au 87e régiment, l'ancien régiment irlandais de Dillon. Personne ne le connaît dans la famille.
+- Rien d'autre dans les livres imprimés lus (Lart, O'Hart, Chaix d'Est-Ange, La Chenaye-Desbois, États militaires de 1758 à 1793).
+
+> [!NOTE]
+> Les archives françaises en ligne (Archives nationales, catalogue de la BnF) ne se lisent pas par programme : la suite passe par le navigateur d'Engue.

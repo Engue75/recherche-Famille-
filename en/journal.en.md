@@ -734,3 +734,13 @@ Discovery, Source · Files: HISTOIRE.md §4.1, SOURCES.md, EXIL.md §3.3 and §3
 > [!NOTE]
 > The Ormond deeds can be read in full in Curtis's *Calendar of Ormond Deeds*, or on site at the NLI (manuscripts reading room). JSTOR (Analecta Hibernica no. 22) requires a free account that Engue must create.
 
+### French search across all spellings: Louis-Justin, engineering cadet in 1793
+
+Discovery · Files: EXIL.md §3.6
+
+- [FACT] The *État militaire de France* for 1793 names "Saint-Léger (Louis-Justin-Joseph de), détaché à Saint-Omer", a cadet second lieutenant of the Mézières school of military engineering.
+- [TO BE VERIFIED] The same volume lists a second lieutenant "Saint-Léger (Michel)" in the 87th regiment, the former Irish regiment of Dillon. The family does not know him.
+- Nothing else in the printed books read (Lart, O'Hart, Chaix d'Est-Ange, La Chenaye-Desbois, États militaires 1758 to 1793).
+
+> [!NOTE]
+> French online archives (Archives nationales, BnF catalogue) cannot be read by script: the next step goes through Engue's browser.
