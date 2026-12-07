@@ -889,11 +889,11 @@ New document · Files: notes/2026-12-08-pattou-relu.md, notes/Rapport-19-Pattou-
 > [!NOTE]
 > The document is ready to attach to the next email to Engue's father.
 
-### Summary of 7 and 8 December (one page)
+### Summary of 7 and 8 December
 
-New document · Files: notes/2026-12-08-sommaire.html, notes/Sommaire-7-8-decembre.pdf
+New document · Files: notes/2026-12-08-sommaire.md, notes/Sommaire-7-8-decembre.pdf
 
-- A single slide-format page: the key results of reports no. 13 to 19 in three columns (Middle Ages, Ireland 1691-1729, France 1723-1774), with the status of each point, the lesson on Pattou and the four next steps. PDF on the Desktop (no. 20).
+- Summary of reports no. 13 to 19 in the report layout (5 pages), with a detailed part on the two orphans (1695-1696): the 1695 Act, grandfather Anthony "beyond the seas", the Rothe network, the Brest and Saint-Malo privateers, arrival in Lee's regiment. PDF on the Desktop (no. 20). Replaces the first one-page version, judged too short.
 
 > [!NOTE]
 > Summary only: each point refers to its report, where the sources are.
