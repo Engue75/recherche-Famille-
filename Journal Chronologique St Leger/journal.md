@@ -982,3 +982,16 @@ Correction · Fichiers : notes/2026-12-08-pattou-relu.md, notes/2026-12-08-somma
 
 > [!NOTE]
 > La pièce certifie la chaîne de 1777 sur les pièces de Jean-Bertin : ce n'est pas une preuve indépendante, et une note au crayon y conteste le premier maillon.
+
+### Livre des proscriptions, licences de retour, Kew, Trésor anglais, Écosse : un seul nom, « Joffry St. Leger »
+
+Vérification, Découverte · Fichiers : fouille/rapports/2026-12-08-K-outlawries-licences-kew.md, fouille/rapports/2026-12-08-K2-tresor-ecosse-navigateur.md, notes/img/2026-12-08-nai-priv67-2459-f51-joffry.jpg
+
+- [FAIT, relu sur l'image] Le « Book of Outlawries », TCD MS 744, est l'ancien N.1.3 édité par Simms dans *Analecta Hibernica* n° 22 (Abbott, catalogue de 1900, p. 124) : pas de second témoin. Restent à lire les grâces (f. 140v-186v) et les concessions (f. 197v-226), sur rendez-vous à Trinity.
+- [FAIT NÉGATIF] Licences de retour et redditions de 1697-1698 : aucune trace nominative dans le Virtual Record Treasury ni dans SP 63/360 (Kew). Les originaux, s'ils survivent, sont aux Archives nationales d'Irlande (salle de lecture).
+- [FAIT] À Kew, les registres manuscrits cités par le calendrier sont SP 44/344, 345 et 346 (1693-1697), non numérisés : lecture sur place ou recherche payée.
+- [FAIT NÉGATIF, lu dans Chrome] Comptes du Trésor anglais 1689-1700 (BHO, vol. 9-15) : le seul « Anthony St Leger » est l'homme de Londres déjà écarté (primes de 1695 et 1697). Conseil privé d'Écosse 1692-1700 (SPCR) : aucune forme du nom.
+- [FAIT, relu sur l'image] Archives nationales d'Irlande, [PRIV/67/M/2459, f. 51](https://by2022-prod.adaptcentre.ie/loris/NAI_PRIV0067_M_2459_0051.jpg/full/1500,/0/default.jpg), « Cases of Remainders in the Crowne » (1697-1698 selon le catalogue) : « Joffry St. Leger Com Kilkenny », dans la liste de ceux « who are left in upon remainders ».
+
+> [!NOTE]
+> [HYPOTHÈSE] C'est Geoffrey de Newtown, dont Chichester House montre le règlement de 1683 (douaire d'Ellen, substitution au profit de Martin). Le volume entier (212 vues) reste à lire autour.

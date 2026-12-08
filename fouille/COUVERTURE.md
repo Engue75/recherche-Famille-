@@ -256,3 +256,43 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Amirautés | AD35 9 B (cotes 9 B 405-408, 432, 479-482, 533-545 relevées dans 2 articles) ; Nantes, Morlaix, Dunkerque | cotes secondaires seulement ; registres : jamais | 2026-12-08 | I §2.4 |
 | Études | Lyons 2008 (cotes n. 11, 26, 33, 34) ; Lemaire, amirauté de Dunkerque | contexte | 2026-12-08 | I §2.4 |
 | Bloqué | FranceArchives (défi JS) ; Persée (PDF 403) ; HAL Brest et DUMAS (Anubis) ; SHD Brest état des fonds (HTML) ; base Glasgow lettre S (404) ; *Le grand exil* (prêt) | bloqué | 2026-12-08 | I §4 |
+
+## Chantier N : la famille restée en Irlande, testaments et actes 1720-1740 (2026-12-08, rapport N)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Testaments (résumés) | Betham, *Will Abstracts* (GO MS 223-254) : cotes St Leger relevées dans McAnlis, *Consolidated Index* (NLI, vol. 1-4, PDF) : 1/2, 2/36, 5/217, 9/301, 14/171, 16/226, 17/1447, 18/142, 21/368, 25/110 ; Archdeacon, Archer, Leigh, Knaresborough, Ryan, Meagh, Brett | nom (index) ; les pages elles-mêmes : **bloqué** (NLI Cloudflare ; Findmypast payant) | 2026-12-08 | rapport N §2.1 |
+| Actes | Registry of Deeds, mémorial 44049 (30 mars 1729, vol. 63 p. 389) : contrat de mariage de Robert de Fennerstown et Elinor Ryan | fiche d'index intégrale ; image FamilySearch (cat. 185720) : à ouvrir | 2026-12-08 | N §2.2 |
+| Actes | irishdeedsindex.net, résidence Fennerstown/Fennestown, Meagh, Cantwell, Goddard, Bishop | nom | 2026-12-08 | N §3 |
+| Testaments | Registry of Deeds, *Abstracts of Wills* vol. 1 et 2 : Fenner*, Archdekin, Goddard | intégral par recherche : 0 St Leger de Kilkenny (confirme B2/F1) | 2026-12-08 | N §3 |
+| Histoire locale | Carrigan vol. 3 p. 202-203 : recopié en entier (Robert, « his brother, John » ; John, sa sœur Catherine Archdekin, Charles Goddard exécuteur) | contexte | 2026-12-08 | N §2.3 |
+| Monuments | kilkennygraveyards.blogspot.com : « Leger » | nom : aucun St Leger après 1650 | 2026-12-08 | N §3 |
+| Bloqué | NLI catalogue et sources (Cloudflare) ; Findmypast (403) ; *Convert Rolls* (prêt) ; IGP (404) ; Prim 1851 (JSTOR) | bloqué | 2026-12-08 | N §4 |
+
+## Chantier L : Mathieu St Leger, 1695-1746 (2026-12-08, fouilleur L)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Base | *Officers of the Jacobite Armies*, Glasgow, copie Wayback du 20 juin 2025 : lettres S, B, C, D, E, F, G, J, K, L, O, P, U, V, W, Y, Z (H, I, M, N, Q, R, T : 429, arrêt) | intégral pour S ; entrées « Picquets » des autres | 2026-12-08 | rapport L §2.1 |
+| Correspondance | Éguilles, *Un protégé de Bachaumont* (`unprotgdebachau00cottgoog`) : liste des prisonniers du 5 mai 1746 | intégral (OCR) ; p. 64 relue sur l'image | 2026-12-08 | L §2.2 |
+| Histoire | Lyons, « Digne de compassion » (2008, Maynooth PDF) | intégral | 2026-12-08 | L §2.3 |
+| Registres | Lart, *Parochial registers of St Germain-en-Laye* 1-2 | nom : 0 | 2026-12-08 | L §2.3 |
+| Histoire | Blaikie, *Origins of the Forty-Five* ; Calendar of Stuart Papers 1-2 | nom : 0 | 2026-12-08 | L §3 |
+| Archives | Site des Archives du Pas-de-Calais (état du 2026-12-08) | bloqué : fermé | 2026-12-08 | L §2.4 |
+| Bloqué | Livingstone *Muster Roll* (no_ebook) ; Gallica, HathiTrust, SHD | bloqué | 2026-12-08 | L §4 |
+
+## Chantier K : TCD MS 744, licences et redditions 1697-1698, registres de Kew 1694-1697 (2026-12-08, fouilleur K)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Manuscrit | TCD MS 744 = ancienne cote N.1.3 (Abbott 1900 n° 744, p. 124 et table p. xxvi, relus sur l'image) ; notice VRT id 69 (sans images) ; article RTÉ Brainstorm (Luttrell) | identité établie : même manuscrit que l'édition de Simms (déjà lue) ; non numérisé | 2026-12-08 | rapport K §2.1 |
+| Catalogues | TCD digitalcollections / MARLOC | **bloqué (CAPTCHA)** ; TARA 403 ; accès au manuscrit : mscripts@tcd.ie, rendez-vous (Visiting Reader Guidelines, janv. 2026) | 2026-12-08 | K §2.1, §4 |
+| Imprimé | *Report of the commissioners… Irish forfeitures* (1700, 3 exemplaires EEBO archive.org) | intégral par mots-clés : totaux seulement, 0 nom | 2026-12-08 | K §2.1 |
+| Guide | Wood 1919, *Guide to the records in the PRO of Ireland*, p. 14-15 (Patent Rolls), p. 66-67 (King's Bench, Iron Chest, reversals) ; VRT 293420 | lu sur l'image | 2026-12-08 | K §2.2, §2.3 |
+| Rapport | 17e rapport du Deputy Keeper (1885), App. I « Iron Chest », p. 13-19 (VRT 161843) : dates et lieux des exigents 1691 et 1696 à Kilkenny | lu sur l'image | 2026-12-08 | K §2.2 |
+| Loi | 9 Will. III c. 5 §VII-IX (recognizances : Chancery pour les licences, King's Bench pour les redditions) | intégral des sections | 2026-12-08 | K §2.3 |
+| API | VRT `doc_search` (11 formulations licences/surrender/outlawry ; 9 formes du nom) ; IIIF SP 63/352 et SP 63/360 (jan. 1698-juin 1700), NAI PRIV/67/M/2455-2460 | nom (HTR) | 2026-12-08 | K §2.3, §2.4, §3 |
+| Papiers d'État | **NAI PRIV/67/M/2459 f. 51** : « Joffrey St. Leger Com Kilkenny » (Cases of Remainders in the Crowne, 1697-1698) | nom + contexte de la page ; relu sur l'image (zoom) | 2026-12-08 | K §2.4 |
+| API | Kew Discovery `search/records` (SP 44 : 428 notices ; SP 32, SP 8, SP 63, PC 2 ; 12 formes) | nom : 0 St Leger 1689-1700 ; cotes SP 44/342-347, 99, 100 relevées | 2026-12-08 | K §2.5 |
+| Calendrier | CSPD 1695-1697 (texte J, relecture des citations « Entry Book ») : 344/844, 346/846 = SP 44/344, 346 | contexte | 2026-12-08 | K §2.5 |
+| Bloqué | BHO CSPD 1698 (premium) ; Kew WebFetch 403 ; NAI `?p=15792` 404 ; NLI sources MS_UR_039930 403 | bloqué | 2026-12-08 | K §4 |

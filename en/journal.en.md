@@ -972,3 +972,16 @@ Correction · Files: notes/2026-12-08-pattou-relu.md, notes/2026-12-08-sommaire.
 
 > [!NOTE]
 > The certificate attests the 1777 chain on Jean-Bertin's documents: it is not independent proof, and a pencil note on it disputes the first link.
+
+### Book of Outlawries, licences to return, Kew, English Treasury, Scotland: one name, "Joffry St. Leger"
+
+Check, Discovery · Files: fouille/rapports/2026-12-08-K-outlawries-licences-kew.md, fouille/rapports/2026-12-08-K2-tresor-ecosse-navigateur.md, notes/img/2026-12-08-nai-priv67-2459-f51-joffry.jpg
+
+- [FACT, checked on the image] The "Book of Outlawries", TCD MS 744, is the former N.1.3 edited by Simms in *Analecta Hibernica* no. 22 (Abbott's 1900 catalogue, p. 124): no second witness. The pardons (ff. 140v-186v) and grants (ff. 197v-226) remain to be read, by appointment at Trinity.
+- [NEGATIVE FACT] Licences to return and surrenders of 1697-1698: no named trace in the Virtual Record Treasury nor in SP 63/360 (Kew). The originals, if they survive, are at the National Archives of Ireland (reading room).
+- [FACT] At Kew, the manuscript registers cited by the calendar are SP 44/344, 345 and 346 (1693-1697), not digitised: to be read on site or by paid research.
+- [NEGATIVE FACT, read in Chrome] English Treasury accounts 1689-1700 (BHO, vols. 9-15): the only "Anthony St Leger" is the London man already ruled out (rewards of 1695 and 1697). Scottish Privy Council 1692-1700 (SPCR): no form of the name.
+- [FACT, checked on the image] National Archives of Ireland, [PRIV/67/M/2459, f. 51](https://by2022-prod.adaptcentre.ie/loris/NAI_PRIV0067_M_2459_0051.jpg/full/1500,/0/default.jpg), "Cases of Remainders in the Crowne" (1697-1698 per the catalogue): "Joffry St. Leger Com Kilkenny", in the list of those "who are left in upon remainders".
+
+> [!NOTE]
+> [HYPOTHESIS] This is Geoffrey of Newtown, whose 1683 settlement (Ellen's dower, remainder to Martin) appears at Chichester House. The whole volume (212 images) remains to be read around it.
