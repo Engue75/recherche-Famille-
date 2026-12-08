@@ -1042,3 +1042,15 @@ Nouveau document · Fichiers : notes/2026-12-08-reponses-recap-1690-1696.md, not
 
 > [!NOTE]
 > Aucun passage surligné dans le fichier ODT reçu : les sources que le père voulait signaler lui sont redemandées.
+
+### Registres des ports 1695-1696 lus page par page ; rapport n° 25 au père
+
+Vérification, Nouveau document · Fichiers : EXIL.md §3.13, fouille/rapports/2026-12-08-O, -P, -Q, -R, notes/2026-12-08-ports-et-george.md, notes/2026-12-08-george-ou-geoffry.md, notes/Rapport-25-Ports-et-George-ou-Geoffry.pdf
+
+- [FAIT NÉGATIF] Brest (Sept-Saints, Recouvrance) et Nantes (Saint-Nicolas, Saint-Similien, Sanitat, Toussaints), juin 1695 - juin 1696 : aucun St Leger, Archer, Leigh, Rothe ni Kilkenny, aucun orphelin irlandais. Saint-Servan 1695, même résultat. Saint-Malo pratiquement pas lu.
+- [FAIT] Colonies irlandaises dans les trois ports (corsaires à Brest, marchands de Galway et officiers à Nantes) ; « Marguerite Power, de Waterford », veuve, inhumée à Saint-Malo le 30 juin 1695. [HYPOTHÈSE] Aucun lien établi.
+- [FAIT] Correction : le registre d'amirauté 9 B 555 commence en octobre 1696 ; la période est dans 9 B 461-463.
+- Rapport n° 25 au père (6 p., PDF et Word) : les ports, et le chapitre « George ou Geoffry » de l'autre session. Le rapport n° 23 a aussi sa version Word.
+
+> [!NOTE]
+> Deux lectures arrêtées sur décision d'Engue (coût) : Brest et Saint-Malo. Reste la meilleure chance : les rapports des capitaines de Saint-Malo, 9 B 461 et 9 B 462 (environ 280 pages). Les images des registres sont sur le Bureau, pas dans le dépôt public.

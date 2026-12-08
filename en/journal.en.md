@@ -1032,3 +1032,15 @@ New document · Files: notes/2026-12-08-reponses-recap-1690-1696.md, notes/Rappo
 
 > [!NOTE]
 > No highlighted passage in the ODT file received: the sources the father meant to flag are asked for again.
+
+### Port registers 1695-1696 read page by page; report no. 25 to the father
+
+Check, New document · Files: EXIL.md §3.13, fouille/rapports/2026-12-08-O, -P, -Q, -R, notes/2026-12-08-ports-et-george.md, notes/2026-12-08-george-ou-geoffry.md, notes/Rapport-25-Ports-et-George-ou-Geoffry.pdf
+
+- [NEGATIVE FACT] Brest (Sept-Saints, Recouvrance) and Nantes (Saint-Nicolas, Saint-Similien, Sanitat, Toussaints), June 1695 - June 1696: no St Leger, Archer, Leigh, Rothe or Kilkenny, no Irish orphan. Saint-Servan 1695, same result. Saint-Malo practically unread.
+- [FACT] Irish colonies in all three ports (privateers at Brest, Galway merchants and officers at Nantes); "Marguerite Power, of Waterford", widow, buried at Saint-Malo on 30 June 1695. [HYPOTHESIS] No link established.
+- [FACT] Correction: admiralty register 9 B 555 starts in October 1696; the period is in 9 B 461-463.
+- Report no. 25 to the father (6 pp., PDF and Word): the ports, and the "George or Geoffry" chapter from the other session. Report no. 23 also has its Word version.
+
+> [!NOTE]
+> Two readings stopped at Engue's decision (cost): Brest and Saint-Malo. Best remaining chance: the Saint-Malo captains' reports, 9 B 461 and 9 B 462 (about 280 pages). The register images are on the Desktop, not in the public repository.

@@ -328,3 +328,12 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Ulster's Office | McAnlis (4 vol.) ; *Guide to the Genealogical Office* (1998, prêt) ; Carrigan sur Molloy ; *Dublin Gazette* 1783 (VRT) ; Kew Discovery | nom, contexte ; aucune pièce de 1777-1783 trouvée | 2026-12-08 | K3 |
 | Actes | FamilySearch, recherche plein texte (Registry of Deeds, transcripts of memorials) : « "St Leger" Kilkenny » résultats 1-1 000 sur ~4 900, « Fennerstown » 1-300 ; filtre Irlande 1680-1800 | nom + contexte (OCR) ; mémoriaux 44049 et 58331 relus sur l'image ; **arrêté au HTTP 429** | 2026-12-08 | K0 |
 | Manuscrits | Catalogue NLI dans Chrome : notices du Genealogical Office « Leger » (14) ; NLI MS 19,080 et MS UR 064429 (décrets de la Court of Claims 1662-63) | notices lues ; pas d'image | 2026-12-08 | K0 §3 |
+
+## Registres des ports, juin 1695 - juin 1696, lecture page par page (chantiers O, P, Q, R, 2026-12-08)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Registres | Saint-Malo 1695 (10 NUM 35288 411) et 1696 (412) | **presque rien** : vues 80-91 et 1-6 rognées (erreur Zoomify), vue 90 entière | 2026-12-08 | O |
+| Registres + amirauté | Saint-Servan 1695 (vues 1-49 sur 54) ; 1696 non lu ; 9 B 462 vues 2-21 ; 9 B 461, 9 B 463 non lus ; 9 B 555 = oct. 1696 - avril 1699 | contexte, à l'œil | 2026-12-08 | P |
+| Registres | Brest : Sept-Saints GG29 (vues 50-110), GG30 (1-56), Recouvrance GG314 (40-92), GG315 (1-20) ; hôpital GG237 non lu | contexte, à l'œil | 2026-12-08 | Q |
+| Registres | Nantes : Saint-Nicolas 1695 (25-55) et 1696 (3-33), Saint-Similien 1695 (28-66) et 1696 (1-30), Sanitat GG 504, Toussaints GG 489 ; Sainte-Croix et Saint-Saturnin non lus | contexte, à l'œil, fenêtre complète | 2026-12-08 | R |
