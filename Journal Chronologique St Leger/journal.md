@@ -1063,3 +1063,16 @@ Mise à jour · Fichiers : notes/2026-12-08-reponses-recap-1690-1696.md, notes/R
 
 > [!NOTE]
 > Aucune découverte nouvelle : le contenu reprend EXIL.md §3.14, déjà au journal.
+
+### L'arbre de la famille passe en gravure
+
+Nouveau document, Mise à jour · Fichiers : arbre/gravure.py, arbre/arbre.html, arbre/Arbre-St-Leger.pdf, en/arbre-en.html, en/St-Leger-Family-Tree.pdf, arbre/planches.html, arbre/construire.py
+
+- Trois styles proposés à Engue d'après son tableau Pinterest (généalogie gravée de la maison d'Orange, arbre gravé et colorié à rubans, arbre dessiné au trait sur un mur de musée), chacun construit avec les vraies données. Engue a choisi la gravure.
+- L'arbre est désormais une affiche gravée : un seul tronc pour la lignée directe, de William (avant 1208) à Enguerrand, les autres personnes dans des cartouches pris dans le feuillage, l'écu (d'azur fretté d'argent, au chef d'or) au sommet et « Haut et bon » au pied. Trouvailles en rouge, faits nouveaux par un point rouge, liens supposés en pointillés, personnes sans parent connu sur un rameau coupé.
+- PDF d'une page au format A1, net à toutes les tailles ; sur le Bureau sous le n° 17 (français et anglais), à la place de l'arbre en planches. Page claude.ai republiée au même lien, en français et en anglais.
+- [FAIT] Ajoutés depuis EXIL.md §3.14 : Robert de Fennerstown et John « the last » reliés comme frères (mémorial 58331, 1736) ; point rouge sur Geoffrey de Newtown pour le décret d'« innocent papist » de 1662-1663.
+- L'arbre en trois planches, avec les notes de chaque personne, reste fabriqué par `construire.py`, sous le nom `planches.html` (PDF `Planches-St-Leger.pdf`).
+
+> [!NOTE]
+> La gravure ne distingue plus le lien prouvé par une archive du lien transmis par la famille : les deux sont des branches. La distinction reste dans les planches détaillées.

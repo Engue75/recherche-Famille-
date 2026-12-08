@@ -1053,3 +1053,16 @@ Update · Files: notes/2026-12-08-reponses-recap-1690-1696.md, notes/Rapport-24-
 
 > [!NOTE]
 > No new discovery: the content repeats EXIL.md §3.14, already in the journal.
+
+### The family tree becomes an engraving
+
+New document, Update · Files: arbre/gravure.py, arbre/arbre.html, arbre/Arbre-St-Leger.pdf, en/arbre-en.html, en/St-Leger-Family-Tree.pdf, arbre/planches.html, arbre/construire.py
+
+- Three styles proposed to Engue from Engue's Pinterest board (the engraved genealogy of the House of Orange, an engraved and hand-coloured tree with ribbons, a tree drawn in line on a museum wall), each built with the real data. Engue chose the engraving.
+- The tree is now an engraved poster: one trunk for the direct line, from William (before 1208) to Enguerrand, the other people in cartouches among the foliage, the arms (azure fretty argent, a chief or) at the top and "Haut et bon" at the foot. Findings in red, new facts with a red dot, supposed links dotted, people with no known parent on a cut sprig.
+- One-page PDF in A1, sharp at any size; on the Desktop as no. 17 (French and English), replacing the tree in plates. claude.ai page republished at the same link, in French and English.
+- [FACT] Added from EXIL.md §3.14: Robert of Fennerstown and John "the last" linked as brothers (memorial 58331, 1736); red dot on Geoffrey of Newtown for the "innocent papist" decree of 1662-1663.
+- The tree in three plates, with each person's notes, is still made by `construire.py`, now named `planches.html` (PDF `Planches-St-Leger.pdf`).
+
+> [!NOTE]
+> The engraving no longer tells a link proved by a record from a link handed down by the family: both are branches. The distinction remains in the detailed plates.

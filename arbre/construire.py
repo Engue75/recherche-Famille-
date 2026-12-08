@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Arbre de la famille, état de la recherche : arbre/arbre.html (page) puis PDF (A3 paysage, une planche par page).
+"""Arbre de la famille en planches détaillées (notes de chaque personne) : arbre/planches.html puis PDF (A3 paysage, une planche par page).
+L'arbre principal (gravure) est fait par arbre/gravure.py à partir des mêmes PLANCHES.
 
-Usage : python3 arbre/construire.py [--pdf]   ·   anglais : LANGUE=en python3 arbre/construire.py --pdf (→ en/arbre-en.html, textes dans arbre/textes-en.json)
+Usage : python3 arbre/construire.py [--pdf]   ·   anglais : LANGUE=en python3 arbre/construire.py --pdf (→ en/planches-en.html, textes dans arbre/textes-en.json)
 Données : PLANCHES ci-dessous, positionnées à la main (col, rang) pour la lisibilité.
 Code visuel : case rouge = personne trouvée par la recherche ; point rouge = fait nouveau sur une personne déjà connue ;
 liseré et trait d'or = lignée directe selon la famille ; trait plein = lien prouvé par une archive,
@@ -383,10 +384,10 @@ if __name__ == "__main__":
     en = os.environ.get("LANGUE") == "en"
     racine = os.path.dirname(ICI)
     if en:
-        sortie, pdf = os.path.join(racine, "en", "arbre-en.html"), os.path.join(racine, "en", "St-Leger-Family-Tree.pdf")
+        sortie, pdf = os.path.join(racine, "en", "planches-en.html"), os.path.join(racine, "en", "St-Leger-Family-Tree-plates.pdf")
         contenu = anglais()
     else:
-        sortie, pdf = os.path.join(ICI, "arbre.html"), os.path.join(ICI, "Arbre-St-Leger.pdf")
+        sortie, pdf = os.path.join(ICI, "planches.html"), os.path.join(ICI, "Planches-St-Leger.pdf")
         contenu = page()
     open(sortie, "w", encoding="utf-8").write(contenu)
     print("écrit", sortie, compte())
