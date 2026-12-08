@@ -132,4 +132,10 @@ else python3 -c 'import sys; from pypdf import PdfWriter; w=PdfWriter(); [w.appe
 echo "PDF : $PDF"
 
 BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger"
-if [ -n "$BUREAU_NOM" ] && [ -d "$BUREAU" ]; then cp "$PDF" "$BUREAU/$BUREAU_NOM"; echo "Copié sur le Bureau : $BUREAU_NOM"; fi
+# Rangement : synthèses et sommaires dans « Synthèses », le reste dans « Rapports au père » ; un nom avec « / » choisit son dossier.
+case "$BUREAU_NOM" in
+  */*) DEST="$BUREAU_NOM" ;;
+  *Synthèse*|*Sommaire*) DEST="Synthèses/$BUREAU_NOM" ;;
+  *) DEST="Rapports au père/$BUREAU_NOM" ;;
+esac
+if [ -n "$BUREAU_NOM" ] && [ -d "$BUREAU" ]; then mkdir -p "$BUREAU/$(dirname "$DEST")"; cp "$PDF" "$BUREAU/$DEST"; echo "Copié sur le Bureau : $DEST"; fi

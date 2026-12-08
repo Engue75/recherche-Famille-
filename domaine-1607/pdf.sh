@@ -12,7 +12,7 @@ if [ "$LANGUE" = en ]; then
   BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/English version/6 - The St Leger estate in 1607, map and method.pdf"
 else
   SRC="$REPO/domaine-1607/DOMAINE-1607.md"; BASE="$REPO"; PDF="$REPO/domaine-1607/Domaine-St-Leger-1607.pdf"; TITRE="Le domaine d'Edmund St Leger en 1607"
-  BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/6 - Domaine St Leger de 1607, carte et méthode.pdf"
+  BUREAU="$HOME/Desktop/RECHERCHE ST LEGER /Recherches St leger/Cartes/6 - Domaine St Leger de 1607, carte et méthode.pdf"
 fi
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
