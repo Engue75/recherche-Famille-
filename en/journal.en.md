@@ -1022,3 +1022,13 @@ Discovery, Correction, Lead · Files: EXIL.md §3.14, fouille/rapports/2026-12-0
 
 > [!NOTE]
 > [HYPOTHESIS] Geoffry, third son of Robert († 1635), was born about 1627-1636: three generations down to Mathieu (1695) fit badly. Nothing settles the question yet. Next: NLI MS 19,080, and the "Deed of Settlement" cited by Robert in 1720. FamilySearch full-text search stopped at HTTP 429, to resume slowly.
+
+### Report no. 24 to Engue's father: answers to his 1690-1696 summary
+
+New document · Files: notes/2026-12-08-reponses-recap-1690-1696.md, notes/Rapport-24-Reponses-recap-1690-1696.pdf, notes/Rapport-24-Reponses-recap-1690-1696.docx
+
+- Point-by-point answer to the summary "What became of them? What happened between 1690 and 1696?" (ODT file received on 8 December), drawn from reports nos. 13 to 23 and digs K and K2. 10-page PDF, on the Desktop as no. 24, Word copy in "Versions Word".
+- Corrections restated: Geoffrey of Dysart in *Analecta Hibernica* no. 22 (not 23), p. 43; Michael admitted to the Articles of Limerick on 17 May 1692 (not outlawed); no inquisition of 25 April 1694; Burtchaell pp. 34-35 has no "Patrick Salinger".
+
+> [!NOTE]
+> No highlighted passage in the ODT file received: the sources the father meant to flag are asked for again.

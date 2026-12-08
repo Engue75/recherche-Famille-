@@ -1032,3 +1032,13 @@ Découverte, Correction, Piste · Fichiers : EXIL.md §3.14, fouille/rapports/20
 
 > [!NOTE]
 > [HYPOTHÈSE] Geoffry, 3e fils de Robert († 1635), est né vers 1627-1636 : trois générations jusqu'à Mathieu (1695) tiennent mal. Rien ne tranche encore. À chercher : NLI MS 19,080, et le « Deed of Settlement » cité par Robert en 1720. Recherche plein texte FamilySearch arrêtée au HTTP 429, à reprendre lentement.
+
+### Rapport n° 24 au père : réponses à son récapitulatif 1690-1696
+
+Nouveau document · Fichiers : notes/2026-12-08-reponses-recap-1690-1696.md, notes/Rapport-24-Reponses-recap-1690-1696.pdf, notes/Rapport-24-Reponses-recap-1690-1696.docx
+
+- Réponse point par point au récapitulatif « Que sont-ils devenus ? Que s'est-il passé entre 1690 et 1696 ? » (fichier ODT reçu le 8 décembre), à partir des rapports n° 13 à 23 et des fouilles K et K2. PDF de 10 pages, sur le Bureau sous le n° 24, Word dans « Versions Word ».
+- Corrections rappelées : Geoffrey de Dysart dans *Analecta Hibernica* n° 22 (et non 23), p. 43 ; Michael admis aux articles de Limerick le 17 mai 1692 (et non proscrit) ; pas d'enquête du 25 avril 1694 ; Burtchaell p. 34-35 sans « Patrick Salinger ».
+
+> [!NOTE]
+> Aucun passage surligné dans le fichier ODT reçu : les sources que le père voulait signaler lui sont redemandées.
