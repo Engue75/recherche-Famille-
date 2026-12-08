@@ -1008,3 +1008,13 @@ Découverte, Piste · Fichiers : EXIL.md §3.13, fouille/rapports/2026-12-08-K-a
 
 > [!NOTE]
 > Le prénom du capitaine « St. Leger » est sur la première page des contrôles de Lee 1729 et de Bulkeley 1737 (SHD, 1 Yc). Dates de 1723 à éclaircir : mariage le 4 mai, fils « né le 19 juin ».
+
+### Rapport n° 23 au père : les deux orphelins, Antoine et Mathieu
+
+Nouveau document · Fichiers : notes/2026-12-08-orphelins.md, notes/Rapport-23-Les-deux-orphelins.pdf, EXIL.md §3.13
+
+- Tout ce qu'on sait d'Antoine et de Mathieu, de Kilkenny à Saint-Omer et Culloden : famille, départ de 1695-1696, arrivée, carrières, frères et sœur possibles restés en Irlande, questions au père. PDF de 6 pages, sur le Bureau sous le n° 23.
+- [FAIT] Correction de lecture de l'arbre de 1847 : il fait de John de Kilkenny (testament de 1737) un frère des orphelins, et de Robert un oncle (EXIL.md §3.13 corrigé).
+
+> [!NOTE]
+> La lecture page par page des registres des ports (Saint-Malo, Saint-Servan, Brest, Nantes, amirauté de Saint-Malo, juin 1695 - juin 1696) est en cours ; le rapport le signale « en cours ».

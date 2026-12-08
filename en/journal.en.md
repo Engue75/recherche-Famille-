@@ -998,3 +998,13 @@ Discovery, Lead · Files: EXIL.md §3.13, fouille/rapports/2026-12-08-K-antoine-
 
 > [!NOTE]
 > The first name of captain "St. Leger" is on the first page of the Lee 1729 and Bulkeley 1737 muster rolls (SHD, 1 Yc). The 1723 dates need clearing up: marriage on 4 May, son "born 19 June".
+
+### Report no. 23 to the father: the two orphans, Antoine and Mathieu
+
+New document · Files: notes/2026-12-08-orphelins.md, notes/Rapport-23-Les-deux-orphelins.pdf, EXIL.md §3.13
+
+- Everything known about Antoine and Mathieu, from Kilkenny to Saint-Omer and Culloden: family, the 1695-1696 departure, arrival, careers, possible brothers and sister left in Ireland, questions for the father. 6-page PDF, on the Desktop as no. 23.
+- [FACT] Corrected reading of the 1847 tree: it makes John of Kilkenny (1737 will) a brother of the orphans, and Robert an uncle (EXIL.md §3.13 corrected).
+
+> [!NOTE]
+> The page-by-page reading of the port registers (Saint-Malo, Saint-Servan, Brest, Nantes, Saint-Malo admiralty, June 1695 - June 1696) is under way; the report marks it "in progress".
