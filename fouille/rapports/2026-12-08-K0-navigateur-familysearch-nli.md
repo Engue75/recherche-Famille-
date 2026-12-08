@@ -1,0 +1,40 @@
+# K0 — Lu dans le navigateur d'Engue : FamilySearch plein texte et catalogue de la NLI (2026-12-08)
+
+Complément des chantiers K1 (testaments de 1730 et 1737), K2 (décret d'innocence de Geoffry) et K3 (correspondance d'Ulster). Pièces ouvertes dans le Chrome d'Engue, sans contournement. Niveaux : « image » = relu sur l'image du registre ; « OCR » = texte automatique de FamilySearch, non relu.
+
+## 1. En bref
+
+- **[FAIT, image] John St Leger de la ville est le frère et l'héritier de Robert de Fennerstown.** Mémorial n° 58331 (St Leger à Castle Durrow, actes des 20 et 21 avril 1736) : une maison de High Street, Kilkenny, est « descended to the sd Jno St Leger as heir at Law to his brother Robt St Leger deced ». Témoin : Charles Goddard de Dublin, son futur légataire universel (testament de 1737, Carrigan vol. 3 p. 203). [FamilySearch, film 007905558, image 513](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHS-G9DG-X).
+- **[FAIT, image] Le contrat de mariage de Robert (1729).** Mémorial n° 44049, enregistré le 20 août 1730 : actes des 30 et 31 mars 1729 entre « Robt St Leger of Fennerstown in the County of the City of Kilkenny Gent » et Patrick Ryan de Cashel ; rente de 80 livres pour « Elinor St Leger als Ryan wife of the said Robt » ; dot de 500 livres payée par Edmond Ryan de Cashel, père d'Elinor ; terres de Fennerstown alias Ballyfennon. Témoins : John Ryan de Thurles, docteur ; Daniel Ryan de Fennerstown ; Thomas Cantwell de Kilkenny. Aucun autre St Leger, aucun Anthony. [Film 008088372, image 230](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-6QWJ-F).
+- **[FAIT, OCR] Robert et John vendent Fennerstown en juin 1730.** Actes des 12, 15 et 16 juin 1730 : « Robt St Leger of Fennerstowne … Gent », « John St Leger of the same Gent » et William Warner de Dublin cèdent à Henry Hatch de Kilkenny, pour environ 530 livres, « the Castle, Towns, Lands » de Fennerstown alias Ballyfenour, Kilneboule et Kilbrenan. Robert fait son testament le 4 septembre suivant (arbre de 1847). Fiches : [3Q9M-CSHW-C9Q2-C](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHW-C9Q2-C), [3Q9M-CSN1-6QC3-T](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-6QC3-T), [3Q9M-CSN1-6QWX-H](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-6QWX-H).
+- **[FAIT, OCR] En 1720, Robert tient l'héritage de Geoffry.** Hypothèque du 18 janvier 1720 à William Flower de Durrow, « in pursuance of a power to him reserved by a certain Deed of Settlement » : Fennerstown, Ballyfenour, Kilneboule, Kilbrenan, Lisdomin, Cappaghmore et Gortclogh. Témoin : « Oliver Knaresbrough Servant to the said Robert ». [3Q9M-CSNJ-K6J3](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNJ-K6J3). En 1721, Robert et « John St Leger of the same » (Fennerstown) sont parties ensemble à un acte de 600 livres avec John Ryan de Danganmore ([3Q9M-CSH3-94ZT-X](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-94ZT-X)).
+- **[FAIT, OCR] Une veuve Ellen St Leger en 1721, dans la maison de Martin.** Acte du 20 octobre 1721 (enregistré en 1733) : « John St Leger of Newtown, in the Liberty of the City of Kilkenny Gent » loue à « Ellen St Leger of the City of Kilkenny Widow » la maison « wherein Martin St Leger formerly dwelt », l'Old Malt House et des parcs. [3Q9M-CSHW-C3NJ-D](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHW-C3NJ-D).
+- **[FAIT, OCR] Martin St Leger, clerc, à Irishtown en 1719** : bail de George Gartney, marchand d'Irishtown, à « Martin St Leger of the Irishtown aforesd Clerk », pour un bien tenu de l'évêque d'Ossory par bail du 25 décembre 1699. [3Q9M-CSH3-97S1-B](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-97S1-B). Même Martin que le converti de 1704, « Clke ».
+- **[FAIT, OCR] Patrick St Leger de la ville, marchand, témoin en 1725** ([3Q9M-CSN1-6HWK](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-6HWK)).
+- **[FAIT, OCR] John St Leger « of Newton … Gentleman », marchand.** Testament d'un Lawler (vers 1726, registre de Fermanagh selon le titre de FamilySearch, à vérifier) : un fils, James Lawler, avait été confié à John St Leger « to learn him the art of Merchandize », puis « he quitted and went to England » (le sujet, John ou l'apprenti, est ambigu dans l'OCR). [3QS7-994F-MCB5](https://www.familysearch.org/ark:/61903/3:1:3QS7-994F-MCB5).
+
+## 2. Ce que cela change pour « George ou Geoffry »
+
+- [FAIT] Robert (marié en 1729, testament de 1730) et John de la ville (testament de 1737, sans enfant) sont frères. Ils tiennent ensemble, de 1720 à 1730, les terres de Geoffry de Newtown (décret d'innocence de 1662-63, rapport K2). L'arbre de 1847 en fait les fils de John de Newtown et d'Helen Leigh, donc les petits-fils d'Anthony.
+- [HYPOTHÈSE] Si c'est juste, la terre de Geoffry passe par Anthony, puis John, à Robert : cela soutient la filiation « Geoffry → Anthony » du certificat de 1783. Mais rien, dans ces actes, ne nomme Anthony, ni le père de Robert et John, ni un frère en France. L'héritage peut aussi venir de Martin (« claimed as remainder after his brother », arbre de 1847) ou d'un autre fils de Geoffry.
+- [HYPOTHÈSE] La veuve Ellen de 1721 pourrait être Helen (Honor) Leigh, veuve de John de Newtown et mère de Robert et John, ou Helen Knaresborough, veuve de Geoffry (moins probable vu l'âge). À vérifier sur l'image de l'acte.
+- [À VÉRIFIER] Si Mathieu (né en 1695 à Kilkenny) est bien un frère de Robert et de John, il est absent de tous ces actes. C'est normal pour un officier au service de France, proscrit de fait, mais aucune pièce ne le dit.
+
+## 3. Catalogue de la NLI (Chrome)
+
+- [FAIT NÉGATIF] Recherche « Leger » limitée aux manuscrits du Genealogical Office (14 notices) : pour les St Leger de Kilkenny, seuls *Registered Pedigrees* vol. 11 (1783) et vol. 22 (1847), déjà lus. Les autres notices visent les St Leger de Doneraile, d'Ulcombe ou les Gillman.
+- [FAIT] **NLI MS 19,080** : « An abstract of the decrees of the Court of Claims, Jan. 13, 1662 - Aug. 21, 1663, with index of decrees abstracted » (182 p.), non numérisé, en salle des manuscrits ([notice](https://catalogue.nli.ie/Record/vtls000944237)). Une copie en microfilm d'un manuscrit de Londres existe aussi : « Abstracts of the decrees of the Court of Claims for the trial of Innocents, 1662-3 » ([notice](https://catalogue.nli.ie/Record/MS_UR_064429)). C'est la voie la plus courte vers le texte du décret de Geoffry (rapport K2).
+- [FAIT NÉGATIF] Aucune notice pour une correspondance de Hawkins de 1777-1783 au nom St Leger, Molloy ou Welsh ; « King's letters and other entries » (1782-1893, [notice](https://catalogue.nli.ie/Record/vtls000532703)) et « Letters Vol 1 » ([notice](https://catalogue.nli.ie/Record/vtls000525251)) ne citent pas les St Leger dans leur description.
+
+## 4. Limites
+
+- La recherche plein texte de FamilySearch a renvoyé deux fois HTTP 429 (trop de requêtes). Balayage partiel : « "St Leger" Kilkenny », résultats 1 à 1 000 sur environ 4 900 ; « "St Leger" Fennerstown », 1 à 300. Non faits : « Newtown », « St Ledger », « Sellinger », « Saint Leger ». À reprendre un autre jour, lentement.
+- Seuls les mémoriaux 44049 et 58331 ont été relus sur l'image ; le reste est en OCR.
+
+## 5. Lignes pour les carnets
+
+**COUVERTURE** : FamilySearch plein texte (Registry of Deeds, transcripts of memorials), « "St Leger" Kilkenny » 1-1 000, « Fennerstown » 1-300, filtre Irlande 1680-1800 : nom + contexte (OCR), 2 mémoriaux sur l'image ; arrêté au 429. Catalogue NLI, manuscrits du Genealogical Office, « Leger » : notices lues.
+
+**RESEAU** : Hatch, Henry (acheteur de Fennerstown, 1730) ; Flower, William de Durrow puis d'Ashbrooke (créancier 1720, partie 1730) ; Warner, William de Dublin (partie 1721, 1730) ; Ryan, John de Danganmore (1721) ; Gartney, George d'Irishtown (bail à Martin, 1719) ; Castle Durrow, William lord (prêteur de John, 1736) ; Lawler, James (apprenti de John, vers 1726).
+
+**NOTES-A-REMONTER** : NLI MS 19,080 (abstract des décrets, 1662-63) → texte du décret de Geoffry ; « Deed of Settlement » cité en 1720 par Robert → nomme peut-être le père et les substitués ; reprendre le plein texte FamilySearch (Newtown, St Ledger, Sellinger, 1680-1760).

@@ -1018,3 +1018,17 @@ Nouveau document · Fichiers : notes/2026-12-08-orphelins.md, notes/Rapport-23-L
 
 > [!NOTE]
 > La lecture page par page des registres des ports (Saint-Malo, Saint-Servan, Brest, Nantes, amirauté de Saint-Malo, juin 1695 - juin 1696) est en cours ; le rapport le signale « en cours ».
+
+### George ou Geoffry : le décret d'innocence existe, Robert et John sont frères, les testaments restent introuvables
+
+Découverte, Correction, Piste · Fichiers : EXIL.md §3.14, fouille/rapports/2026-12-08-K0-navigateur-familysearch-nli.md, fouille/rapports/2026-12-08-K1-testaments-1730-1737.md, fouille/rapports/2026-12-08-K2-decret-innocent-geoffry.md, fouille/rapports/2026-12-08-K3-correspondance-ulster-1777-1783.md, fouille/COUVERTURE.md, fouille/RESEAU.md, fouille/NOTES-A-REMONTER.md
+
+- [FAIT, relu sur l'image] Index des décrets d'innocents (15th Report, 1825, p. 536, [archive.org](https://archive.org/details/op1244157-1001/page/n519/mode/1up)) : « Jeffry, v. 72 » avec George, James et Robert St Leger (Roll V, 1662-1663). Texte du décret non en ligne ; résumé de tous les décrets à la NLI, MS 19,080, non numérisé.
+- [FAIT, relu sur l'image] Court of Claims 1663, plainte n° 382 : Jeffery, « brother and heir » de James St Leger de Fennerstown, fils de Robert, tué au service du roi sans enfant. Aucun Anthony dans ces pièces.
+- [FAIT, relu sur l'image] Registry of Deeds, mémorial n° 58331 (1736) : John St Leger de la ville, « heir at Law to his brother Robt St Leger deced » ([FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSHS-G9DG-X)) ; mémorial n° 44049 : contrat de mariage de Robert et d'Elinor Ryan, 30 mars 1729.
+- [FAIT, OCR] Robert tient Fennerstown, Kilnebole et les terres de Geoffry dès 1720, en vertu d'un « Deed of Settlement », et les vend avec John à Henry Hatch en juin 1730.
+- [FAIT NÉGATIF] Testaments de 1730 et 1737 : aucun texte en ligne. Correspondance d'Ulster de 1777-1783 : aucune pièce décrite dans les catalogues accessibles.
+- [FAIT] Corrections à l'arbre de 1847 : décret de 1662-1663 et non de 1654 ; James mort après 1635 et non avant 1630 ; Robert frère de John de Kilkenny, et non son oncle.
+
+> [!NOTE]
+> [HYPOTHÈSE] Geoffry, 3e fils de Robert († 1635), est né vers 1627-1636 : trois générations jusqu'à Mathieu (1695) tiennent mal. Rien ne tranche encore. À chercher : NLI MS 19,080, et le « Deed of Settlement » cité par Robert en 1720. Recherche plein texte FamilySearch arrêtée au HTTP 429, à reprendre lentement.
