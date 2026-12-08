@@ -296,3 +296,30 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | API | Kew Discovery `search/records` (SP 44 : 428 notices ; SP 32, SP 8, SP 63, PC 2 ; 12 formes) | nom : 0 St Leger 1689-1700 ; cotes SP 44/342-347, 99, 100 relevées | 2026-12-08 | K §2.5 |
 | Calendrier | CSPD 1695-1697 (texte J, relecture des citations « Entry Book ») : 344/844, 346/846 = SP 44/344, 346 | contexte | 2026-12-08 | K §2.5 |
 | Bloqué | BHO CSPD 1698 (premium) ; Kew WebFetch 403 ; NAI `?p=15792` 404 ; NLI sources MS_UR_039930 403 | bloqué | 2026-12-08 | K §4 |
+
+## Antoine, 1696-1747 (chantier K, 2026-12-08)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Registres de Vincennes (secondaire) | Ó hAnnracháin, « Tipperary men in the Lee and Bulkeley regiments », *Tipperary Historical Journal* 1999 (PDF, 20 p.) : compagnie « St. Leger » de Bulkeley en 1737 (annexe 4) | **intégral** (texte du PDF, non relu sur l'image) | 2026-12-08 | rapport K §2.1 |
+| Base | *Irish in Europe* (Maynooth ; ex-base TCD, registres de Vincennes) : API `irishineurope.maynoothuniversity.ie/api/people` (trouvée dans le code de `/records`), **29 729 notices lues**, 17 802 « france » ; registres Lee 1722, 1729 ; Bulkeley 1737, 1745, 1749, 1757, 1761, 1763 ; soldats seulement | **intégral** (filtre sur noms et sur compagnies) | 2026-12-08 | rapport K §2.1-2.2 |
+| Ordre de Saint-Louis | Mazas, 5 exemplaires (`histoiredelordre00maza` ; `bub_gb_6JRPAAAAYAAJ`, `bub_gb_IltOlXtuXfIC`, `bub_gb_N5hPAAAAYAAJ`, `histoiredelordre03maza`) | **nom** sur tout le texte (OCR) ; livre sélectif | 2026-12-08 | rapport K §2.4 |
+| Armée | O'Callaghan 1870 (`historyofirishbr00ocaluoft`) : régiment de Lee 1694-1713 (p. 33-35, 289-290) ; Malplaquet | contexte (OCR) | 2026-12-08 | rapport K §2.3 |
+| Inventaire | *Archives du Pas-de-Calais, série C* (1882, `archivescivile01pasd`) | intégral par recherche (0) | 2026-12-08 | rapport K §2.5 |
+| Ordre | d'Hozier, *Recueil … Saint-Louis* (`recueildetousle00hozigoog`, statuts seulement) ; *Etat du militaire de France 1748* (sans officiers) | intégral par recherche (0) | 2026-12-08 | rapport K §3 |
+| Bloqué | SHD (inventaire Corvisier des contrôles Yc, FranceArchives PDF) : mur JS « bot_mitigation » ; Geneawiki Yc 403 ; Geneanet registres 403 (Cloudflare) ; FamilySearch ark 1:1:659F-VD2K (JS) ; AD62 `archivesenligne.pasdecalais.fr` 503 maintenance ; Mémoire des hommes (certificat expiré pour WebFetch) ; base Glasgow Jacobite officers 404 | bloqué | 2026-12-08 | rapport K §4 |
+
+## Chantier M : l'arrivée en France, ports et registres, été 1695 - juin 1696 (2026-12-08, fouilleur M)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Registres | Brest (archives.brest.fr / archives.mairie-brest.fr) : Sept-Saints GG29 (1695, 110 vues), GG30 (1696, 132), Recouvrance GG314 (1695, 92), GG315 (1696, 82), hôpital GG237 (1691-1729, 77) ; Saint-Louis ne commence qu'en 1710 (correction au rapport I) | en ligne, non indexé par nom ; **non lu** (inventaires seulement) | 2026-12-08 | rapport M §2.1 |
+| Registres | Saint-Malo 10 NUM 35288 411 (1695, 141 vues) et 412 (1696, 148), bans 370-371 ; Saint-Servan 10 NUM 35313 179-180 (54 et 56 vues) ; Paramé 35213 159-160 ; Cancale 35049 150-151 (portail Thot, ARK sans session) | en ligne, non indexé ; une double page relue (vue 60 de 1695) ; reste non lu | 2026-12-08 | M §2.2 |
+| Amirauté | AD35 fonds 9 B 1-681 (répertoire Buffet 1962) : congés 9 B 369-431, rapports 9 B 436-514, **9 B 555 numérisé (5 oct. 1692 - 22 avril 1699, 202 vues)**, visites de navires 9 B 567-574, minutes du greffe 9 B 187-357 | structure du fonds intégrale ; 9 B 555 : une vue relue (vue 100, mars 1698) | 2026-12-08 | M §2.3 |
+| Fonds privés | AD35 2 E R/130 (souliers aux troupes irlandaises 1689-1693), 2 E R/160-163 (corsaires et prises 1692-1697) | notices | 2026-12-08 | M §2.3 |
+| Registres | Archives de Nantes : 31 registres pour 1695 et 31 pour 1696 (GG 6-7, 27, 54, 82, 314, 355-356, 404, 437, 489, 495-496, 504, 3E109/…) ; Sanitat GG 504 (86 vues) | en ligne, non indexé ; une double page du Sanitat relue (vue 10, 1698) | 2026-12-08 | M §2.4 |
+| Répertoire | Kerney Walsh, Loncle de Forville, Sandrea, *Les Irlandais dans les registres paroissiaux de Nantes, 1601-1793* (Rambouillet, 1996, 3 vol.) | introuvable en ligne ; non lu | 2026-12-08 | M §2.4 |
+| Archives | AD29 (Finistère : Morlaix, Roscoff, amirauté de Brest) | **bloqué (Anubis)** | 2026-12-08 | M §2.5, §4 |
+| Archives | Dunkerque, Calais (sites muets depuis cette machine) ; dénombrement de Dunkerque 1695 (AncDk276, Geneanet) | non lu | 2026-12-08 | M §2.6 |
+| Listes | AN E 3706 (II), « rentes attribuées aux Irlandais », généralité de Bretagne, janv. et juin 1698 (microfilm NLI n. 819 p. 170 ; MS UR 026380, 047093, 056299) | notices vues par moteur ; **NLI bloqué (Cloudflare)** | 2026-12-08 | M §2.7 |
+| Livres | *Le grand exil*, Cullen 2012, *Irish Communities* (prêt, 403) ; Poutet 1967, thèses HAL/DUMAS (défi anti-robot) ; archive.org `partout` (7 formulations) | bloqué ; 0 utile | 2026-12-08 | M §2.8 |

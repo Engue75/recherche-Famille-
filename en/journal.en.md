@@ -985,3 +985,16 @@ Check, Discovery · Files: fouille/rapports/2026-12-08-K-outlawries-licences-kew
 
 > [!NOTE]
 > [HYPOTHESIS] This is Geoffrey of Newtown, whose 1683 settlement (Ellen's dower, remainder to Martin) appears at Chichester House. The whole volume (212 images) remains to be read around it.
+
+### The two orphans: Mathieu at Culloden in an independent source, a "St. Leger" company in 1729 and 1737
+
+Discovery, Lead · Files: EXIL.md §3.13, fouille/rapports/2026-12-08-K-antoine-1696-1747.md, fouille/rapports/2026-12-08-L-mathieu-1695-1746.md, fouille/rapports/2026-12-08-M-arrivee-ports-1695-1696.md, fouille/rapports/2026-12-08-N-irlande-testaments-1720-1740.md
+
+- [FACT] Glasgow *Jacobite Officers* database ([Wayback copy](https://web.archive.org/web/20250620161627/https://www.gla.ac.uk/schools/critical/research/researchcentresandnetworks/robertburnsstudies/ourresearch/jacobiteofficersdatabase/thedatabase/s/)): "ST LEGER, Mathieu. Captain, Artillery, Picquets. K, Culloden. Source: MR" (Livingstone, *Muster Roll*, 1984). First confirmation outside the family papers.
+- [FACT] A "St. Leger" company in Lee's regiment in 1729 and in Bulkeley's in 1737 (Ó hAnnracháin 1999; *Irish in Europe* database). [HYPOTHESIS] The captain is Antoine; the registers give no first name.
+- [FACT] Soldiers' orphans were taken only from the age of fourteen (Ó hAnnracháin, p. 3). [HYPOTHESIS] The cross of Saint Louis attributed to Antoine may be Jean-Bertin's.
+- [FACT, checked on the image] Carrigan, vol. 3, pp. 202-203: wills of Robert (1730) and of John of Kilkenny (1737), who names his sister Catherine Archdekin. [HYPOTHESIS] Brother and sister of the orphans who stayed in Ireland.
+- [FACT] Brest 1695-1696: registers of Sept-Saints and Recouvrance, not Saint-Louis (correction to §3.12).
+
+> [!NOTE]
+> The first name of captain "St. Leger" is on the first page of the Lee 1729 and Bulkeley 1737 muster rolls (SHD, 1 Yc). The 1723 dates need clearing up: marriage on 4 May, son "born 19 June".

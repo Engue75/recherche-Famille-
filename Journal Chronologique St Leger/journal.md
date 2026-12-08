@@ -995,3 +995,16 @@ Vérification, Découverte · Fichiers : fouille/rapports/2026-12-08-K-outlawrie
 
 > [!NOTE]
 > [HYPOTHÈSE] C'est Geoffrey de Newtown, dont Chichester House montre le règlement de 1683 (douaire d'Ellen, substitution au profit de Martin). Le volume entier (212 vues) reste à lire autour.
+
+### Les deux orphelins : Mathieu à Culloden dans une source indépendante, une compagnie « St. Leger » en 1729 et 1737
+
+Découverte, Piste · Fichiers : EXIL.md §3.13, fouille/rapports/2026-12-08-K-antoine-1696-1747.md, fouille/rapports/2026-12-08-L-mathieu-1695-1746.md, fouille/rapports/2026-12-08-M-arrivee-ports-1695-1696.md, fouille/rapports/2026-12-08-N-irlande-testaments-1720-1740.md
+
+- [FAIT] Base *Jacobite Officers* de Glasgow ([copie Wayback](https://web.archive.org/web/20250620161627/https://www.gla.ac.uk/schools/critical/research/researchcentresandnetworks/robertburnsstudies/ourresearch/jacobiteofficersdatabase/thedatabase/s/)) : « ST LEGER, Mathieu. Captain, Artillery, Picquets. K, Culloden. Source: MR » (Livingstone, *Muster Roll*, 1984). Première confirmation hors des papiers de famille.
+- [FAIT] Une compagnie « St. Leger » au régiment de Lee en 1729 et à Bulkeley en 1737 (Ó hAnnracháin 1999 ; base *Irish in Europe*). [HYPOTHÈSE] Le capitaine est Antoine ; aucun prénom dans les registres.
+- [FAIT] Les orphelins de soldats n'étaient pris qu'à partir de 14 ans (Ó hAnnracháin, p. 3). [HYPOTHÈSE] La croix de Saint-Louis attribuée à Antoine pourrait être celle de Jean-Bertin.
+- [FAIT, relu sur l'image] Carrigan, vol. 3, p. 202-203 : testaments de Robert (1730) et de John de Kilkenny (1737), qui nomme sa sœur Catherine Archdekin. [HYPOTHÈSE] Frère et sœur des orphelins restés en Irlande.
+- [FAIT] Brest 1695-1696 : registres des Sept-Saints et de Recouvrance, pas de Saint-Louis (correction de §3.12).
+
+> [!NOTE]
+> Le prénom du capitaine « St. Leger » est sur la première page des contrôles de Lee 1729 et de Bulkeley 1737 (SHD, 1 Yc). Dates de 1723 à éclaircir : mariage le 4 mai, fils « né le 19 juin ».
