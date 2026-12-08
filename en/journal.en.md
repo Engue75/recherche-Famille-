@@ -1044,3 +1044,12 @@ Check, New document · Files: EXIL.md §3.13, fouille/rapports/2026-12-08-O, -P,
 
 > [!NOTE]
 > Two readings stopped at Engue's decision (cost): Brest and Saint-Malo. Best remaining chance: the Saint-Malo captains' reports, 9 B 461 and 9 B 462 (about 280 pages). The register images are on the Desktop, not in the public repository.
+
+### Reports no. 24 and 25 redone: "George or Geoffry" moves into no. 24
+
+Update · Files: notes/2026-12-08-reponses-recap-1690-1696.md, notes/Rapport-24-Reponses-recap-1690-1696.pdf, notes/Rapport-24-Reponses-recap-1690-1696.docx, notes/2026-12-08-ports-1695-1696.md, notes/Rapport-25-Ports-1695-1696.pdf, notes/Rapport-25-Ports-1695-1696.docx
+
+- At Engue's request, the "George or Geoffry" chapter becomes point 15 of report no. 24 (answers to the 1690-1696 summary), now 12 pages. Report no. 25 keeps only the port registers (3 pages); its files are renamed (`ports-1695-1696`). PDF and Word replaced on the Desktop.
+
+> [!NOTE]
+> No new discovery: the content repeats EXIL.md §3.14, already in the journal.

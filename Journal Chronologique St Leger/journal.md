@@ -1054,3 +1054,12 @@ Vérification, Nouveau document · Fichiers : EXIL.md §3.13, fouille/rapports/2
 
 > [!NOTE]
 > Deux lectures arrêtées sur décision d'Engue (coût) : Brest et Saint-Malo. Reste la meilleure chance : les rapports des capitaines de Saint-Malo, 9 B 461 et 9 B 462 (environ 280 pages). Les images des registres sont sur le Bureau, pas dans le dépôt public.
+
+### Rapports n° 24 et 25 refaits : « George ou Geoffry » passe dans le n° 24
+
+Mise à jour · Fichiers : notes/2026-12-08-reponses-recap-1690-1696.md, notes/Rapport-24-Reponses-recap-1690-1696.pdf, notes/Rapport-24-Reponses-recap-1690-1696.docx, notes/2026-12-08-ports-1695-1696.md, notes/Rapport-25-Ports-1695-1696.pdf, notes/Rapport-25-Ports-1695-1696.docx
+
+- À la demande d'Engue, le chapitre « George ou Geoffry » devient le point 15 du rapport n° 24 (réponses au récapitulatif 1690-1696), désormais de 12 pages. Le rapport n° 25 ne garde que les registres des ports (3 pages) ; ses fichiers sont renommés (`ports-1695-1696`). PDF et Word remplacés sur le Bureau.
+
+> [!NOTE]
+> Aucune découverte nouvelle : le contenu reprend EXIL.md §3.14, déjà au journal.
