@@ -1151,3 +1151,14 @@ Discovery, Correction · Files: EXIL.md §3.19, SOURCES.md, reports no. 20 and 2
 
 > [!NOTE]
 > Correction: reports no. 20 and 23 cut the Kinsale letter short. It goes on to say that the privateers "pillage the country, damaging Protestant families". It does not mention passengers, and it is later than Antoine's entry into the regiment. A departure by privateer remains possible, without proof.
+
+### The *Four Brothers* of Limerick, and a Waterford ship
+
+Discovery · Files: EXIL.md §3.20, fouille/rapports/2026-12-15-W, fouille/RESEAU.md
+
+- [FACT, catalogue entry] The [*Four Brothers*](https://discovery.nationalarchives.gov.uk/details/r/C18048453), taken in June 1695 between Limerick and La Rochelle, carried a single passenger, "Mr Connor", who hoped to become a physician. It is not the orphans' ship. No other trace of the vessel was found.
+- [FACT, catalogue entries] Out of 2,141 entries for prizes of 1689-1697, none reports a child going from Ireland to France. They say nothing about ships that arrived safely.
+- [FACT, catalogue entry] The [*Palm Tree*](https://discovery.nationalarchives.gov.uk/details/r/C18085739) of Waterford, taken in 1693 with the merchant Joseph Comerford, "may have sailed directly from Waterford to Calais with false papers". [TO BE VERIFIED] Whether he was related to the Comerfords allied to the St Legers.
+
+> [!NOTE]
+> The *Four Brothers* shows that a civilian was still attempting the crossing on a merchant ship in June 1695. It proves nothing about the orphans. Waterford, the natural port for Kilkenny, is worth pursuing.

@@ -387,3 +387,16 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 |---|---|---|---|---|
 | Catalogue | Discovery (API `search/records` et `records/v1/details`, sans clé) : 21 graphies du nom, 1200-1800 ; ports, corsaires, prisonniers 1689-1700 ; Jacobites ; 1745-1747 | **notices** seulement ; « Sellinger » flou lu en partie | 2026-12-15 | S ; `data/kew-inventaire.csv` |
 | Limite | SP 63, SP 44, SP 78, HCA 13, WO 71 : décrits par volume pour 1695-1697 ; champ `digitised` relevé jusqu'au code 202 (défi), arrêt | non lu | 2026-12-15 | S §5 |
+
+## Chantier W : le *Four Brothers* de Limerick (juin 1695) et la voie marchande Irlande-France 1689-1697 (2026-12-15)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Catalogue | Kew HCA 32, 1689-1697 : 2 141 notices uniques (22 mots-clés, le compte ne bouge plus) ; HCA 32/1877/2 (*Four Brothers*) : notice + copie d'écran **relue** (`chantierW/img/kew-HCA32-1877-2-notice.png`) | **notices intégrales** ; pièces non numérisées, non lues | 2026-12-15 | W §2, §5 |
+| Catalogue | Kew HCA 26 (lettre de marque du *Norrington*, 23 juillet 1691, HCA 26/1/141), HCA 34 (19, 20), HCA 3 (264, 265), HCA 38/49, HCA 42, HCA 24, 13, 14, 30, 41 ; ADM 106 (Townsend 133, Limerick 3) ; SP 63 | notices ; HCA 34, HCA 3 et HCA 38 non décrites à la pièce | 2026-12-15 | W §3.2, §6 |
+| Papiers d'État | CSPD 1694-95, 1695 et addenda (`calendarofstatep01grea_3`, nouveau), 1696, 1697 : Four Brothers, Norrington, Townsend, Nevell, Connor, Rochelle, « trade with France » ; *Calendar of Treasury Papers 1556-1696* (`cu31924100500069`) | nom ; passages Mackarrell en contexte | 2026-12-15 | W §4.4, §6 |
+| Lois | 1 Will. & Mar. c. 34 (1689, texte lu), 4 Will. & Mar. c. 25 (1692, texte lu) | clauses lues | 2026-12-15 | W §4.1 |
+| Base d'assurances | AveTransRisk (Exeter), Compagnie royale 1686-1698, AN Z/1d/85 : 13 termes de ports irlandais, 498 fiches ; 4 fiches et sources lues | notices ; dernier voyage irlandais assuré : 9 mai 1693 | 2026-12-15 | W §4.3 |
+| Procédure | Kew « Our fees », « Record copying terms », « Ordering documents » | pages lues ; pages « help-with-your-research » en HTTP 500 | 2026-12-15 | W §7 |
+| Biographie | DNB Bernard Connor (Wikisource, résumé), RCPI, Kelly et Clark 2010, Brockliss et Ferté 1987 | résumés de recherche web ; livres en prêt | 2026-12-15 | W §3.4 |
+| **bloqué** | AD17 (Anubis), FranceArchives, thèse Tromeur (embargo 2029), Maynooth, History Ireland, Thorpe 2007 (Turnstile), Cullen, Marples (OAPEN), *London Gazette* (maintenance 503) | — | 2026-12-15 | W §8.2 |

@@ -504,6 +504,17 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 - **[FAIT, relu sur l'image] Les « amis »** : le 10 avril 1694, les habitants catholiques autour de Bantry renseignent les corsaires français, qui ont pris plus de vingt navires en deux ans ([p. 94](https://archive.org/details/calendarofstatep05grea_0/page/n153/mode/1up)).
 - **[FAIT NÉGATIF] Aucun enfant ni aucun nom de Kilkenny** sur un corsaire dans les notices de Kew ni dans les State Papers lus. **[HYPOTHÈSE]** Le départ des orphelins par un corsaire reste possible, sans preuve.
 
+### 3.20 Le *Four Brothers* de Limerick et les navires marchands vers la France (2026-12-15)
+
+*Fouille : `fouille/rapports/2026-12-15-W-four-brothers-limerick.md`. Tout vient de notices de catalogue de Kew ; aucune pièce n'est numérisée ni lue.*
+
+- **[FAIT, notice] Le *Four Brothers*** ([HCA 32/1877/2](https://discovery.nationalarchives.gov.uk/details/r/C18048453)) : navire marchand irlandais, maître « Jacques Nevell or Newell », allant de Limerick à La Rochelle « or another port in France ». Pris en juin 1695 par le corsaire anglais *Norrington* (William Townsend), abandonné par son équipage. Un seul passager, « Mr Connor who hoped to become a physician in Paris ». Jugement inconnu. Le dossier contient des interrogatoires, une déposition et un extrait de registre de l'amirauté de La Rochelle.
+- **Ce n'est pas le bateau des orphelins** : il a été pris, et la notice ne compte qu'un passager. Il montre qu'un civil tentait encore la traversée sur un navire marchand en juin 1695.
+- **[FAIT NÉGATIF, borné] Aucune autre trace** du navire, du maître ni du passager dans Kew, les State Papers de 1694-1697 (OCR) et la base d'assurances AveTransRisk. « Mr Connor » n'est pas le médecin Bernard Connor, déjà docteur en 1691 et à Londres en février 1695 (DNB).
+- **[FAIT, notices] Un cas rare parmi les prises.** Sur 2 141 notices de prises de 1689-1697, c'est le seul navire pris en route d'Irlande vers la France après 1692. Aucune ne signale d'enfant passant d'Irlande en France. Les navires arrivés à bon port n'y figurent pas : ce silence ne dit rien de leur nombre.
+- **[FAIT, notice] Le *Palm Tree* de Waterford, 1693** ([HCA 32/1915/3](https://discovery.nationalarchives.gov.uk/details/r/C18085739)) : maître Caleb Wade, un passager, le marchand Joseph Comerford. Le maître « may have sailed directly from Waterford to Calais with false papers ». Waterford est le port naturel de Kilkenny, et les Comerford sont une famille alliée aux St Leger de Grove (HISTOIRE.md §4.5). **[À VÉRIFIER]** Rien ne rattache ce Joseph à ces Comerford.
+- **[À VÉRIFIER] À demander à Kew** : HCA 32/1877/2, puis HCA 32/1915/3 (sept dépositions, deux lettres de ou à Comerford). [Tarif lu le 15 décembre](https://www.nationalarchives.gov.uk/terms-and-conditions/our-fees/) : 9,92 £ pour le contrôle des pages, puis 1,52 £ par copie numérique jusqu'au format A3.
+
 ## 4. Archives de la famille
 
 **Pièces signalées par le père d'Engue (2026-10-04)** : brevets, états de service (copies du SHD) et un topo qu'il en a tiré, lettres de chevalier de Saint-Louis, testament de Laurent, correspondance avec ses chefs de corps, les « carnets » de Jean-Bertin (des copies sont peut-être à Jarrie), les échanges avec Carrigan. Selon la famille, des originaux ont été perdus dans un incendie.

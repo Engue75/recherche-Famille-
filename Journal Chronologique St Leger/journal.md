@@ -1161,3 +1161,14 @@ Découverte, Correction · Fichiers : EXIL.md §3.19, SOURCES.md, rapports n° 2
 
 > [!NOTE]
 > Correction : les rapports n° 20 et 23 coupaient la lettre de Kinsale. La suite dit que les corsaires « pillage the country, damaging Protestant families ». Elle ne parle pas de passagers, et elle est postérieure à l'entrée d'Antoine au régiment. L'hypothèse d'un départ par corsaire reste possible, sans preuve.
+
+### Le *Four Brothers* de Limerick, et un navire de Waterford
+
+Découverte · Fichiers : EXIL.md §3.20, fouille/rapports/2026-12-15-W, fouille/RESEAU.md
+
+- [FAIT, notice] Le [*Four Brothers*](https://discovery.nationalarchives.gov.uk/details/r/C18048453), pris en juin 1695 entre Limerick et La Rochelle, portait un seul passager, « Mr Connor », futur médecin. Ce n'est pas le bateau des orphelins. Aucune autre trace du navire trouvée.
+- [FAIT, notices] Sur 2 141 notices de prises de 1689-1697, aucune ne signale d'enfant passant d'Irlande en France. Elles ne disent rien des navires arrivés à bon port.
+- [FAIT, notice] Le [*Palm Tree*](https://discovery.nationalarchives.gov.uk/details/r/C18085739) de Waterford, pris en 1693 avec le marchand Joseph Comerford, « may have sailed directly from Waterford to Calais with false papers ». [À VÉRIFIER] Sa parenté avec les Comerford alliés aux St Leger.
+
+> [!NOTE]
+> Le *Four Brothers* montre qu'un civil tentait encore la traversée sur un navire marchand en juin 1695. Ce n'est pas une preuve pour les orphelins. Waterford, port naturel de Kilkenny, mérite la suite de la recherche.
