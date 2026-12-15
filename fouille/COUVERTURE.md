@@ -357,6 +357,30 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Catalogues d'archives | Directory of Irish Archives (St Kieran's), Discovery TNA (RCB MS 581, PRONI Ossory) | extraits ; livre en prêt | 2026-12-15 | T |
 | VRT, NLI Sources/Catalogue, RIA, TARA, 1641.tcd.ie | | **bloqués** (API muette, Cloudflare, reCAPTCHA) | 2026-12-15 | T |
 
+## Chantier V : lettre de Tymewell (Kinsale, 11 juin 1696) et corsaires, embarquements d'Irlande vers la France (2026-12-15)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Catalogue | Kew Discovery API (dates ISO, série en cote complète) : HCA 32, HCA 1, HCA 13, ADM 1, SP 63, SP 44, ADM 106 × 25 termes (corsaire, ports du sud-ouest) + 16 noms de famille | notices ; HCA 1 et HCA 13 : 0 ; SP 63 1695-96 non décrit à la pièce ; aucun nom de Kilkenny | 2026-12-15 | V §2.4 |
+| Papiers d'État | CSPD 1694-95 (p. 94, 278-279, 353-354, 434), 1696 (p. 37, 197-198, 322, 328, 454), 1697 (p. 117, 238-239) | contexte ; p. 434 relue sur l'image (vue 493) | 2026-12-15 | V §2.1-2.2 |
+| Lois | *Statutes at Large Ireland* vol. 3 : 7 Will. III c. 4 (éducation à l'étranger), 9 Will. III c. 1 (bannissement) et c. 5 §VII | intégral des articles, OCR | 2026-12-15 | V §2.3 |
+| Historiens | Bromley 1973 (Statesmen, Scholars and Merchants, chap. II), Ó Ciardha, Dickson, Cullen, Lenman, Davies | **prêt seulement** ; cités par le moteur « partout » | 2026-12-15 | V §2.5, §4 |
+| Imprimés | Council Book of Cork (Caulfield), Hickson (Old Kerry Records), Smith (Cork, Kerry), HMC Buccleuch II/2, HMC Ormonde n. s. 8 | motifs ; rien d'utile pour 1695-1696 | 2026-12-15 | V §2.5 |
+| Non trouvés sur archive.org | Journals of the Irish House of Commons 1695-97, Council Book of Kinsale, HMC Downshire (bon volume), Luttrell vol. 3, Coxe | titres cherchés, 0 résultat | 2026-12-15 | V §4 |
+
+## Chantier U : le régiment irlandais de Lee en 1695-1696 (2026-12-15)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Armée | O'Callaghan 1870 (`historyofirishbr00ocaluoft`) p. 32-40, 176, 183-186 : Mountcashel, Lee, Clare, Ath 1697 | contexte, OCR ; **aucune note de source pour 1695-96** | 2026-12-15 | U §3.1 |
+| Ordonnances | *Reglemens et ordonnances du Roy pour les gens de guerre* t. X (1698, `bub_gb_HkZTTfu9-S0C`) : 1er avril 1695, 28 sept. 1695, 10 avril 1696, 21 sept. 1696 ; recueil de 1691 (`bub_gb_4P3isjxSOSUC`) | contexte ; vues 217-218 et 45 (1691) **relues sur l'image** | 2026-12-15 | U §3.2 |
+| Journal | Dangeau, éd. Soulié, t. V (`journaldang05dang`), juillet 1694 et février-mars 1696 | contexte, OCR | 2026-12-15 | U §3.3 |
+| Mémoires | Sourches t. 4-5 (`mmoiresdumarqu04/05souruoft`) | nom (« irlandois », « Lée ») | 2026-12-15 | U §3.5 |
+| Archives | Inventaire A1 t. I, p. 294 (vue 323) : Allemagne sept.-déc. 1695 | contexte, **relu sur l'image** | 2026-12-15 | U §3.4 |
+| Imprimés | Susane (9 vol. archive.org), Pinard t. 2 et *Lieutenans généraux*, O'Meagher 1890 annexe N | nom | 2026-12-15 | U §3.5 |
+| Recherche plein texte | archive.org FTS (≈ 15 requêtes), Open Library (5) | nom | 2026-12-15 | U §4 |
+| **bloqué** | Genet-Rouffiac, *Le grand exil* (prêt, 403) ; Quincy t. III, Pinard t. IV-V, Gazette, Mercure, d'Auvergne : non trouvés ou non lus | — | 2026-12-15 | U §4 |
+
 ## Catalogue de Kew (chantier S, 2026-12-15)
 
 | Type | Source | Niveau | Date | Où c'est écrit |

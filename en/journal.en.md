@@ -1140,3 +1140,14 @@ New document · Files: notes/2026-12-15-dossier-dhozier.md, notes/Rapport-27-Dos
 
 > [!NOTE]
 > Images published with the credit Gallica requires (non-commercial use). The report is on the Desktop, not yet sent.
+
+### Lee's regiment in 1695-1696; the Kinsale letter read in full
+
+Discovery, Correction · Files: EXIL.md §3.19, SOURCES.md, reports no. 20 and 23, fouille/rapports/2026-12-15-U and V
+
+- [FACT] Colonel Lee serves in Germany in 1695, then with the army of the Meuse under Boufflers in 1696 ([Pinard, p. 598](https://gallica.bnf.fr/ark:/12148/bpt6k123003m/f617.item)-[599](https://gallica.bnf.fr/ark:/12148/bpt6k123003m/f618.item)).
+- [FACT] That army is still camped at Gosselies, near Charleroi, [on 9 June 1696](https://archive.org/details/journaldang05dang/page/n433/mode/1up); [by the 21st](https://archive.org/details/journaldang05dang/page/n437/mode/1up) Versailles knows it has crossed back over the Sambre. [HYPOTHESIS, strong] The regiment is there when Antoine becomes a cadet, on 14 June according to the family.
+- [FACT] April 1695: Irish tories join French privateers in Kerry "[in order to get away to France](https://archive.org/details/calendarofstatep05grea_0/page/n493/mode/1up)". Armed men, not children.
+
+> [!NOTE]
+> Correction: reports no. 20 and 23 cut the Kinsale letter short. It goes on to say that the privateers "pillage the country, damaging Protestant families". It does not mention passengers, and it is later than Antoine's entry into the regiment. A departure by privateer remains possible, without proof.

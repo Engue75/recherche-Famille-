@@ -1150,3 +1150,14 @@ Nouveau document · Fichiers : notes/2026-12-15-dossier-dhozier.md, notes/Rappor
 
 > [!NOTE]
 > Images publiées avec la mention demandée par Gallica (usage non commercial). Le rapport est sur le Bureau, pas encore envoyé.
+
+### Le régiment de Lee en 1695-1696 ; la lettre de Kinsale relue en entier
+
+Découverte, Correction · Fichiers : EXIL.md §3.19, SOURCES.md, rapports n° 20 et 23, fouille/rapports/2026-12-15-U et V
+
+- [FAIT] Le colonel Lée sert en Allemagne en 1695, puis à l'armée de la Meuse sous Boufflers en 1696 ([Pinard, p. 598](https://gallica.bnf.fr/ark:/12148/bpt6k123003m/f617.item)-[599](https://gallica.bnf.fr/ark:/12148/bpt6k123003m/f618.item)).
+- [FAIT] Cette armée campe encore à Gosselies, près de Charleroi, [le 9 juin 1696](https://archive.org/details/journaldang05dang/page/n433/mode/1up) ; [le 21](https://archive.org/details/journaldang05dang/page/n437/mode/1up), Versailles sait qu'elle a repassé la Sambre. [HYPOTHÈSE forte] Le régiment y est quand Antoine devient cadet, le 14 juin selon la famille.
+- [FAIT] Avril 1695 : des tories irlandais rejoignent des corsaires français au Kerry « [in order to get away to France](https://archive.org/details/calendarofstatep05grea_0/page/n493/mode/1up) ». Des hommes en armes, pas des enfants.
+
+> [!NOTE]
+> Correction : les rapports n° 20 et 23 coupaient la lettre de Kinsale. La suite dit que les corsaires « pillage the country, damaging Protestant families ». Elle ne parle pas de passagers, et elle est postérieure à l'entrée d'Antoine au régiment. L'hypothèse d'un départ par corsaire reste possible, sans preuve.

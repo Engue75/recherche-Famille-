@@ -49,7 +49,7 @@ Aucune source lue ne place un enfant ou un passager civil sur un navire entre l'
 | Moyen | Exemple trouvé | Statut |
 |---|---|---|
 | Corsaires français sur la côte sud | *Le Subtile* de Brest, capitaine Richard Walsh, « an Irishman », pris devant Limerick en novembre 1695 ; *L'Écureuil* de Brest, devant Dungarvan en février 1695 | [FAIT] |
-| Corsaires « amis » de la côte | « The coast has 24 privateers who report to the Western Irish, their friends » (Kinsale, juin 1696) | [FAIT] |
+| Corsaires amis d'Irlandais de l'ouest | « The coast has 24 privateers who report to the Western Irish, their friends, and land men and pillage the country, damaging Protestant families » (Kinsale, 11 juin 1696, Kew, ADM 106/497/29). Ils débarquent des hommes et pillent ; rien sur des passagers | [FAIT, notice] ; usage par la famille [HYPOTHÈSE] |
 | Navires qui débarquent des passagers | Le paquebot *Dogger*, pris en 1694, dont on débarque « seamen and passengers » près de Waterford | [FAIT] |
 | Échanges de prisonniers | En 1692, 65 personnes, dont deux fillettes de 8 et 6 ans, suivent en France des prisonniers échangés | [FAIT] ; usage par la famille [HYPOTHÈSE] |
 

@@ -351,6 +351,10 @@ Trois textes directement cités par le SMR ont été localisés avec leur identi
 → Vol. I, Kilkenny : comté, inquisitions jusqu'à la vue 178 puis index ; ville, vues 200-203 puis index (lu le 2026-12-15). Texte brut utilisable pour repérer, à relire sur l'image : `77918_djvu.txt`.
 → Le recueil n'est pas complet : trois enquêtes de 1692-1693 qui y manquent sont décrites dans le *Journal* de Kilkenny, n. s. vol. 2 (1859), p. 442-443 (`jstor-25502575`).
 
+**Campagnes de 1694-1697** (régiment de Lee, EXIL.md §3.19)
+→ Pinard, *Chronologie historique-militaire*, t. IV : Gallica `bpt6k123003m` (dans Chrome), p. 598-600. D'Auvergne, campagnes de 1694, 1695 et 1697 en texte : `distantreader.org/stacks/earlyprint/txt/A37153.txt`, `A37139.txt`, `A37146.txt` (celle de 1696 manque). Dangeau, t. V : `journaldang05dang`, vue = page + 9. Inventaire A1 : `inventairesomma00guergoog`, vue = page + 29.
+**Statut** : [FAIT, accès testé]
+
 **Prim, « Memorials of the Family of Langton, of Kilkenny »**, *Journal of the Kilkenny and South-East of Ireland Archaeological Society*, n. s. vol. 5 (1864-1866), p. 85-88
 → `archive.org/details/thejournalofthekilkennyns5`, vues 118 à 121. Lucy Langton et Anthony St Leger (EXIL.md §3.16).
 **Statut** : [FAIT, relu sur l'image]

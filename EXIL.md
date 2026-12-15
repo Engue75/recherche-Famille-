@@ -474,6 +474,36 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 - **[FAIT] Une autre famille dans le même dossier** : Philippe de St Leger, du pays de Caux, maintenu noble en 1678. Charles d'Hozier rapproche sa maison des St Leger d'Angleterre ([vue 353](https://gallica.bnf.fr/ark:/12148/btv1b10080281n/f353.item)), mais les armes diffèrent : d'hermines au sautoir engrêlé de gueules, et non d'azur fretté d'argent. Rien ne la relie à l'Irlande. Césaire-Nicolas, du Laonnois, y est aussi (vues 366-368).
 - **[FAIT NÉGATIF] Les trois autres sources.** Dossiers bleus 388, dossier 10460 ([vues 256-261](https://gallica.bnf.fr/ark:/12148/btv1b100819590/f256.item)) : Saintonge et Bourgogne, rien d'irlandais. Pièces originales 2760 : pas de lien Gallica au [catalogue](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc545108/cd0e38879), donc à lire à la BnF. Geoffray (p. 141) : seul Césaire-Nicolas. Le registre officiel de 1783 passe du 1<sup>er</sup> juillet au 31 août ([Français 32094, vue 18](https://gallica.bnf.fr/ark:/12148/btv1b9063880p/f18.item)) : le certificat du 16 juillet n'est pas entre les deux, ni aux autres vues regardées (volume lu par sondage, ordre pas strictement chronologique). **[HYPOTHÈSE]** Il n'y a pas été recopié, ce qui expliquerait l'absence de Louis-Justin chez Geoffray.
 
+### 3.19 Le régiment de Lee en 1695-1696, et la lettre de Kinsale (2026-12-15)
+
+*Fouilles : `fouille/rapports/2026-12-15-U-regiment-lee-1695-1696.md` et `2026-12-15-V-corsaires-kinsale-1696.md`. Le régiment est l'ancien Mountcashel, à Andrew Lee depuis le 28 juillet 1694.*
+
+**Où était le régiment**
+
+| Date | Lieu | Source | Statut |
+|---|---|---|---|
+| 1695, été | Armée d'Allemagne : passage du Rhin à Philippsbourg et camp de Bruchsal (juin-juillet), puis Neckerau et Lambstein (juillet-août) | Pinard, *Chronologie*, t. IV, p. [598](https://gallica.bnf.fr/ark:/12148/bpt6k123003m/f617.item) : Lée « passa à celle d'Allemagne en 1695 » ; camps : inventaire imprimé de la Guerre, série A1 | [FAIT] pour le colonel et pour les camps de l'armée ; régiment à ces camps : [HYPOTHÈSE forte] |
+| 1695, été | Pas dans l'armée de Villeroy, en Flandre | D'Auvergne, *Campagne … 1695* : sa liste n'a que les gardes irlandaises. Il dit n'avoir pas vu celles de Boufflers ni de Montal | [FAIT NÉGATIF], partiel |
+| 28 sept. 1695 | Garnison d'hiver **non nommée** ; trois bataillons, compagnies de 100 hommes, 20 cadets dans celle du colonel | Ordonnance du roi, [p. 202-204](https://archive.org/details/bub_gb_HkZTTfu9-S0C/page/n218/mode/1up) | [FAIT] ; les 20 cadets : OCR |
+| 9 février 1696 | Berwick va passer en revue les 16 000 Irlandais et Anglais de France, la plupart « dans l'armée d'Allemagne et dans celle d'Italie » | [Dangeau, t. V, p. 364](https://archive.org/details/journaldang05dang/page/n373/mode/1up) | [FAIT], Lee non nommé |
+| 1696 | Armée de la Meuse, sous Boufflers | Pinard, p. [599](https://gallica.bnf.fr/ark:/12148/bpt6k123003m/f618.item) | [FAIT] pour le colonel |
+| vers le 24 mai | Cette armée campe à Fleurus | Dangeau, p. 416 | [FAIT], OCR |
+| 9 juin | Elle est « encore » à Gosselies, près de Charleroi | [Dangeau, p. 424](https://archive.org/details/journaldang05dang/page/n433/mode/1up) | [FAIT] |
+| su à Versailles le 21 juin | Elle a quitté Gosselies et repassé la Sambre, pour couvrir Dinant et Charleroi. La Guerre note les mêmes camps, Gosselies puis Mettet (A1 1356) | [Dangeau, p. 428](https://archive.org/details/journaldang05dang/page/n437/mode/1up) | [FAIT] |
+| juillet | Plaine de Saint-Gérard, entre Sambre et Meuse ; une partie repasse la Sambre vers le 26 | Dangeau, p. 434-[443](https://archive.org/details/journaldang05dang/page/n452/mode/1up) | [FAIT] |
+| mai-juin 1697 | Siège d'Ath : « the three Irish battalions of Lee » | D'Auvergne, [*Campagne … 1697*](https://distantreader.org/stacks/earlyprint/txt/A37146.txt) | [FAIT], le régiment est nommé |
+
+- **[HYPOTHÈSE forte] Le 14 juin 1696**, jour où Antoine devient cadet selon la famille, le régiment est en campagne avec l'armée de Boufflers, à Gosselies ou tout près. Un enfant de 11 ans a pu être inscrit sans être au camp. Aucune source ne le dit.
+- **[FAIT, transcriptions] O'Callaghan et Genet-Rouffiac suivent Pinard**, qui raconte la carrière de l'homme : « 1694 en Italie » vaut pour Lee. Son nouveau régiment était encore sous Mountcashel en Allemagne au printemps 1694 (A1 1285).
+- **[À VÉRIFIER] À demander au SHD** : l'état par compagnies de l'infanterie d'Allemagne (A1, 15 juillet-31 août 1695) et l'« état de situation de l'armée de la Meuse » ([A1 1356, juin 1696, p. 304](https://archive.org/details/inventairesomma00guergoog/page/n333/mode/1up)), qui nommeraient le régiment.
+
+**La lettre de Kinsale, 11 juin 1696**
+
+- **[FAIT, notice] Le texte entier** ([ADM 106/497/29](https://discovery.nationalarchives.gov.uk/details/r/C9426533)) : « The coast has 24 privateers who report to the Western Irish, their friends, and land men and pillage the country, damaging Protestant families. » Les rapports n° 20 et 23 coupaient la fin. Rien sur des passagers emmenés en France. La date, au calendrier anglais, est le 21 juin en France : **après** l'entrée d'Antoine au régiment.
+- **[FAIT, relu sur l'image] Des Irlandais comptent sur des corsaires pour passer en France.** 18 avril 1695 : sept ou huit petits corsaires français débarquent 200 hommes à « Ballyneshelig » (Ballinskelligs, Kerry), et les tories proscrits « had joined them in order to get away to France » ([State Papers 1694-1695, p. 434](https://archive.org/details/calendarofstatep05grea_0/page/n493/mode/1up)). Ce sont des hommes en armes ; on ne sait pas s'ils sont partis.
+- **[FAIT, relu sur l'image] Les « amis »** : le 10 avril 1694, les habitants catholiques autour de Bantry renseignent les corsaires français, qui ont pris plus de vingt navires en deux ans ([p. 94](https://archive.org/details/calendarofstatep05grea_0/page/n153/mode/1up)).
+- **[FAIT NÉGATIF] Aucun enfant ni aucun nom de Kilkenny** sur un corsaire dans les notices de Kew ni dans les State Papers lus. **[HYPOTHÈSE]** Le départ des orphelins par un corsaire reste possible, sans preuve.
+
 ## 4. Archives de la famille
 
 **Pièces signalées par le père d'Engue (2026-10-04)** : brevets, états de service (copies du SHD) et un topo qu'il en a tiré, lettres de chevalier de Saint-Louis, testament de Laurent, correspondance avec ses chefs de corps, les « carnets » de Jean-Bertin (des copies sont peut-être à Jarrie), les échanges avec Carrigan. Selon la famille, des originaux ont été perdus dans un incendie.
