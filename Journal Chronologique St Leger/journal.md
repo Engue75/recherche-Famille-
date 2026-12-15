@@ -1102,4 +1102,16 @@ Découverte, Source · Fichiers : HISTOIRE.md §4.3 bis, EXIL.md §3.16, SOURCES
 - [FAIT] Une famille inconnue du dossier : William et Ellen Blansfield, leur fils Thomas de « Cloghela », mort en 1627, et son fils William, encore enfant.
 
 > [!NOTE]
-> Toutes les entrées St Leger de l'index de Kilkenny sont maintenant lues dans ce recueil. Il ne couvre que la chancellerie : les proscriptions, jugées ailleurs, n'y figurent pas. La fouille des revues et des autres copies est en cours.
+> Toutes les entrées St Leger de l'index de Kilkenny sont maintenant lues dans ce recueil. Il ne couvre que la chancellerie : les proscriptions, jugées ailleurs, n'y figurent pas. La fouille des revues et des autres copies est dans l'entrée suivante.
+
+### Le manuscrit Graves n'a pas d'équivalent en ligne, mais Lucy Langton a une seconde source
+
+Découverte, Correction, Piste · Fichiers : EXIL.md §3.16, SOURCES.md, notes/2026-10-12-demandes-copies.md (n° 3), fouille/rapports/2026-12-15-T-ailleurs-que-2181.md
+
+- [FAIT NÉGATIF] Revues de Kilkenny de 1849 à 1922, Hogan, Healy, Carrigan, rapports des archives : aucune transcription de Graves sur un St Leger de 1691-1696, ni copie en ligne du MS 2181.
+- [FAIT] Le recueil de 1826 n'est pas complet : en novembre 1859, la société de Graves reçoit [trois enquêtes de 1692-1693](https://archive.org/details/jstor-25502575/page/n2/mode/1up) sur des partisans de Jacques II, qui n'y figurent pas. [HYPOTHÈSE] L'acte de 1695 sur James peut être de cette sorte.
+- [FAIT] Les généalogies Langton de 1679 confirment le mariage : « [Lucy married Antho. St. Leger; has two sons Antho. & Bartho.](https://archive.org/details/thejournalofthekilkennyns5/page/n119/mode/1up) » Selon la lettre de Carrigan de 1906, connue par le père, les fils étaient Edmond et Bartholomew : désaccord non tranché.
+- [FAIT] En 1643, un Anglais accuse « Edmund Sellinger & Anthony Sellinger his brother », de Kilkenny, de lui avoir pris des biens ; Edmund est apothicaire et aurait fait de la poudre à canon dans deux églises ([transcription](https://1641dep.abdn.ac.uk/items/show/37983.html)).
+
+> [!NOTE]
+> La demande de copie du MS 2181 reste justifiée. St Kieran's College garde aussi des papiers de Graves : la question est ajoutée au courrier prévu. Aucun courrier n'est parti.

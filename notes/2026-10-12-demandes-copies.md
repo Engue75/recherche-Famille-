@@ -66,9 +66,10 @@ Adresses et procédures relevées en ligne le 12 octobre 2026. Celles marquées 
 > We are looking for:
 > 1. any notes on the St. Leger family of Tullaghanbrogue and of the city of Kilkenny between about 1600 and 1700, in particular Patrick St. Leger (died 1671), Anthony St. Leger (died 24 February 1667), his widow Lucia Langton, and Mary Wadding (Wading), widow of Patrick;
 > 2. Carrigan's abstracts of Ossory administration bonds for these names (the original bonds were destroyed in 1922);
-> 3. a letter written by Canon Carrigan to the St. Leger family in 1906, if a copy or draft survives.
+> 3. a letter written by Canon Carrigan to the St. Leger family in 1906, if a copy or draft survives;
+> 4. in the College's papers of the Rev. James Graves, any transcript of inquisitions, outlawries or attainders naming a St. Leger (also St. Leidger, Sellinger), in particular Anthony St. Leger of Kilkenny (1691, 1696) and James St. Leger of Newtown (1695).
 >
-> We would also be grateful for a copy of the published index to the Carrigan collection.
+> We would also be grateful for a copy of the published index to the Carrigan collection, and of any list of the Graves papers.
 >
 > With many thanks,
 > [Name] · [Email]

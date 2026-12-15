@@ -342,3 +342,15 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Registres + amirauté | Saint-Servan 1695 (vues 1-49 sur 54) ; 1696 non lu ; 9 B 462 vues 2-21 ; 9 B 461, 9 B 463 non lus ; 9 B 555 = oct. 1696 - avril 1699 | contexte, à l'œil | 2026-12-08 | P |
 | Registres | Brest : Sept-Saints GG29 (vues 50-110), GG30 (1-56), Recouvrance GG314 (40-92), GG315 (1-20) ; hôpital GG237 non lu | contexte, à l'œil | 2026-12-08 | Q |
 | Registres | Nantes : Saint-Nicolas 1695 (25-55) et 1696 (3-33), Saint-Similien 1695 (28-66) et 1696 (1-30), Sanitat GG 504, Toussaints GG 489 ; Sainte-Croix et Saint-Saturnin non lus | contexte, à l'œil, fenêtre complète | 2026-12-08 | R |
+
+## Chantier T : le contenu de NLI MS 2181 ailleurs qu'à la NLI (2026-12-15)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Imprimés KAS | Transactions 1849-55, Journaux 1857-1867, 114 articles jstor 1849-1869, JRSAI/RHAAI 1849-1922 (environ 60 volumes), Hogan, Healy 1893, Carrigan vol. 1-4, Maynooth (Donoghue, Bolger) : toutes formes du nom, Graves MS, 2181 | OCR ; rien sur 1691-1695 ; trouvaille Prim 1867 relue sur l'image | 2026-12-15 | T |
+| Dépositions 1641 | Aberdeen/TCD (Lewis, fol. 204r-205v ; index Waring fol. 183r) | intégral (transcription) ; image du manuscrit bloquée (reCAPTCHA) | 2026-12-15 | T |
+| Record Commissioners | 14e-15e rapports (1825) ; Supplement au 8e rapport (1819), catalogues des inquisitions Rolls Office et Chief Remembrancer, Kilkenny | pages relues sur l'image | 2026-12-15 | T |
+| Deputy Keeper | rapports 1 à 9 et série op125x (60 fichiers) | OCR ; fiants Tudor seulement | 2026-12-15 | T |
+| Généalogies en ligne | Pattou (Saint-Leger.pdf) | OCR ; pas de source pour 1695 | 2026-12-15 | T |
+| Catalogues d'archives | Directory of Irish Archives (St Kieran's), Discovery TNA (RCB MS 581, PRONI Ossory) | extraits ; livre en prêt | 2026-12-15 | T |
+| VRT, NLI Sources/Catalogue, RIA, TARA, 1641.tcd.ie | | **bloqués** (API muette, Cloudflare, reCAPTCHA) | 2026-12-15 | T |

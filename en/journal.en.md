@@ -1092,4 +1092,16 @@ Discovery, Source · Files: HISTOIRE.md §4.3 bis, EXIL.md §3.16, SOURCES.md
 - [FACT] A family new to this research: William and Ellen Blansfield, their son Thomas of "Cloghela", who died in 1627, and his son William, still a child.
 
 > [!NOTE]
-> Every St Leger entry in the Kilkenny indexes of this collection has now been read. It covers chancery only: the outlawries, tried elsewhere, are not in it. The search of the journals and of other copies is under way.
+> Every St Leger entry in the Kilkenny indexes of this collection has now been read. It covers chancery only: the outlawries, tried elsewhere, are not in it. The search of the journals and of other copies is in the next entry.
+
+### No equivalent of the Graves manuscript online, but a second source for Lucy Langton
+
+Discovery, Correction, Lead · Files: EXIL.md §3.16, SOURCES.md, notes/2026-10-12-demandes-copies.md (no. 3), fouille/rapports/2026-12-15-T-ailleurs-que-2181.md
+
+- [FAIT NÉGATIF] Kilkenny journals from 1849 to 1922, Hogan, Healy, Carrigan, record commissioners' reports: no transcript by Graves about a St Leger of 1691-1696, and no online copy of MS 2181.
+- [FACT] The 1826 collection is not complete: in November 1859 Graves's society received [three inquisitions of 1692-1693](https://archive.org/details/jstor-25502575/page/n2/mode/1up) on supporters of James II that are missing from it. [HYPOTHESIS] The 1695 document on James may be of that kind.
+- [FACT] The Langton genealogies of 1679 confirm the marriage: "[Lucy married Antho. St. Leger; has two sons Antho. & Bartho.](https://archive.org/details/thejournalofthekilkennyns5/page/n119/mode/1up)" According to Carrigan's 1906 letter, known through Engue's father, the sons were Edmond and Bartholomew: the disagreement is not settled.
+- [FACT] In 1643 an Englishman accuses "Edmund Sellinger & Anthony Sellinger his brother", of Kilkenny, of taking his goods; Edmund is an apothecary and is said to have made gunpowder in two churches ([transcript](https://1641dep.abdn.ac.uk/items/show/37983.html)).
+
+> [!NOTE]
+> The request for a copy of MS 2181 is still justified. St Kieran's College also holds papers of Graves: the question has been added to the planned letter. No letter has been sent.
