@@ -1076,3 +1076,18 @@ Nouveau document, Mise à jour · Fichiers : arbre/gravure.py, arbre/arbre.html,
 
 > [!NOTE]
 > La gravure ne distingue plus le lien prouvé par une archive du lien transmis par la famille : les deux sont des branches. La distinction reste dans les planches détaillées.
+
+## 2026-12-15
+
+### Les sources cochées du livre de famille : Analecta Hibernica enregistré, le manuscrit Graves retrouvé
+
+Découverte, Correction, Source · Fichiers : EXIL.md §3.8 et §3.15, SOURCES.md, notes/2026-10-12-demandes-copies.md (n° 7), fouille/rapports/2026-12-15-S-graves-2181.md
+
+- Engue envoie la photo de la p. 558 du livre des oncles, avec les sources à retrouver marquées d'une croix.
+- [FAIT] Le manuscrit Graves est le [MS 2181 de la National Library of Ireland](https://catalogue.nli.ie/Record/MS_UR_035778), un volume de transcriptions d'inquisitions et d'actes du comté de Kilkenny (XVIe et XVIIe siècles). Il n'est pas numérisé. Le récapitulatif du père portait « 2081 » : c'est pourquoi il restait introuvable. C'est le même volume que pour l'acte de 1695 sur James.
+- [FAIT] *Analecta Hibernica* n° 22 relu sur l'image : Anthony, Geoffrey de Newtown et James à la p. 42, Geoffrey de Dysart à la p. 43, Patrick de Tullaghane à la p. 44, Michael à la p. 102. Pages enregistrées dans « Pièces jointes ».
+- [FAIT] Le « n° 23, p. 43 » du livre est une coquille pour le n° 22 : le n° 23 est de 1966 et sa p. 43 traite du comte de Desmond. [FAIT NÉGATIF] La liste des proscrits de 1641-1647 publiée dans ce n° 23 ne nomme aucun St Leger.
+- [À VÉRIFIER] La note 11 renvoie à une pièce de famille : la copie de l'acte de 1696 contre Anthony, certifiée en 1907 à Dublin.
+
+> [!NOTE]
+> Le contenu du MS 2181 n'est pas lu : la demande de copie est rédigée, pas envoyée. La copie de 1907 est la pièce à photographier en priorité, car l'original est détruit ou illisible depuis 1922.

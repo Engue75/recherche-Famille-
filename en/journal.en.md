@@ -1066,3 +1066,18 @@ New document, Update · Files: arbre/gravure.py, arbre/arbre.html, arbre/Arbre-S
 
 > [!NOTE]
 > The engraving no longer tells a link proved by a record from a link handed down by the family: both are branches. The distinction remains in the detailed plates.
+
+## 2026-12-15
+
+### The sources ticked in the family book: Analecta Hibernica saved, the Graves manuscript found
+
+Discovery, Correction, Source · Files: EXIL.md §3.8 and §3.15, SOURCES.md, notes/2026-10-12-demandes-copies.md (no. 7), fouille/rapports/2026-12-15-S-graves-2181.md
+
+- Engue sends a photo of p. 558 of the uncles' book, with the sources to be found marked with a cross.
+- [FACT] The Graves manuscript is [MS 2181 at the National Library of Ireland](https://catalogue.nli.ie/Record/MS_UR_035778), a volume of transcripts of inquisitions and records of Co. Kilkenny (16th and 17th centuries). It is not digitised. The father's summary read "2081", which is why it could not be found. It is the same volume as for the 1695 document on James.
+- [FACT] *Analecta Hibernica* no. 22 checked on the image: Anthony, Geoffrey of Newtown and James on p. 42, Geoffrey of Dysart on p. 43, Patrick of Tullaghane on p. 44, Michael on p. 102. Pages saved in "Pièces jointes".
+- [FACT] The book's "no. 23, p. 43" is a slip for no. 22: no. 23 dates from 1966 and its p. 43 is about the Earl of Desmond. [FAIT NÉGATIF] The list of outlaws of 1641-1647 published in no. 23 names no St Leger.
+- [TO BE VERIFIED] Note 11 refers to a family paper: the copy of the 1696 proceedings against Anthony, certified in Dublin in 1907.
+
+> [!NOTE]
+> The content of MS 2181 has not been read: the copy request is written, not sent. The 1907 copy is the first item to photograph, since the original has been destroyed or unreadable since 1922.

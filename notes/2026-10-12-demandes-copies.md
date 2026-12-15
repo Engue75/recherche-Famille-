@@ -1,6 +1,6 @@
 # Demandes de copies et de recherches — 12 octobre 2026
 
-Six demandes, prêtes à envoyer. Remplacer les crochets [ ] par les coordonnées de l'expéditeur. Aucune n'est partie : elles attendent l'accord d'Engue ou du père (la n° 1 est déjà approuvée par le père le 11 octobre).
+Sept demandes, prêtes à envoyer (la n° 7 ajoutée le 15 décembre 2026). Remplacer les crochets [ ] par les coordonnées de l'expéditeur. Aucune n'est partie : elles attendent l'accord d'Engue ou du père (la n° 1 est déjà approuvée par le père le 11 octobre).
 
 Adresses et procédures relevées en ligne le 12 octobre 2026. Celles marquées [À VÉRIFIER] viennent d'un aperçu de moteur de recherche ou d'une page protégée contre les robots : les confirmer avant l'envoi.
 
@@ -133,3 +133,29 @@ Adresses et procédures relevées en ligne le 12 octobre 2026. Celles marquées 
 > Je vous remercie de votre aide.
 >
 > [Nom] · [Adresse] · [E-mail]
+
+---
+
+## 7. National Library of Ireland — le volume de transcriptions de Graves (MS 2181)
+
+**Par où** : même formulaire que la n° 1, « Copy Enquiry Form », <https://www.nli.ie/collections/using-our-collections/copying-services> (tarifs relus le 15 décembre 2026 : 1 € la page en PDF, 25 € l'image haute définition ; devis par courriel avant tout paiement, envoi sous dix jours ouvrés). Les demandes n° 1 et n° 7 peuvent partir ensemble.
+
+**Champs** : Copy format « Digital document (PDF, electronic download) » ; Title « A volume of tracts, transcripts and translations of inquisitions and other official documents relating to Co. Kilkenny… » ; Author « Graves, Rev. James » ; Call Number « MS 2181 » ; Page numbers « pages naming St. Leger (see additional information) ».
+
+> Subject: Copy request — MS 2181 (Rev. James Graves, transcripts of Co. Kilkenny inquisitions)
+>
+> Dear Sir or Madam,
+>
+> For private family-history research, I would like to order copies from MS 2181, "A volume of tracts, transcripts and translations of inquisitions and other official documents relating to Co. Kilkenny in the 16th and 17th centuries, made by the Rev. J. G. Graves, 185-." (record MS_UR_035778).
+>
+> A family history cites this volume for the outlawry for high treason of Anthony St. Leger of the city of Kilkenny (21 April 1691), and for a document of 1695 concerning James St. Leger, son of Geoffrey, of Newtown. I am looking for every page naming the St. Leger family (also written St. Leidger, Sentleger, Sallinger), of Tullaghanbrogue, Dysart, Newtown, Fennerstown, Ballyfennon or the city of Kilkenny.
+>
+> Could you please tell me:
+> 1. whether the volume has an index or table of contents, and if so send me a quotation for a copy of it;
+> 2. how many pages the volume has, and the cost of a PDF scan of the pages naming St. Leger or, if they cannot be identified, of the whole volume;
+> 3. whether a microfilm of MS 2181 exists.
+>
+> The copies are for personal research only and will not be published without your permission.
+>
+> Kind regards,
+> [Name] · [Postal address] · [Email]
