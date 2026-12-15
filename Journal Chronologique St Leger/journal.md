@@ -1172,3 +1172,15 @@ Découverte · Fichiers : EXIL.md §3.20, fouille/rapports/2026-12-15-W, fouille
 
 > [!NOTE]
 > Le *Four Brothers* montre qu'un civil tentait encore la traversée sur un navire marchand en juin 1695. Ce n'est pas une preuve pour les orphelins. Waterford, port naturel de Kilkenny, mérite la suite de la recherche.
+
+### Les orphelins sur un navire d'échange de prisonniers ? Le trajet existe, pas la preuve
+
+Découverte, Correction · Fichiers : fouille/rapports/2026-12-15-X-prisonniers-kinsale-1696.md, EXIL.md §3.21 et §3.17, notes/2026-12-15-archives-de-kew.md (rapport n° 26)
+
+- [FAIT, OCR] En mai 1694, le *Betty*, capitaine Francis Purchase, doit porter à Saint-Malo des prisonniers français pris en Angleterre ou en Irlande ([CSPD 1694-95](https://archive.org/details/calendarofstatep05grea_0)). [FAIT, notice] Il revient de Saint-Malo à Plymouth le 25 avril 1696 avec 110 prisonniers rendus ([ADM 106/491/328](https://discovery.nationalarchives.gov.uk/details/r/C9430864)).
+- [FAIT, OCR] Le 11 février 1696, l'épouse et les deux enfants d'un prisonnier de Londres sont autorisés à monter sur le prochain navire. [FAIT NÉGATIF] Aucun enfant seul, aucun nom de Kilkenny.
+- [FAIT, notice] Objection : en février 1695, des prisonniers de Kinsale devaient partir pour Bristol ([ADM 106/471/198](https://discovery.nationalarchives.gov.uk/details/r/C16378077)).
+- Correction : le rapport n° 26 affirmait que le *Betty* allait chercher les prisonniers de Kinsale ; la notice dit « there », qui peut aussi désigner Falmouth.
+
+> [!NOTE]
+> [HYPOTHÈSE] Trajet possible, rien ne met les orphelins à bord. Reste à lire : l'amirauté de Saint-Malo, de fin février à début mai 1696 (9 B 462).

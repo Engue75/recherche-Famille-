@@ -7,7 +7,7 @@ Voici l'inventaire des pièces des archives nationales britanniques, à Kew (Lon
 - **1 492 pièces recensées**, dont 1 100 à Kew et 392 dans d'autres dépôts que le même catalogue signale. Le tableau Excel joint les donne toutes, avec leur lien.
 - **« John St Leger of Lisle »** : une liste anglaise de prisonniers du 14 juin 1746 rattache le prisonnier de Culloden à Lille. C'est là que Jean-Bertin est né en 1724. [FAIT, notice ; identité : HYPOTHÈSE forte]
 - **« Edward St. Leger of Tulleghabroeg »** est l'un des responsables de l'ordre (*constables*) de la baronnie de Shillelogher, le 28 juin 1608. [FAIT, calendrier]
-- **Février 1696 : un navire part chercher les prisonniers français de Kinsale**, où ils sont 500. C'est la période exacte du départ des orphelins. [FAIT, notice ; lien avec eux : HYPOTHÈSE]
+- **Février 1696 : 500 prisonniers français sont à Kinsale**, et un navire d'échange, le *Betty*, est en route pour ce port. C'est la période supposée du départ des orphelins. [FAIT, notices ; lien avec eux : HYPOTHÈSE]
 - **Aucun St Leger de Kilkenny** n'apparaît dans les notices de 1689 à 1700. Cela ne prouve pas leur absence : plusieurs séries essentielles ne sont décrites que par volume.
 
 | Pays | À Kew | Autres dépôts |
@@ -37,7 +37,9 @@ Voici l'inventaire des pièces des archives nationales britanniques, à Kew (Lon
 
 - **8 février 1696** ([ADM 106/486/272](https://discovery.nationalarchives.gov.uk/details/r/C9428904)) : le transport *Betty* relâche à Falmouth, en route pour Kinsale, « to carry off what French prisoners are there ». [FAIT, notice]
 - **11 février 1696** ([ADM 106/497/11](https://discovery.nationalarchives.gov.uk/details/r/C9426515)) : « There are 500 French prisoners here » ; les officiers circulent dans les rues et la campagne de Kinsale. [FAIT, notice]
-- **Ce que cela ouvre.** Des prisonniers libérés rentraient en France au moment même où les orphelins partaient. En 1692, des enfants avaient déjà suivi un tel convoi. [HYPOTHÈSE pour les orphelins] La destination du *Betty* n'est pas dite.
+- **Le mot « there » est ambigu** : il peut désigner Kinsale, plus probable, ou Falmouth. [HYPOTHÈSE forte pour Kinsale]
+- **Le *Betty* fait le trajet de Saint-Malo.** En mai 1694, il est chargé d'y porter des prisonniers pris en Angleterre ou en Irlande. [FAIT, calendrier] Le 25 avril 1696, il en revient à Plymouth avec 110 prisonniers rendus ([ADM 106/491/328](https://discovery.nationalarchives.gov.uk/details/r/C9430864)). [FAIT, notice]
+- **Ce que cela vaut pour les orphelins.** Le trajet est possible. Des familles de prisonniers montaient à bord, avec une autorisation à leur nom. Aucun enfant seul et aucun nom de Kilkenny n'a été trouvé. [HYPOTHÈSE pour les orphelins] En février 1695, d'autres prisonniers de Kinsale devaient partir vers Bristol, en Angleterre ([ADM 106/471/198](https://discovery.nationalarchives.gov.uk/details/r/C16378077)). [FAIT, notice]
 - **11 juin 1696, la lettre de Kinsale** ([ADM 106/497/29](https://discovery.nationalarchives.gov.uk/details/r/C9426533)) : 24 corsaires sur la côte, amis des Irlandais de l'Ouest, qui « land men and pillage the country ». [FAIT, notice]
 - **17 décembre 1696** ([ADM 106/507/182](https://discovery.nationalarchives.gov.uk/details/r/C16605117)) : un « Captain Sellinger » est cité dans le rapport sur le naufrage du *Hastings*, près de Waterford. Rien ne dit qui il est. [FAIT, notice]
 

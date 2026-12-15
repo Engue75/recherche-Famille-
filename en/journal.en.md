@@ -1162,3 +1162,15 @@ Discovery · Files: EXIL.md §3.20, fouille/rapports/2026-12-15-W, fouille/RESEA
 
 > [!NOTE]
 > The *Four Brothers* shows that a civilian was still attempting the crossing on a merchant ship in June 1695. It proves nothing about the orphans. Waterford, the natural port for Kilkenny, is worth pursuing.
+
+### The orphans on a prisoner-exchange ship? The route existed, the proof does not
+
+Discovery, Correction · Files: fouille/rapports/2026-12-15-X-prisonniers-kinsale-1696.md, EXIL.md §3.21 and §3.17, notes/2026-12-15-archives-de-kew.md (report no. 26)
+
+- [FACT, OCR] In May 1694 the *Betty*, commander Francis Purchase, is to carry French prisoners from the gaols of England or Ireland to Saint-Malo ([CSPD 1694-95](https://archive.org/details/calendarofstatep05grea_0)). [FACT, catalogue entry] She returns from Saint-Malo to Plymouth on 25 April 1696 with 110 released prisoners ([ADM 106/491/328](https://discovery.nationalarchives.gov.uk/details/r/C9430864)).
+- [FACT, OCR] On 11 February 1696 the wife and two children of a prisoner in London are allowed to embark in the next transport. [NEGATIVE FACT] No child travelling alone, no Kilkenny name.
+- [FACT, catalogue entry] Objection: in February 1695 prisoners from Kinsale were to leave for Bristol ([ADM 106/471/198](https://discovery.nationalarchives.gov.uk/details/r/C16378077)).
+- Correction: report no. 26 stated that the *Betty* was going to fetch the Kinsale prisoners; the entry says "there", which may also mean Falmouth.
+
+> [!NOTE]
+> [HYPOTHESIS] A possible route, but nothing puts the orphans on board. Still to be read: the Saint-Malo admiralty register, late February to early May 1696 (9 B 462).

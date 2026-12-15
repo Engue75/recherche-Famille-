@@ -400,3 +400,12 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Procédure | Kew « Our fees », « Record copying terms », « Ordering documents » | pages lues ; pages « help-with-your-research » en HTTP 500 | 2026-12-15 | W §7 |
 | Biographie | DNB Bernard Connor (Wikisource, résumé), RCPI, Kelly et Clark 2010, Brockliss et Ferté 1987 | résumés de recherche web ; livres en prêt | 2026-12-15 | W §3.4 |
 | **bloqué** | AD17 (Anubis), FranceArchives, thèse Tromeur (embargo 2029), Maynooth, History Ireland, Thorpe 2007 (Turnstile), Cullen, Marples (OAPEN), *London Gazette* (maintenance 503) | — | 2026-12-15 | W §8.2 |
+
+## Chantier X : navires d'échange de prisonniers, Kinsale 1696 (2026-12-15)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Catalogue | Kew ADM 106, oct. 1695 - juill. 1696 : 1 177 notices filtrées (Betty, prisoners, Kinsale, Falmouth, Plymouth, Bristol, embargo) | notices | 2026-12-15 | X §2.1, §4 |
+| Papiers d'État | CSPD 1694-95, juill.-déc. 1695, 1696 : prisoners, exchange, pass, children, embargo | contexte, OCR | 2026-12-15 | X §2 |
+| Trésor | Calendar of Treasury Books vol. 10-11 (BHO, pages choisies) | mots, aucun navire nommé | 2026-12-15 | X §2.2 |
+| Journaux | Dangeau t. V, Sourches t. V, janv.-juin 1696 | mots, OCR, rien sur les échanges | 2026-12-15 | X §2.5 |
