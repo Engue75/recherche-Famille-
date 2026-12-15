@@ -1115,3 +1115,15 @@ Découverte, Correction, Piste · Fichiers : EXIL.md §3.16, SOURCES.md, notes/2
 
 > [!NOTE]
 > La demande de copie du MS 2181 reste justifiée. St Kieran's College garde aussi des papiers de Graves : la question est ajoutée au courrier prévu. Aucun courrier n'est parti.
+
+### Inventaire des archives de Kew : 1 492 pièces ; « John St Leger of Lisle » (1746) ; « Edward St. Leger of Tulleghabroeg » (1608)
+
+Découverte, Nouveau document, Correction · Fichiers : notes/2026-12-15-archives-de-kew.md, notes/Rapport-26-Archives-de-Kew.pdf, data/kew-inventaire.csv, fouille/rapports/2026-12-15-S-kew-inventaire.md, EXIL.md §3.17 et §3.13, HISTOIRE.md
+
+- [FAIT, notice] Prisonniers du *Winchelsea*, 14 juin 1746 : « John St Leger of Lisle » ([SP 36/84/1/100](https://discovery.nationalarchives.gov.uk/details/r/C15669866)). [HYPOTHÈSE forte] Jean-Bertin, né à Lille.
+- [FAIT, calendrier] 28 juin 1608 : « Edward St. Leger of Tulleghabroeg », constable de la baronnie de Shillelogher ([papiers Carew](https://discovery.nationalarchives.gov.uk/details/r/fd9b19db-1be2-45f6-b5c4-248a298e000e)). [HYPOTHÈSE forte] Edmund.
+- [FAIT, notices] Février 1696 : 500 prisonniers français à Kinsale, et le transport *Betty* qui vient les chercher. 1714 : un jeune du comté de Kilkenny embarqué pour Le Havre et le régiment de Lee.
+- Correction : la base de Glasgow (Mathieu tué à Culloden) était au dossier depuis le 9 octobre ; l'entrée du 8 décembre la donnait à tort pour nouvelle.
+
+> [!NOTE]
+> Un catalogue résume les pièces : copies à demander à Kew, d'abord SP 36/92/2/61 (lieu de naissance, brevets). SP 63, SP 44 et SP 78 ne sont décrits que par volume pour 1695-1697.

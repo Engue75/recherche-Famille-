@@ -354,3 +354,10 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Généalogies en ligne | Pattou (Saint-Leger.pdf) | OCR ; pas de source pour 1695 | 2026-12-15 | T |
 | Catalogues d'archives | Directory of Irish Archives (St Kieran's), Discovery TNA (RCB MS 581, PRONI Ossory) | extraits ; livre en prêt | 2026-12-15 | T |
 | VRT, NLI Sources/Catalogue, RIA, TARA, 1641.tcd.ie | | **bloqués** (API muette, Cloudflare, reCAPTCHA) | 2026-12-15 | T |
+
+## Catalogue de Kew (chantier S, 2026-12-15)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Catalogue | Discovery (API `search/records` et `records/v1/details`, sans clé) : 21 graphies du nom, 1200-1800 ; ports, corsaires, prisonniers 1689-1700 ; Jacobites ; 1745-1747 | **notices** seulement ; « Sellinger » flou lu en partie | 2026-12-15 | S ; `data/kew-inventaire.csv` |
+| Limite | SP 63, SP 44, SP 78, HCA 13, WO 71 : décrits par volume pour 1695-1697 ; champ `digitised` relevé jusqu'au code 202 (défi), arrêt | non lu | 2026-12-15 | S §5 |
