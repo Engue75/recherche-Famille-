@@ -1140,3 +1140,13 @@ Découverte, Nouveau document, Correction · Fichiers : EXIL.md §3.18 (et §3.5
 
 > [!NOTE]
 > Le dossier ne tranche pas « George ou Geoffry » : il part de Geoffroy de Newtown et ne nomme ni George ni Tullaghanbrogue. Piste principale : les originaux retenus à Dublin en 1783.
+
+### Rapport n° 27 pour le père : le dossier irlandais de d'Hozier
+
+Nouveau document · Fichiers : notes/2026-12-15-dossier-dhozier.md, notes/Rapport-27-Dossier-d-Hozier.pdf, EXIL.md §3.18
+
+- Le dossier 4640 expliqué en six pages, avec sept extraits des pièces : la fiche « Famille Irlandaise », l'arrêt de 1783, les deux lettres de Jean-Bertin et la généalogie de Dublin traduite.
+- Trois questions au père : la famille a-t-elle l'original anglais de Hawkins, rendu en mai 1784 ? La lettre de Dublin du 26 février 1783 ? Que savent les oncles d'Edmond, médecin ?
+
+> [!NOTE]
+> Images publiées avec la mention demandée par Gallica (usage non commercial). Le rapport est sur le Bureau, pas encore envoyé.

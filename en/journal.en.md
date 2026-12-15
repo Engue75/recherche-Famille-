@@ -1130,3 +1130,13 @@ Discovery, New document, Correction · Files: EXIL.md §3.18 (and §3.5, §3.6, 
 
 > [!NOTE]
 > The file does not settle "George or Geoffry": it starts from Geoffroy of Newtown and names neither George nor Tullaghanbrogue. Main lead: the originals kept in Dublin in 1783.
+
+### Report no. 27 for Engue's father: d'Hozier's Irish file
+
+New document · Files: notes/2026-12-15-dossier-dhozier.md, notes/Rapport-27-Dossier-d-Hozier.pdf (in French), EXIL.md §3.18
+
+- File 4640 explained in six pages, with seven extracts: the "Famille Irlandaise" slip, the decree of 1783, Jean-Bertin's two letters and the translated Dublin pedigree.
+- Three questions for Engue's father: does the family hold Hawkins's English original, returned in May 1784? The Dublin letter of 26 February 1783? What do the uncles know of Edmond, the physician?
+
+> [!NOTE]
+> Images published with the credit Gallica requires (non-commercial use). The report is on the Desktop, not yet sent.
