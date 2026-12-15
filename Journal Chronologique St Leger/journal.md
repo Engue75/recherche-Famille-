@@ -1211,3 +1211,15 @@ Découverte, Correction · Fichiers : EXIL.md §3.22 (et §3.0, §3.18), SOURCES
 
 > [!NOTE]
 > [HYPOTHÈSE forte] Edmond est le médecin que Jean-Bertin accuse en 1784. Or la lettre dit sa famille « étrangère », quand les papiers de famille en font un cousin : la parenté avec la branche de Mayo reste à prouver. À demander : GO MS 353 à Dublin, et W 308, dossier 401, aux Archives nationales.
+
+### Rapport n° 28 pour le père : les papiers de Dublin et Edmond le médecin
+
+Nouveau document, Découverte · Fichiers : notes/2026-12-15-dublin-et-edmond.md, EXIL.md §3.22
+
+- Six pages : les papiers gardés par Hawkins, l'arbre au crayon d'Aughrim, la vie d'Edmond comparée aux papiers de famille, son fils Jean-Edmond, et la fin de l'arrêt de 1783 absente du rapport n° 27.
+- [FAIT] Tabago : le 17 février 1791, l'Assemblée blanchit Edmond et [le rétablit dans ses places](https://archive.org/details/rimpressiondela18univgoog/page/n439/mode/1up).
+- [FAIT] À la Conciergerie, « M. de Saint-Léger, l'Américain » boit le reste du verre d'eau de Marie-Antoinette, selon la servante [Rosalie Lamorlière](https://archive.org/details/marieantoinette02campgoog/page/n213/mode/1up).
+- Deux questions au père : d'où vient le rattachement d'Edmond au comté de Mayo ? Les notes de ses rencontres avec Jean-Bertin sont-elles datées ?
+
+> [!NOTE]
+> Le PDF contient une page de la National Library of Ireland et un acte des Archives nationales : il reste sur le Bureau, hors du dépôt public. Pas encore envoyé.

@@ -1201,3 +1201,15 @@ Discovery, Correction · Files: EXIL.md §3.22 (and §3.0, §3.18), SOURCES.md, 
 
 > [!NOTE]
 > [STRONG HYPOTHESIS] Edmond is the physician Jean-Bertin accuses in 1784. But the letter calls his family "étrangère" (unrelated), while the family papers make him a cousin: the kinship with the Mayo branch remains to be proved. To be requested: GO MS 353 in Dublin, and W 308, file 401, at the Archives nationales.
+
+### Report no. 28 to the father: the Dublin papers and Edmond the physician
+
+New document, Discovery · Files: notes/2026-12-15-dublin-et-edmond.md, EXIL.md §3.22
+
+- Six pages: the papers kept by Hawkins, the pencil tree of Aughrim, Edmond's life compared with the family papers, his son Jean-Edmond, and the end of the 1783 decree missing from report no. 27.
+- [FACT] Tobago: on 17 February 1791 the Assembly clears Edmond and [restores him to his posts](https://archive.org/details/rimpressiondela18univgoog/page/n439/mode/1up).
+- [FACT] At the Conciergerie, "M. de Saint-Léger, l'Américain" drinks what was left in Marie-Antoinette's glass of water, according to the servant [Rosalie Lamorlière](https://archive.org/details/marieantoinette02campgoog/page/n213/mode/1up).
+- Two questions to the father: where does Edmond's link to County Mayo come from? Are the notes of his meetings with Jean-Bertin dated?
+
+> [!NOTE]
+> The PDF contains a page from the National Library of Ireland and a record from the Archives nationales: it stays on the Desktop, outside the public repository. Not sent yet.

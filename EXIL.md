@@ -532,7 +532,7 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 
 ### 3.22 Les papiers restés à Dublin, et Edmond le médecin (2026-12-15)
 
-*Fouilles : `fouille/rapports/2026-12-15-X0` (catalogue NLI et GO MS 165), `X1` (Dublin), `X2` (le médecin), `X3` (originaux en France). Passages décisifs relus sur l'image.*
+*Document : `notes/2026-12-15-dublin-et-edmond.md` (rapport n° 28). Fouilles : `fouille/rapports/2026-12-15-X0` (catalogue NLI et GO MS 165), `X1` (Dublin), `X2` (le médecin), `X3` (originaux en France). Passages décisifs relus sur l'image.*
 
 **Les papiers gardés par Hawkins en 1783**
 
@@ -558,6 +558,8 @@ La famille la juge peut-être insoluble : comment Antoine et Mathieu, orphelins,
 **Edmond St Leger, médecin**
 
 - **[FAIT] Il a existé, tel que la famille le décrit.** « Saint-Léger (Edmond), médecin et commissaire civil [...] pour Saint-Domingue en 1791 et commandant général à Tabago », détenu à la Conciergerie, acquitté le 19 nivôse an II, 8 janvier 1794 ([Campardon, p. 192](https://archive.org/details/marieantoinette02campgoog/page/n213/mode/1up) ; [Wallon, p. 534](https://archive.org/details/histoiredutribu00unkngoog/page/n546/mode/1up)). Dossier à lire : AN, W 308, n° 401.
+- **[FAIT, relu sur l'image] Tabago, 1790-1791.** « Interprète du roi et médecin », il ramène en France des soldats révoltés ; le commandant Jobal le destitue. Le 17 février 1791, l'Assemblée décrète qu'« il n'y a pas lieu à inculpation contre M. Edmond Saint-Léger, commandant de la garde nationale de Tabago », et le réintègre ([*Moniteur*, t. VII, p. 413-414](https://archive.org/details/rimpressiondela18univgoog/page/n439/mode/1up)). C'est l'accusation de « troubles à l'Ile de Tobago » des papiers de famille.
+- **[FAIT] L'anecdote de la Conciergerie** vient de Rosalie Lamorlière, servante de Marie-Antoinette : « M. de Saint-Léger, l'Américain » boit le reste du verre d'eau de la Reine (Campardon, p. 192). **[HYPOTHÈSE]** C'est la « jolie anecdote » des papiers de famille.
 - **[FAIT] Il est irlandais**, a 41 ans au procès et a étudié au collège irlandais ([Swords, p. 90](https://archive.org/details/greencockadeiris0000swor/mode/2up?q=%22Saint+Leger%22)). Né vers 1752 ; la famille dit 1750.
 - **[FAIT] Un Edmond St Leger « gentilhomme » est père à Paris en 1780.** Jean-Edmond, fils d'Edmond et de Julie-Magdeleine Rousseau, est baptisé à Saint-Séverin le 14 août 1780 ([Léonore, LH//2437/61](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/335425)). L'acte ne dit le père ni médecin, ni irlandais.
 - **[FAIT] Jean-Edmond** sert dans la Légion irlandaise (sous-lieutenant en décembre 1803, capitaine en 1808), puis au 3<sup>e</sup> régiment étranger. Il meurt à Paris le 18 juin 1834, chef de bataillon en retraite ; son oncle Rousseau est « seul et unique héritier ». Les dates de la famille (1780-1834) sont exactes.

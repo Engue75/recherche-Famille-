@@ -125,3 +125,8 @@ Conséquences :
 **[HYPOTHÈSE forte]** Le médecin visé par Jean-Bertin le 1er février 1784 est Edmond : irlandais, médecin, père d'un enfant baptisé à Paris en 1780, qualifié de gentilhomme. Geille de Saint-Léger, installé depuis 1751 et d'une famille parisienne, reste possible mais convient moins. Manque : une pièce qui place Edmond, médecin, à Paris en 1783-1784.
 
 **Contradiction à garder** : les papiers de famille disent que Jean-Bertin rencontra plusieurs fois son « cousin Edmond ». Sa lettre, elle, dit la famille du médecin « étrangère » à la sienne. Si c'est le même homme, la parenté avec la branche de Mayo n'est pas établie.
+
+### E. Compléments (rapport n° 28)
+
+- **[FAIT, relu sur l'image]** *Réimpression de l'ancien Moniteur*, t. VII, p. 413-414 ([vues 438](https://archive.org/details/rimpressiondela18univgoog/page/n438/mode/1up)-[439](https://archive.org/details/rimpressiondela18univgoog/page/n439/mode/1up)) : discours d'Arthur Dillon et décret du 17 février 1791 en faveur d'Edmond.
+- **Correction** : le récit du verre d'eau (Campardon p. 192) est la déclaration de **Rosalie Lamorlière**, servante à la Conciergerie, et non celle d'un « garçon de la Reine » (§2.2).
