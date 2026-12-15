@@ -39,7 +39,7 @@ Livre en prêt : <https://archive.org/details/guidetogenealogi0000unse_w1g9>. Fr
 
 ### 2.3 La collection Betham à la British Library [FAIT, OCR]
 
-*Catalogue of Additions to the Manuscripts in the British Museum 1854-1860* ([archive.org](https://archive.org/details/catalogueofadditionsmssbritish1875) ; pages imprimées 8 et 890-892 ; image non relue) :
+*Catalogue of Additions to the Manuscripts in the British Museum 1854-1860* ([archive.org](https://archive.org/details/catalogueofadditionsmssbritish1875) ; pages imprimées 8 et 890-892 ; **p. 891 relue sur l'image** : [vue 906](https://archive.org/details/catalogueofadditionsmssbritish1875/page/n906/mode/1up), qui porte la lettre de Dale à William Hawkins du 3 mars 1713 ; le reste (p. 890 et 892, dont Add 23,711) en OCR seulement) :
 
 - « The following Nos. 19,828-19,865 formerly belonged to Sir William Betham, Ulster King at Arms » (p. 8 ; surtout des copies de Betham, rien sur l'Office de Hawkins).
 - « The following Nos. 23,683-23,711, belonged to Sir William Betham, Ulster King of Arms. See another Collection of his MSS.: Add. 19,828-19,867. » Contenu : « Chaos » (4 vol., Add 23,684-23,687, avec des lettres originales de 1798-1809) ; pedigrees (23,688-23,689 ; au vol. II, f. 40 : « Rob[ert] Dale [Suffolk Herald] to William Hawkins, Ulster King of Arms; College of Arms, London, 3 Mar. 1713 », donc le père, pas notre Hawkins) ; collections de Lodge (23,693-23,710) ; **23,711 : « Entry-book of fees on patents and creations, presentations, translations, inventions, warrants and pardons, 1752-1783; with indexes. Large Folio »**.
