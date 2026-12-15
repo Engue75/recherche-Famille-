@@ -1081,3 +1081,15 @@ Discovery, Correction, Source · Files: EXIL.md §3.8 and §3.15, SOURCES.md, no
 
 > [!NOTE]
 > The content of MS 2181 has not been read: the copy request is written, not sent. The 1907 copy is the first item to photograph, since the original has been destroyed or unreadable since 1922.
+
+### Beyond the Graves manuscript: nine printed inquisitions never opened before
+
+Discovery, Source · Files: HISTOIRE.md §4.3 bis, EXIL.md §3.16, SOURCES.md
+
+- At Engue's request, the content of MS 2181 is being sought elsewhere before a copy is ordered. First place: the [official collection of chancery inquisitions](https://archive.org/details/india.history.resource.77918), printed in 1826.
+- [FAIT NÉGATIF] Its five Kilkenny inquisitions later than 1691 (1692-1698) name no St Leger: neither the 1695 document on James nor the 1696 one on Anthony is there.
+- [FACT] Nine inquisitions from 1622 to 1640 name St Legers and had never been opened. In them Edmund of Tullaghanbrogue holds in trust, in 1606, the property of a Fitz-Gerald of Brownsford; Patrick of Kilkenny, in 1599, that of the Earl of Ormond; John of Kilkenny, in 1603, that of Edward Rothe.
+- [FACT] A family new to this research: William and Ellen Blansfield, their son Thomas of "Cloghela", who died in 1627, and his son William, still a child.
+
+> [!NOTE]
+> Every St Leger entry in the Kilkenny indexes of this collection has now been read. It covers chancery only: the outlawries, tried elsewhere, are not in it. The search of the journals and of other copies is under way.

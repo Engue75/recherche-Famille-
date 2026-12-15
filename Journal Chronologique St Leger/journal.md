@@ -1091,3 +1091,15 @@ Découverte, Correction, Source · Fichiers : EXIL.md §3.8 et §3.15, SOURCES.m
 
 > [!NOTE]
 > Le contenu du MS 2181 n'est pas lu : la demande de copie est rédigée, pas envoyée. La copie de 1907 est la pièce à photographier en priorité, car l'original est détruit ou illisible depuis 1922.
+
+### Ailleurs que le manuscrit Graves : neuf enquêtes imprimées jamais ouvertes
+
+Découverte, Source · Fichiers : HISTOIRE.md §4.3 bis, EXIL.md §3.16, SOURCES.md
+
+- À la demande d'Engue, on cherche ailleurs le contenu du MS 2181 avant de commander une copie. Premier endroit : le [recueil officiel des enquêtes de chancellerie](https://archive.org/details/india.history.resource.77918), imprimé en 1826.
+- [FAIT NÉGATIF] Ses cinq enquêtes de Kilkenny postérieures à 1691 (1692-1698) ne nomment aucun St Leger : ni l'acte de 1695 sur James, ni celui de 1696 sur Anthony.
+- [FAIT] Neuf enquêtes de 1622 à 1640 nomment des St Leger et n'avaient jamais été ouvertes. Edmund de Tullaghanbrogue y garde en 1606 les biens d'un Fitz-Gerald de Brownsford ; Patrick de Kilkenny, en 1599, ceux du comte d'Ormond ; John de Kilkenny, en 1603, ceux d'Edward Rothe.
+- [FAIT] Une famille inconnue du dossier : William et Ellen Blansfield, leur fils Thomas de « Cloghela », mort en 1627, et son fils William, encore enfant.
+
+> [!NOTE]
+> Toutes les entrées St Leger de l'index de Kilkenny sont maintenant lues dans ce recueil. Il ne couvre que la chancellerie : les proscriptions, jugées ailleurs, n'y figurent pas. La fouille des revues et des autres copies est en cours.

@@ -348,6 +348,7 @@ Trois textes directement cités par le SMR ont été localisés avec leur identi
 → Vol. I : `archive.org/details/india.history.resource.77918` · Vol. II : `.77919`
 → les inquisitions de 1607 et 1626-7 citées dans le brief (Edmund Sentleger, « of Tullaghanbroge ») proviennent de ce répertoire.
 → la correspondance usuelle Vol. I = Lagenia (Leinster) n'a **pas** été confirmée dans les métadonnées lues cette session.
+→ Vol. I, Kilkenny : comté, inquisitions jusqu'à la vue 178 puis index ; ville, vues 200-203 puis index (lu le 2026-12-15). Texte brut utilisable pour repérer, à relire sur l'image : `77918_djvu.txt`.
 **Statut** : [FAIT existence des deux volumes / À VÉRIFIER Vol. I = Lagenia]
 
 **Calendar of Ormond Deeds** (éd. Curtis, Irish Manuscripts Commission)
