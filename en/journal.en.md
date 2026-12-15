@@ -1187,3 +1187,17 @@ Discovery, Lead · Files: EXIL.md §4, fouille/rapports/2026-12-15-Y-verre-saint
 
 > [!NOTE]
 > [HYPOTHESIS] The "15th/16th century" date looks too early: no object of this type that was read predates about 1570. Nothing links the glass to Tullaghanbrogue. To ask for: the text of the book, the label stuck on the glass, the hallmarks.
+
+### The papers left in Dublin, and Edmond the physician found
+
+Discovery, Correction · Files: EXIL.md §3.22 (and §3.0, §3.18), SOURCES.md, notes/2026-10-12-demandes-copies.md, fouille/rapports/2026-12-15-X0 to X3
+
+- [NEGATIVE FACT] No catalogue entry read at the National Library of Ireland reports Jean-Bertin's original papers. In 1811 the Office [declares only registers and rolls](https://archive.org/details/op1243096-1001/page/n72/mode/1up).
+- [FACT, catalogue entry] The Office diary for 1777 to 1799 survives: [GO MS 353](https://catalogue.nli.ie/Record/vtls000580209), not digitised. [HYPOTHESIS] It may name Jean-Bertin's papers.
+- [FACT] Facing the 1783 pedigree is a pencil tree new to this file: "John St Leger / killed at Aughrim", his sons William and Peter, then Peter "of Waterford" ([GO MS 165](https://catalogue.nli.ie/Record/vtls000530399), p. 378). [STRONG HYPOTHESIS] This is John of Johnrothstown.
+- [FACT] Edmond Saint-Léger, an Irish physician, commissioner to Saint-Domingue in 1791, held at the Conciergerie, was [acquitted on 8 January 1794](https://archive.org/details/marieantoinette02campgoog/page/n213/mode/1up).
+- [FACT] Jean-Edmond, son of Edmond, was baptised in Paris on 14 August 1780, served in the Irish Legion and died in Paris on 18 June 1834 ([Léonore database](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/335425)). The family's dates are correct.
+- Correction: the decree of 21 June 1783 also orders Jean-Bertin to be entered "sur le Catalogue des Nobles du Royaume" (in the Catalogue of the Nobles of the Kingdom), a sentence left out of the first transcription. Hawkins's English original and the letter of 26 February 1783 have not been located.
+
+> [!NOTE]
+> [STRONG HYPOTHESIS] Edmond is the physician Jean-Bertin accuses in 1784. But the letter calls his family "étrangère" (unrelated), while the family papers make him a cousin: the kinship with the Mayo branch remains to be proved. To be requested: GO MS 353 in Dublin, and W 308, file 401, at the Archives nationales.

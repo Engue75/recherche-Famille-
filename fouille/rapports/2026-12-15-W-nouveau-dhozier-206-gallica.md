@@ -37,7 +37,7 @@ Méthode : volumes ouverts dans le Chrome d'Engue, lus sur l'image par Claude, p
 
 « Papiers remis le 14 juillet 1783 à Mr d'Hozier de Sérigny pour M. de Saint-Leger nommé à une place d'élève de l'école royale militaire, par l'abbé de Callahan vicaire général du diocèse de Saint-Omer. 1° un certificat des supérieurs du Collège des Lombards pour tenir lieu de l'extrait baptistaire de l'aïeul. 2° un certificat du greffier en chef du conseil provincial d'Artois pour tenir lieu de l'acte de célébration du mariage dudit aïeul. 3° un certificat du curé de Saint-Aubert en la ville d'Arras aux mêmes fins que l'acte précédent. 4° l'extrait baptistaire du père. 5° le contrat de mariage dudit père. 6° l'extrait baptistaire de l'élève. Nota. M. l'abbé de Puységur député des états d'Artois a eu l'honneur de remettre l'arrêt du conseil du mois dernier portant reconnaissance de noblesse [...]. »
 
-Reçu, Paris, 26 mai 1784 : d'Hozier a rendu « les pièces énoncées à la page précédente et l'arrêt du Conseil [...] plus une généalogie (en anglais) de la famille noble St Leger en Irlande, certifiée à Dublin le 24 février de la même année 1783 par le roi d'armes de ce royaume ». Signé l'abbé de Fabry (lecture à vérifier), vicaire général de Saint-Omer.
+Reçu, Paris, 26 mai 1784 : d'Hozier a rendu « les pièces énoncées à la page précédente et l'arrêt du Conseil [...] plus une généalogie (en anglais) de la famille noble St Leger en Irlande, certifiée à Dublin le 24 février de la même année 1783 par le roi d'armes de ce royaume ». Signé l'abbé de Fabry, vicaire général de Saint-Omer (lecture confirmée, rapport X3).
 
 ### 2.3 Lettre de Jean-Bertin, 23 juin 1783 (f. 9-9v), à « Mon cher Prélat »
 
@@ -59,6 +59,7 @@ Copie « sur l'original en parchemin », « vu d'Hozier de Sérigny 1784 ». Pas
 - « l'aïeul du suppliant qui était officier au service du roi Jacques II souffrit de la révolution arrivée sous ce prince ; que sa famille était catholique et que son fils, père du suppliant, prit le parti de s'attacher au service de France ».
 - « son père ayant été envoyé par le feu Roi pour servir en qualité de capitaine d'artillerie dans les troupes du Prétendant, fut tué à la bataille de Culloden en Écosse, et [...] plusieurs sujets de sa famille ont été attachés au service de France ».
 - « Sa Majesté étant en son Conseil a reconnu et reconnaît le suppliant pour Noble et Gentilhomme d'ancienne extraction, le maintient dans la possession et jouissance de son ancienne noblesse ». « Signé le M<sup>al</sup> de Ségur. »
+- Fin de l'arrêt (f. 14, omise dans la première version de ce rapport) : « Veut à cet effet Sa Majesté que le Supliant soit inscrit sur le Catalogue des Nobles du Royaume et partout ailleurs où besoin sera ; et seront, s'il est nécessaire, toutes Lettres Patentes expédiées sur le présent Arrêt. » Signé le maréchal de Ségur.
 
 ### 2.6 Procès-verbal de Louis-Justin (f. 15)
 

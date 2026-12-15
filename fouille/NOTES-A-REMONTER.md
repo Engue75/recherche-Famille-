@@ -226,3 +226,17 @@ Références relevées dans les notes des historiens (ou dans les papiers de la 
 | J.-A. Page, *Beyond Venice. Glass in Venetian Style 1500-1750*, Corning, 2004, p. 262-263 ; notice Corning 51.3.280 | Fligny, lot 156 (15/09/2022), cité dans le rapport Y §2.1 | Verres à sifflet à monture d'argent, dates des verres et des montures | bloqué (Corning 403) ; livre non lu |
 | Cabinet Fligny, lot 156, « Verre à sifflet », Bacchus enfant sur un tonneau (153 000 €) | rapport Y §2.1 | Seul rapprochement de motif trouvé ; provenance Boislecomte / d'Assignies (1952) | lu ; à regarder avec les photos de l'objet de la famille |
 | Poinçons et état de la monture de l'objet de la famille (sous le plateau, sur la coupe), étiquette abricot | rapport Y §3.3, §6 | Seul moyen de dater la monture et d'écarter une copie du 19e | à demander à Engue (photos de près) |
+| **NLI, GO MS 470**, *Index of unregistered pedigrees* (398 f., POS 9217) | rapport X0 §3 | Seul index possible des papiers gardés par Hawkins en 1783 | demande de copie n° 8 prête |
+| NLI MS 8749/1-18, lettres au chevalier O'Gorman, 1768-1809 | rapport X0 §3 | Intermédiaire des Irlandais de France auprès de Dublin | à consulter (notice sans détail) |
+| AN, W 308, dossier 401 (tribunal révolutionnaire, Edmond Saint-Léger) | Campardon 1863, p. 192 | Lieu de naissance, âge, domicile : Mayo ou non | demande de copie n° 6 c) prête |
+| AN, E 2593 et E 2595 (minute de l'arrêt du 21 juin 1783) | rapport X3 §2.2 | « Catalogue des Nobles du Royaume » | demande n° 6 b) complétée |
+| GR Yb 944 (Royal Écossais), GR 1 Ye, 2 Ye, GR Yf « Saint-Leger » | rapport X3 §2.4 | Dossier d'officier de Jean-Bertin | à faire (SHD) |
+| Saint-Sauveur de Lille, baptêmes 1716-1736 : existe-t-il sur papier ? | rapport X3 §2.5 | Baptême du 15 août 1724 | à demander (Archives municipales de Lille) |
+| Tables de successions de Paris, 1861 (Jean-Jacques-Maurice) | rapport X3 §1 | Notaire, papiers de famille | à faire |
+| Papiers d'Ayrenx (abbé de Fabry), cités dans Fabry, *Historiettes*, 1919 | rapport X3 §2.6 | Original de Hawkins rendu le 26 mai 1784 | à faire (Antiquaires de la Morinie) |
+| Parkinson, *This Gilded African*, p. 60-63 ; Sciout 1898 ; Lacroix p. 444 | rapport X2 §6 | Edmond Saint-Léger à Saint-Domingue | à lire (prêt) |
+| Delaunay p. 285-286 ; *Mémoires secrets*, 1784 (Geille de Saint-Léger) | rapport X2 §2.6 | Écarter ou non le second candidat | à lire |
+| **NLI, GO MS 353**, *Diary of business done in the Ulster's Office*, 1777-1799 | Guide 1998 ; notice vtls000580209 (rapport X1) | Journal du bureau en février 1783 : envoi de Jean-Bertin, pièces, honoraires, Fitzsimon | demande de copie n° 8 prête |
+| NLI, GO MS 469 et GO MS 496 (Loose Pedigrees) | rapport X1 §2.2 | Liasse St Leger éventuelle | à faire (NLI) |
+| BL, Add MS 23,711 (honoraires, 1752-1783) | rapport X1 §2.3 | Honoraires de 1783, chance faible | à faire (BL) |
+| Phair 1972 (*Analecta Hibernica* 27) ; Lart 1921 (James Terry) ; Hayes 1941 (O'Gorman) | rapport X1 §6 | Sort des papiers Betham ; pedigrees d'exilés | à faire |

@@ -129,11 +129,13 @@ Adresses et procédures relevées en ligne le 12 octobre 2026. Celles marquées 
 >
 > Je recherche la minute ou l'enregistrement d'un arrêt du Conseil d'État du Roi daté de Versailles, le 21 juin 1783, signé du maréchal de Ségur, qui maintient dans sa noblesse Jean-François Jean-Bertin de Saint-Leger (né à Lille en 1724), capitaine retiré et chevalier de Saint-Louis, demeurant à Saint-Omer, d'origine irlandaise. L'arrêt était lié à l'admission de son fils Louis-Justin-Joseph à l'École royale militaire (nommé le 31 décembre 1780).
 >
-> Dans l'inventaire de la série E, les arrêts en commandement du département de la Guerre pour 1783 ne semblent décrits que pour juillet-décembre (E 2597). Pourriez-vous me dire s'il existe un volume pour janvier-juin 1783, et s'il existe un fichier ou un index nominatif de ces arrêts pour 1783 ?
+> Dans l'inventaire de la série E, les arrêts en commandement du département de la Guerre pour 1783 ne semblent décrits que pour juillet-décembre (E 2597). Pourriez-vous me dire s'il existe un volume pour janvier-juin 1783, et s'il existe un fichier ou un index nominatif de ces arrêts pour 1783 ? L'arrêt pourrait aussi se trouver dans les volumes E 2593 ou E 2595. Il ordonne l'inscription de l'intéressé « sur le Catalogue des Nobles du Royaume » : savez-vous où ce catalogue est conservé ?
 >
 > Je vous remercie de votre aide.
 >
 > [Nom] · [Adresse] · [E-mail]
+
+**c) Commande de reproduction (ajout du 15 décembre 2026)** : W 308, dossier 401, tribunal révolutionnaire, affaire Edmond Saint-Léger, médecin, acquitté le 19 nivôse an II (8 janvier 1794). Objet : son lieu de naissance, son âge, son domicile.
 
 ---
 
@@ -155,6 +157,31 @@ Adresses et procédures relevées en ligne le 12 octobre 2026. Celles marquées 
 > 1. whether the volume has an index or table of contents, and if so send me a quotation for a copy of it;
 > 2. how many pages the volume has, and the cost of a PDF scan of the pages naming St. Leger or, if they cannot be identified, of the whole volume;
 > 3. whether a microfilm of MS 2181 exists.
+>
+> The copies are for personal research only and will not be published without your permission.
+>
+> Kind regards,
+> [Name] · [Postal address] · [Email]
+
+---
+
+## 8. National Library of Ireland — les papiers St Leger gardés par Hawkins en 1783
+
+**Par où** : même formulaire que les n° 1 et n° 7 ; les trois demandes peuvent partir ensemble. Préparée le 15 décembre 2026, non envoyée.
+
+**Champs** : Copy format « Digital document (PDF, electronic download) » ; Title « Diary of business done in the Ulster's Office, 1777-1799 » ; Call Number « GO MS 353 » ; Page numbers « entries for January-March 1783 and April-June 1784 ». Seconde cote : « GO MS 470 », « Index of unregistered pedigrees » (microfilm POS 9217), « entries for St. Leger ».
+
+> Subject: Genealogical Office, GO MS 353 and GO MS 470 — St. Leger papers lodged in February 1783
+>
+> Dear Sir or Madam,
+>
+> For private family-history research, I am looking for papers lodged with Sir William Hawkins, Ulster King of Arms, by Captain John St. Leger of Saint-Omer, France. His pedigree and certificate, dated 24 February 1783, are registered in GO MS 165, pp. 379-380. A letter he quotes, written from the Office on 26 February 1783, says that his papers (marriage contracts, baptismal and burial certificates) would be kept in the Office.
+>
+> Could you please tell me:
+> 1. the cost of a PDF scan of the entries for January-March 1783 in GO MS 353, "Diary of business done in the Ulster's Office, 1777-1799" (record vtls000580209), and of any other entry there naming St. Leger;
+> 2. whether GO MS 470, "Index of unregistered pedigrees", has any entry for St. Leger (also St. Ledger, Sellinger), and send me a quotation for copies of the pages concerned;
+> 3. whether any collection of certificates or vouchers lodged in the Office about 1782-1784 survives, and under which call numbers;
+> 4. whether the author and date of the pencil pedigree on p. 378 of GO MS 165 ("John St Leger, killed at Aughrim") are known.
 >
 > The copies are for personal research only and will not be published without your permission.
 >

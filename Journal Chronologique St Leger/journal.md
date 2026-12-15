@@ -1197,3 +1197,17 @@ Découverte, Piste · Fichiers : EXIL.md §4, fouille/rapports/2026-12-15-Y-verr
 
 > [!NOTE]
 > [HYPOTHÈSE] La date « 15e/16e siècle » paraît trop ancienne : aucun objet de ce type lu n'est antérieur à 1570 environ. Rien ne relie le verre à Tullaghanbrogue. À demander : le texte du livre, l'étiquette collée sur le verre, les poinçons.
+
+### Les papiers restés à Dublin, et Edmond le médecin retrouvé
+
+Découverte, Correction · Fichiers : EXIL.md §3.22 (et §3.0, §3.18), SOURCES.md, notes/2026-10-12-demandes-copies.md, fouille/rapports/2026-12-15-X0 à X3
+
+- [FAIT NÉGATIF] Les originaux de Jean-Bertin ne sont signalés dans aucune notice lue à la National Library of Ireland. En 1811, l'Office [ne déclare que des registres et des rouleaux](https://archive.org/details/op1243096-1001/page/n72/mode/1up).
+- [FAIT, notice] Le journal du bureau de 1777 à 1799 existe : [GO MS 353](https://catalogue.nli.ie/Record/vtls000580209), non numérisé. [HYPOTHÈSE] Il peut nommer l'envoi de Jean-Bertin.
+- [FAIT] En face de l'arbre de 1783, un arbre au crayon inconnu du dossier : « John St Leger / killed at Aughrim », ses fils William et Peter, puis Peter « of Waterford » ([GO MS 165](https://catalogue.nli.ie/Record/vtls000530399), p. 378). [HYPOTHÈSE forte] C'est John de Johnrothstown.
+- [FAIT] Edmond Saint-Léger, médecin irlandais, commissaire à Saint-Domingue en 1791, détenu à la Conciergerie, est [acquitté le 8 janvier 1794](https://archive.org/details/marieantoinette02campgoog/page/n213/mode/1up).
+- [FAIT] Jean-Edmond, fils d'Edmond, est baptisé à Paris le 14 août 1780, sert dans la Légion irlandaise et meurt à Paris le 18 juin 1834 ([base Léonore](https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/335425)). Les dates de la famille sont exactes.
+- Correction : l'arrêt du 21 juin 1783 ordonne aussi d'inscrire Jean-Bertin « sur le Catalogue des Nobles du Royaume », phrase omise dans la première transcription. L'original anglais de Hawkins et la lettre du 26 février 1783 ne sont pas localisés.
+
+> [!NOTE]
+> [HYPOTHÈSE forte] Edmond est le médecin que Jean-Bertin accuse en 1784. Or la lettre dit sa famille « étrangère », quand les papiers de famille en font un cousin : la parenté avec la branche de Mayo reste à prouver. À demander : GO MS 353 à Dublin, et W 308, dossier 401, aux Archives nationales.

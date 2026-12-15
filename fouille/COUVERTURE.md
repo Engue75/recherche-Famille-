@@ -424,3 +424,23 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Carrigan 1905 | 4 volumes, OCR : goblet, drinking glass/cup, silver cup, Venetian, heirloom, family plate | intégral : 0 St Leger | 2026-12-15 | Y §7 |
 | **bloqué** | ATG n° 2561 (403), Corning 51.3.280 (403), British Museum WB.131 (403), Heidelberg Jones 1912 (Anubis), Gemeentemuseum La Haye (aucune réponse), Fitzwilliam (certificat), Gazette Drouot (abonnés), 925-1000.com (403), Met site (429, arrêt) | — | 2026-12-15 | Y §5 |
 | **jamais** | Europeana (clé), Boijmans, Wallace, Louvre, musées français ; JRSAI, Connoisseur, Burlington, Jackson avec « glass » ; Doneraile, Ulcombe, Annery, Newtown + glass/cup | — | — | Y §2.4, §4 |
+
+## Chantier X0-X3 : les papiers restés à Dublin en 1783, et le médecin St Leger (2026-12-15)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Archives | NLI, GO MS 165, p. 373-383 (images 380-390) | intégral, sur l'image : certificats du Bourg, St Leger, Gannan ; arbre au crayon p. 378 | 2026-12-15 | X0 §1-2 |
+| Catalogue | NLI, notices GO MS 3, 14, 16, 87, 93-96, 150, NLI MS 8749 | notices : 0 papier St Leger de 1782-1784 ; GO MS 470 à consulter | 2026-12-15 | X0 §3 |
+| Base | Léonore (Chrome), LH//2437/61, Jean-Edmond St Leger | intégral (8 vues) ; les autres Saint-Leger : liste seulement | 2026-12-15 | X2, relecture A |
+| Livres | Campardon p. 192, Wallon p. 534, Almanach royal 1784 p. 484, Swords p. 90, Byrne p. 321 | pages relues sur l'image | 2026-12-15 | X2, relecture B-C |
+| Livres | Saint-Rémy, Moniteur, Archives parlementaires (annexe du 17 fév. 1791), O'Hart, Delaunay ; Manioc (4 PDF) | nom, OCR | 2026-12-15 | X2 §2 |
+| Archives | AN, série E, inventaire FRAN_IR_055895 (EAD, 5 187 cotes) : arrêts en commandement 1783 | intégral (volumes E 2587-2616) ; pas de volume Guerre janvier-juin 1783 | 2026-12-15 | X3 §2.2 |
+| Archives | AN, FRAN_IR_056418 (sources de la Révolution, M/MM) : École militaire M 251-257/A, MM 656-683 | intégral (inventaire thématique) | 2026-12-15 | X3 §2.3 |
+| Archives | AN, Minutier central, étude LII (Mestayer), FRAN_IR_042255 : Saint-Leger de 1851 | intégral du texte de l'inventaire ; pièces non vues | 2026-12-15 | X3 §2.1 |
+| Livre | Fabry de Landas, *Historiettes* (1919, `leshistoriettesd00fabr`) ; Sicard ; Du Tems ; liste 1783 | intégral par recherche ; p. XIII relue sur l'image | 2026-12-15 | X3 §2.6 |
+| Répertoire | SHD GR Yb (2017) : Royal Écossais 944, Bulkeley 177 | contexte (index) | 2026-12-15 | X3 §2.4 |
+| Bloqué | FranceArchives, SHD, lillonum, Geneanet : défi JS ou Anubis, 403 | bloqué | 2026-12-15 | X3 §3 |
+| Archives | Office d'Ulster en 1811 (Records of Ireland, 2d Report, app. 8) | intégral, sur l'image | 2026-12-15 | X1 §2.1 |
+| Catalogues | BM Additions 1854-60 (Betham) ; Abbott, TCD 1900 ; McAnlis ; *Treble Almanack* 1786 | nom, OCR ; Guide du Genealogical Office 1998 : extraits de moteur | 2026-12-15 | X1 §2-3 |
+| Catalogue | NLI, notices GO MS 35, GO MS 353, MS UR 042991 | notices lues | 2026-12-15 | X1, relecture |
+| Bloqué | Google Books API (429), DIB (défi JS), nla.gov.au (Anubis) | bloqué | 2026-12-15 | X1 §5 |
