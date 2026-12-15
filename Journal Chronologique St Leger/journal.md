@@ -1127,3 +1127,16 @@ Découverte, Nouveau document, Correction · Fichiers : notes/2026-12-15-archive
 
 > [!NOTE]
 > Un catalogue résume les pièces : copies à demander à Kew, d'abord SP 36/92/2/61 (lieu de naissance, brevets). SP 63, SP 44 et SP 78 ne sont décrits que par volume pour 1695-1697.
+
+### BnF : le dossier irlandais de la famille est retrouvé, avec deux lettres de Jean-Bertin
+
+Découverte, Nouveau document, Correction · Fichiers : EXIL.md §3.18 (et §3.5, §3.6, §3.10), SOURCES.md, fouille/rapports/2026-12-15-W-nouveau-dhozier-206-gallica.md
+
+- [FAIT] La cote de la famille était juste : le [Nouveau d'Hozier 206, dossier 4640](https://gallica.bnf.fr/ark:/12148/btv1b10080281n/f350.item), contient « de St Leger (Famille Irlandaise) ». Le dossier du 5 octobre disait le contraire : corrigé.
+- [FAIT] L'[arrêt du 21 juin 1783](https://gallica.bnf.fr/ark:/12148/btv1b10080281n/f363.item), connu par le livre des oncles, est lu dans une archive publique : Louis XVI reconnaît Jean-Bertin « Noble et Gentilhomme d'ancienne extraction ».
+- [FAIT] Jean-Bertin écrit le [23 juin 1783](https://gallica.bnf.fr/ark:/12148/btv1b10080281n/f359.item) que ses preuves originales ont été gardées à Dublin, et le [1er février 1784](https://gallica.bnf.fr/ark:/12148/btv1b10080281n/f361.item) qu'un médecin de Paris portant son nom cherche à se rattacher à sa famille « par des moyens frauduleux ».
+- [FAIT] Il est baptisé à Saint-Sauveur de Lille le 15 août 1724. Le mariage de ses parents renvoie à la paroisse Saint-Aubert d'Arras. Louis-Justin n'entre à Rebais qu'en septembre 1783.
+- [FAIT NÉGATIF] Rien d'irlandais dans les Dossiers bleus 388 ; Pièces originales 2760 n'est pas numérisé ; Louis-Justin est absent de Geoffray. [HYPOTHÈSE] Son certificat du 16 juillet 1783 n'a pas été recopié au registre, lu par sondage.
+
+> [!NOTE]
+> Le dossier ne tranche pas « George ou Geoffry » : il part de Geoffroy de Newtown et ne nomme ni George ni Tullaghanbrogue. Piste principale : les originaux retenus à Dublin en 1783.

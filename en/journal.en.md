@@ -1117,3 +1117,16 @@ Discovery, New document, Correction · Files: notes/2026-12-15-archives-de-kew.m
 
 > [!NOTE]
 > A catalogue summarises the documents: copies to be ordered from Kew, first SP 36/92/2/61 (place of birth, commissions). SP 63, SP 44 and SP 78 are described only by volume for 1695-1697.
+
+### BnF: the family's Irish file found, with two letters by Jean-Bertin
+
+Discovery, New document, Correction · Files: EXIL.md §3.18 (and §3.5, §3.6, §3.10), SOURCES.md, fouille/rapports/2026-12-15-W-nouveau-dhozier-206-gallica.md
+
+- [FACT] The family's reference was right: [Nouveau d'Hozier 206, file 4640](https://gallica.bnf.fr/ark:/12148/btv1b10080281n/f350.item), contains "de St Leger (Famille Irlandaise)". Our note of 5 October said the opposite: corrected.
+- [FACT] The [decree of 21 June 1783](https://gallica.bnf.fr/ark:/12148/btv1b10080281n/f363.item), known from the uncles' book, has now been read in a public archive: Louis XVI recognises Jean-Bertin as "Noble et Gentilhomme d'ancienne extraction" (noble and gentleman of ancient descent).
+- [FACT] Jean-Bertin writes on [23 June 1783](https://gallica.bnf.fr/ark:/12148/btv1b10080281n/f359.item) that his original proofs were kept in Dublin, and on [1 February 1784](https://gallica.bnf.fr/ark:/12148/btv1b10080281n/f361.item) that a physician in Paris bearing his name is trying to attach himself to his family "by fraudulent means".
+- [FACT] He was baptised at Saint-Sauveur, Lille, on 15 August 1724. His parents' marriage points to the parish of Saint-Aubert, Arras. Louis-Justin entered Rebais only in September 1783.
+- [NEGATIVE FACT] Nothing Irish in Dossiers bleus 388; Pièces originales 2760 is not digitised; Louis-Justin is missing from Geoffray. [HYPOTHESIS] His certificate of 16 July 1783 was not copied into the register, which was only sampled.
+
+> [!NOTE]
+> The file does not settle "George or Geoffry": it starts from Geoffroy of Newtown and names neither George nor Tullaghanbrogue. Main lead: the originals kept in Dublin in 1783.
