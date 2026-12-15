@@ -1174,3 +1174,16 @@ Discovery, Correction · Files: fouille/rapports/2026-12-15-X-prisonniers-kinsal
 
 > [!NOTE]
 > [HYPOTHESIS] A possible route, but nothing puts the orphans on board. Still to be read: the Saint-Malo admiralty register, late February to early May 1696 (9 B 462).
+
+### "The glass of the Saint Leger family": probably a wager cup
+
+Discovery, Lead · Files: EXIL.md §4, fouille/rapports/2026-12-15-Y-verre-saint-leger.md
+
+- Engue sends a photo of a book page, figure 3: "Le verre de la Famille Saint Leger (15°/16° siècle)" (The glass of the Saint Leger family, 15th/16th century). The book is still to be identified.
+- [TO BE VERIFIED] A glass to be drained in one go, standing upside down on its rim, with a metal mount: a small figure, probably on a barrel, and a small cup above.
+- [FACT] The same motif crowns a [whistle glass from the Low Countries](https://www.fligny-haute-epoque.com/objet/verre-a-sifflet/), "first third of the 17th century", sold in Saint-Étienne in 2022: a child Bacchus astride a barrel, raising a glass. It is not the same model.
+- [FACT] Glass and mount may differ in age: on an [Antwerp glass](https://collections.vam.ac.uk/item/O4711) of about 1570, the mount "was added to the glass after 1904".
+- [NEGATIVE FACT] No mention of a St Leger glass was found, including in Carrigan's four volumes.
+
+> [!NOTE]
+> [HYPOTHESIS] The "15th/16th century" date looks too early: no object of this type that was read predates about 1570. Nothing links the glass to Tullaghanbrogue. To ask for: the text of the book, the label stuck on the glass, the hallmarks.

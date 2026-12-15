@@ -409,3 +409,18 @@ Tenu par l'agent `fouilleur` (`.claude/agents/fouilleur.md`). Une ligne par sour
 | Papiers d'État | CSPD 1694-95, juill.-déc. 1695, 1696 : prisoners, exchange, pass, children, embargo | contexte, OCR | 2026-12-15 | X §2 |
 | Trésor | Calendar of Treasury Books vol. 10-11 (BHO, pages choisies) | mots, aucun navire nommé | 2026-12-15 | X §2.2 |
 | Journaux | Dangeau t. V, Sourches t. V, janv.-juin 1696 | mots, OCR, rien sur les échanges | 2026-12-15 | X §2.5 |
+
+## Chantier Y : « le verre de la famille Saint Leger » (légende : 15e/16e siècle) (2026-12-15)
+
+| Type | Source | Niveau | Date | Où c'est écrit |
+|---|---|---|---|---|
+| Dépôt | grep : verre, goblet, hanap, wager, cup, argenterie, silver (hors kit) | intégral : 0 lien avec la famille | 2026-12-15 | Y §4 |
+| Recherche plein texte | archive.org `partout` (≈ 18 requêtes : St Leger + glass, goblet, cup, silver cup, wager cup, heirloom, Venetian glass ; « famille de Saint-Léger » verre ; Tullaghanbrogue + glass, cup) | nom ; tout est du bruit (courses du St Leger, Beaujolais, Firbeck) | 2026-12-15 | Y §4 |
+| Livres de verre | Hartshorne 1897 (`oldenglishglasse00hart`), Westropp 1920 (`irishglassaccoun00westuoft`) | intégral, OCR : 0 St Leger ; Houdoy 1873 (`verreriesalafao00houdgoog`) : OCR de 126 ko, peut-être partiel | 2026-12-15 | Y §4 |
+| Livre | *St. Leger: the family and the race* (1986, `stlegerfamilyrac0000stle`) | bloqué (prêt) ; extrait p. 202 (Firbeck) seulement | 2026-12-15 | Y §4 |
+| Musées | V&A (API, 12 requêtes), Rijksmuseum (Linked Art, 9 mots), Met (API v1.1 ; la v1 est retirée depuis le 2026-10-01), museum-digital (JSON, 8 mots), Commons | notices lues et images relues : V&A O4711, O156666 ; Met 195870 ; Rijks BK-16095 (notice) ; aucun équivalent exact | 2026-12-15 | Y §2 |
+| Vente | Cabinet Fligny, lot 156, Saint-Étienne, 15/09/2022 (verre à sifflet, Bacchus enfant sur un tonneau) | intégral (code de la page + 2 images relues) | 2026-12-15 | Y §2.1 |
+| Copies 19e | silvercollection.it (Hanau) | contexte (argenterie seule) | 2026-12-15 | Y §3.3 |
+| Carrigan 1905 | 4 volumes, OCR : goblet, drinking glass/cup, silver cup, Venetian, heirloom, family plate | intégral : 0 St Leger | 2026-12-15 | Y §7 |
+| **bloqué** | ATG n° 2561 (403), Corning 51.3.280 (403), British Museum WB.131 (403), Heidelberg Jones 1912 (Anubis), Gemeentemuseum La Haye (aucune réponse), Fitzwilliam (certificat), Gazette Drouot (abonnés), 925-1000.com (403), Met site (429, arrêt) | — | 2026-12-15 | Y §5 |
+| **jamais** | Europeana (clé), Boijmans, Wallace, Louvre, musées français ; JRSAI, Connoisseur, Burlington, Jackson avec « glass » ; Doneraile, Ulcombe, Annery, Newtown + glass/cup | — | — | Y §2.4, §4 |

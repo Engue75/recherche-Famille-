@@ -1184,3 +1184,16 @@ Découverte, Correction · Fichiers : fouille/rapports/2026-12-15-X-prisonniers-
 
 > [!NOTE]
 > [HYPOTHÈSE] Trajet possible, rien ne met les orphelins à bord. Reste à lire : l'amirauté de Saint-Malo, de fin février à début mai 1696 (9 B 462).
+
+### « Le verre de la famille Saint Leger » : sans doute un verre à défi
+
+Découverte, Piste · Fichiers : EXIL.md §4, fouille/rapports/2026-12-15-Y-verre-saint-leger.md
+
+- Engue envoie la photo d'une page de livre, figure 3 : « Le verre de la Famille Saint Leger (15°/16° siècle) ». Le livre reste à identifier.
+- [À VÉRIFIER] Un verre à boire d'un trait, posé à l'envers sur son bord, avec une monture de métal : une petite figure, sans doute sur un tonneau, et une petite coupe au-dessus.
+- [FAIT] Le même motif couronne un [verre à sifflet des Pays-Bas](https://www.fligny-haute-epoque.com/objet/verre-a-sifflet/), « premier tiers du XVIIe siècle », vendu à Saint-Étienne en 2022 : « un Bacchus enfant chevauchant un tonneau et levant un verre ». Ce n'est pas le même modèle.
+- [FAIT] Verre et monture peuvent avoir des âges différents : sur un [verre d'Anvers](https://collections.vam.ac.uk/item/O4711) d'environ 1570, la monture « was added to the glass after 1904 ».
+- [FAIT NÉGATIF] Aucune mention d'un verre des St Leger trouvée, y compris dans les quatre volumes de Carrigan.
+
+> [!NOTE]
+> [HYPOTHÈSE] La date « 15e/16e siècle » paraît trop ancienne : aucun objet de ce type lu n'est antérieur à 1570 environ. Rien ne relie le verre à Tullaghanbrogue. À demander : le texte du livre, l'étiquette collée sur le verre, les poinçons.
