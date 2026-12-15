@@ -1204,11 +1204,12 @@ Discovery, Correction · Files: EXIL.md §3.22 (and §3.0, §3.18), SOURCES.md, 
 
 ### Report no. 28 to the father: the Dublin papers and Edmond the physician
 
-New document, Discovery · Files: notes/2026-12-15-dublin-et-edmond.md, EXIL.md §3.22
+New document, Discovery · Files: notes/2026-12-15-dublin-et-edmond.md, EXIL.md §3.22, SOURCES.md
 
 - Six pages: the papers kept by Hawkins, the pencil tree of Aughrim, Edmond's life compared with the family papers, his son Jean-Edmond, and the end of the 1783 decree missing from report no. 27.
 - [FACT] Tobago: on 17 February 1791 the Assembly clears Edmond and [restores him to his posts](https://archive.org/details/rimpressiondela18univgoog/page/n439/mode/1up).
 - [FACT] At the Conciergerie, "M. de Saint-Léger, l'Américain" drinks what was left in Marie-Antoinette's glass of water, according to the servant [Rosalie Lamorlière](https://archive.org/details/marieantoinette02campgoog/page/n213/mode/1up).
+- Two books added to the list of sources: the *Réimpression de l'ancien Moniteur* (vol. VII) and Campardon's *Marie-Antoinette à la Conciergerie* (1863). The passages quoted were read on the page images.
 - Two questions to the father: where does Edmond's link to County Mayo come from? Are the notes of his meetings with Jean-Bertin dated?
 
 > [!NOTE]

@@ -1214,11 +1214,12 @@ Découverte, Correction · Fichiers : EXIL.md §3.22 (et §3.0, §3.18), SOURCES
 
 ### Rapport n° 28 pour le père : les papiers de Dublin et Edmond le médecin
 
-Nouveau document, Découverte · Fichiers : notes/2026-12-15-dublin-et-edmond.md, EXIL.md §3.22
+Nouveau document, Découverte · Fichiers : notes/2026-12-15-dublin-et-edmond.md, EXIL.md §3.22, SOURCES.md
 
 - Six pages : les papiers gardés par Hawkins, l'arbre au crayon d'Aughrim, la vie d'Edmond comparée aux papiers de famille, son fils Jean-Edmond, et la fin de l'arrêt de 1783 absente du rapport n° 27.
 - [FAIT] Tabago : le 17 février 1791, l'Assemblée blanchit Edmond et [le rétablit dans ses places](https://archive.org/details/rimpressiondela18univgoog/page/n439/mode/1up).
 - [FAIT] À la Conciergerie, « M. de Saint-Léger, l'Américain » boit le reste du verre d'eau de Marie-Antoinette, selon la servante [Rosalie Lamorlière](https://archive.org/details/marieantoinette02campgoog/page/n213/mode/1up).
+- Deux livres ajoutés à la liste des sources : la *Réimpression de l'ancien Moniteur* (t. VII) et *Marie-Antoinette à la Conciergerie* de Campardon (1863). Les passages cités ont été lus sur l'image des pages.
 - Deux questions au père : d'où vient le rattachement d'Edmond au comté de Mayo ? Les notes de ses rencontres avec Jean-Bertin sont-elles datées ?
 
 > [!NOTE]
